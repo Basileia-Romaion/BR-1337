@@ -1,99 +1,86 @@
 aquitaine_scripted_geography = {
+	province_definition = {
+		agenais_province angouleme_province armagnac_province avignonnais_province
+		bayonne_province bazadais_province bearn_bigorre_province bordelais_province castres_province
+		combraille_province comminges_province foix_province gevaudan_province la_marche_province
+		limousin_province lower_auvergne_province lower_poitou_province narbonnais_province nimois_province
+		perigord_province quercy_province razes_province rosello_province rouergue_province
+		saintonge_province toulousain_province turenne_province tursan_province upper_auvergne_province
+		upper_poitou_province valentinois_province vivarais_province lower_berry_province 
+		bourbon_province lyonnais_province viennois_province dignois_province avignonnais_province nice_province
+		dracenois_province aquisextain_province gresivaudan_province upper_berry_province
+	}
 	location = {
-		agde aire albi allegre angouleme aspet aubusson auch
-		aulnay aurillac beauvoir bellac beziers brioude carcassonne castelnaudary
-		castres chabanais chalancon chambon charroux chateauneuf_de_randon chatellerault clermont
-		cognac condorcet die entraigues fenouillet florac foix fontenay
-		french_ales gueret herment la_roche_sur_yon la_rochelle lautrec lavaur le_puy
-		lectoure limoux lisle_jourdain lodeve loudun lusignan mauleon_poitou mauriac
-		melgueil mende millau mirande mirepoix mauleon mont_de_marsan montaigu montaigut
-		montlaur montmorillon montpellier muret narbonne nimes niort nogaro
-		oloron orange orthez pamiers parthenay pau perigueux perpignan
-		peyre peyrusse poitiers prades privas puigcerda riberac riom
-		rochechouart rodez saint_flour saint_gaudens saint_jean_pied_de_port saint_lizier saint_pons st_affrique st_ambroix
-		st_jean_dangely talmont tarbes thouars toulouse tour_auvergne tournon ussel
-		uzes valence ventadour verdun_sur_garonne vic_le_comte vielha villefranche villemur
-		viviers vodable
+		machecoul beaupreau passavant saumur loudun
+		chinon amboise loches chatillon_sur_indre blois st_aignan romorantin nantes beaugency sully nevers tours
 	}
 }
 
 bavaria_scripted_geography = {
-	location = {
-		amstetten augsburg austria_baden bad_ischl beilngries berchtesgaden bischofshofen bled
-		bolzano brixen bruck_leitha bruneck celje eichstatt feldbach feldkirchen
-		freising freistadt friesach furstenfeld ganserndorf garmisch gmunden gorizia
-		grafenau graz hallein hermagor hollabrunn horn imst innsbruck
-		judenburg kapfenberg kirchdorf klagenfurt kocevje korneuburg kranj krems
-		landeck lasko laufen leibnitz leoben lienz liezen lilienfeld
-		linz ljubljana maribor melk merano metlika miesbach mistelbach
-		mittersill muhldorf murau murzzuschlag novo_mesto passau perg pitten
-		postojna ptuj regensburg reutte rohrbach rottenmann saalfelden salzburg
-		scheibbs schladming schwaz silandro skofja_loka slovenj_gradec spittal st_georgen
-		st_johann st_polten st_veit steinfeld sterzing steyr tamsweg tulln
-		vienna villach villandro voitsberg volkermarkt waidhofen waidhofen_an_der_thaya weiz
-		wels wiener_neustadt winklern wolfsberg zell_am_see zell_am_ziller zwettl
+	area = {
+		franconia_area bavaria_area swabia_area eastern_switzerland_area
+	}
+	province_definition = {
+		eastern_styria_province gorizia_province lower_carinthia_province
+		lower_carniola_province lower_styria_province middle_styria_province muhlviertel_province
+		ober_dem_manhartsberg_province ober_dem_wienerwald_province oberinntal_province pinzgau_province
+		pongau_province salzburger_land_province schaunberg_province south_tirol_province traungau_province
+		unter_dem_manhartsberg_province unter_dem_wienerwald_province unterinntal_province upper_carinthia_province upper_carniola_province
+		upper_styria_province voralberg_province
 	}
 }
 
 italy_scripted_geography = {
-	location = {
-		acqui ajaccio alba albenga aleria alessandria alghero aquileia
-		arezzo argenta asti bassano bastia belluno berceto bobbio
-		bologna bonifacio buzet cairo_montenotte calvi canossa carmagnola casale
-		castelfranco castelsardo ceneda ceva chieri cividale comacchio conegliano
-		corte este feltre ferrara ficarolo finalborgo florence fosdinovo
-		frassinoro gemona genoa goito guastalla ilirska_bistrica ivrea lanzo
-		lavagna legnago livorno lomello lucca mangona mantova massa
-		medicina mirandola modena mondovi monselice nonantola novi orosei
-		ostiglia ozieri padova parma pavia peschiera pescia pieve
-		pinerolo piombino pisa pistoia poggibonsi pontedera pordenone posada
-		prato reggioem rovegno rovereto rovigo saluzzo sandonnino sanlorenzo
-		sartene sarzana sassari savona schio spilimbergo susa tempiopausania
-		terranova_pausania thiesi tolmezzo tolmin tortoli tortona treviso turin
-		udine ventimiglia vergato verona vicenza vico voghera volterra
+	province_definition = {
+		alessandria_province arezzo_province belluno_province bergamo_province bologna_province
+		brescia_province cagliari_province cismonte_province cremona_province ferrara_province
+		florence_province friuli_province gallura_province
+		istria_province levante_province logudoro_province lucca_province
+		mantua_province milano_province modena_province mondovi_province monferrato_province
+		monza_province novara_province padua_province parma_province pavia_province
+		piacenza_province pisa_province pumonte_province punente_province reggioem_province
+		saluzzo_province ticino_province torino_province trentino_province valtellina_province
+		venice_province verona_province vicenza_province
 	}
 }
 
 papal_scripted_geography = {
-	location = {
-		chiusi grosseto massamar montalcino pitigliano siena
+	province_definition = {
+		grosseto_province siena_province
 	}
 }
 
 holland_scripted_geography = {
-	location = {
-		amersfoort apeldoorn appingedam arnhem assen aurich bentheim borgloon
-		bree coevorden deventer doetinchem emden geldern groningen harderwijk
-		harlingen hasselt heinsberg kampen kleve leer leeuwarden meppel
-		middelburg nijmegen oldenzaal roermond sloten stavoren tiel utrecht
-		venlo wedde weert wesel wolvega zutphen zwolle
+	area = {
+		friesland_area holland_area
+	}
+	province_definition = {
+		julich_province niederrhein_province munsterland_province ruhr_province wesermarch_province emsland_province
 	}
 }
 
 flanders_scripted_geography = {
-	location = {
-		antwerp ath bergen_zoom breda brussels chimay cuijk dinant
-		eindhoven enghien helmond hertogenbosch leuven liege maastricht maubeuge
-		mechelen mons namur nivelles turnhout valenciennes walcourt
+	area = {
+		flanders_area wallonia_area brabant_area
 	}
 }
 
 aragon_scripted_geography = {
-	location = {
-		elizondo estella olite onate pamplona roncesvalles saint_jean_pied_de_port salvatierra
-		san_sebastian sanguesa tolosa viana
+	province_definition = {
+		alcaniz_province barbastro_province barcelona_province
+		calatayud_province castellon_province gipuzkoa_province girona_province huesca_province
+		navarre_province new_catalonia_province osona_province urgell_province zaragoza_province
 	}
 }
 
 castile_scripted_geography = {
-	location = {
-		agreda aguiar alba_de_aliste alba_de_tormes aranda_de_duero arevalo arnedo avila
-		barcelos bejar braga braganca burgo_de_osma calahorra calatanazor chaves
-		cuellar feira fermoselle fuentiduena guimaraes lamego ledesma macedo
-		matilla_de_canos meda medina_de_rioseco medina_del_campo miranda_de_i_douro mirandela moncorvo montalegre
-		palencia palenzuela pedraza penafiel piedrahita porto salamanca san_felices
-		segovia sepulveda soria sto_domingo_silos tordesillas toro trancoso valenca
-		valladolid viana_do_castelo vila_real villalpando villatoro viseu yecla_de_yeltes
+	province_definition = {
+		alava_province astorga_province avila_province beira_alta_province beira_litoral_province
+		benavente_province biscay_province burgos_province ciudad_rodrigo_province coruna_province
+		east_asturias_province leon_province lerma_province lugo_province minho_province
+		montana_province ourense_province palencia_province salamanca_province santiago_province
+		segovia_province soria_province tras_os_montes valladolid_province west_asturias_province
+		zamora_province
 	}
 }
 

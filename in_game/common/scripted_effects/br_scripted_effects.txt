@@ -81,3 +81,63 @@ br_annex_country_as_integrated_territory = {
 		}
 	}
 }
+
+br_hre_civil_war_annexe_scripted_geography = {
+	if = {
+		limit = {
+			NOT = { country_exists = $country$ }
+			$scripted_geography$ = {
+				any_location_in_scripted_geography = {
+					owner = root
+				}
+			}
+		}
+		every_owned_location = {
+			limit = {
+				is_core_of = $country$
+				NOT = { is_in_scripted_geography = $scripted_geography$ }
+			}
+			add_to_list = br_hre_civil_war_preserved_cores
+			remove_core = $country$
+		}
+		$scripted_geography$ = {
+			every_location_in_scripted_geography = {
+				limit = { owner = root }
+				add_core = $country$
+			}
+		}
+		create_country_from_cores_in_our_locations = $country$
+		every_in_list = {
+			list = br_hre_civil_war_preserved_cores
+			add_core = $country$
+			remove_from_list = br_hre_civil_war_preserved_cores
+		}
+	}
+
+	if = {
+		limit = { country_exists = $country$ }
+		$scripted_geography$ = {
+			every_location_in_scripted_geography = {
+				limit = { owner = root }
+				change_integration_level = integrated
+				change_location_owner = $country$
+			}
+			every_location_in_scripted_geography = {
+				limit = { owner = $country$ }
+				change_integration_level = integrated
+			}
+		}
+		$country$ = {
+			if = {
+				limit = { NOT = { tag = PAP } }
+				international_organization:hre ?= {
+					remove_country_from_international_organization = $country$
+				}
+				make_subject_of = {
+					target = c:LOT
+					type = subject_type:vassal
+				}
+			}
+		}
+	}
+}

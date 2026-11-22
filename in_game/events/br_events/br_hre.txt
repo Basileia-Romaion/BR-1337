@@ -1,6 +1,9 @@
-﻿#hidden_effect = {
-
+﻿
 namespace = br_hre_events
+
+#########################
+### HRE linear events ###
+#########################
 
 #HRE starting event is to balance the massive negative opinion all members have due to the mods starting laws. And it's a hidden event
 br_hre_events.1 = {
@@ -450,28 +453,40 @@ br_hre_events.8 = { #powerfull vassals
     }
 }
 
-br_hre_events.9 = { #peace deal after the victory in the civil war
+br_hre_events.9 = {
 	type = country_event
 	outcome = neutral
-	title = empty_text
-	desc = empty_text
+	title = br_hre_events.9.title
+	desc = br_hre_events.9.desc
 	hidden = yes
 
 	immediate = {
-		c:UBV ?= {
-			international_organization:hre ?= {
-				remove_country_from_international_organization = c:UBV
-			}
-			make_subject_of = {
-				target = c:LOT
-				type = subject_type:vassal
-			}
-			scripted_geography:bavaria_scripted_geography = {
-				every_location_in_scripted_geography = {
-					change_integration_level = integrated
-					change_location_owner = c:UBV
+		international_organization:hre ?= {
+			every_international_organization_member = {
+				limit = {
+					NOT = { tag = LOT }
+					NOT = { tag = PAP }
+					NOT = {
+						AND = {
+							tag = LON
+							root = { has_variable = br_lot_master_of_spain }
+						}
+					}
+				}
+				save_scope_as = hre_prince_to_integrate
+				root = {
+					br_annex_country_as_integrated_territory = {
+						country = scope:hre_prince_to_integrate
+					}
 				}
 			}
+		}
+
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:UBV
+			scripted_geography = scripted_geography:bavaria_scripted_geography
+		}
+		c:UBV ?= {
 			if = {
 				limit = {
 					has_estate_privilege = estate_privilege:bavarian_share_of_land
@@ -481,175 +496,60 @@ br_hre_events.9 = { #peace deal after the victory in the civil war
 			form_country = formable_country:BAV_f
 		}
 
-		c:AQN ?= {
-			international_organization:hre ?= {
-				remove_country_from_international_organization = c:AQN
-			}
-			make_subject_of = {
-				target = c:LOT
-				type = subject_type:vassal
-			}
-			scripted_geography:aquitaine_scripted_geography = {
-				every_location_in_scripted_geography = {
-					change_integration_level = integrated
-					change_location_owner = c:AQN
-				}
-			}
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:AQN
+			scripted_geography = scripted_geography:aquitaine_scripted_geography
 		}
 
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:MLO
+			scripted_geography = scripted_geography:italy_scripted_geography
+		}
 		c:MLO ?= {
-			if = {
-				limit = {
-					is_member_of_international_organization = international_organization:hre
-				}
-				scripted_geography:italy_scripted_geography = {
-					every_location_in_scripted_geography = {
-						limit = {
-							owner = {
-								is_member_of_international_organization = international_organization:hre
-								NOT = { tag = PAP }
-								NOT = { is_subject_of = c:PAP }
-							}
-						}
-						change_integration_level = integrated
-						change_location_owner = c:MLO
-					}
-				}
-				international_organization:hre ?= {
-					remove_country_from_international_organization = c:MLO
-				}
-				make_subject_of = {
-					target = c:LOT
-					type = subject_type:vassal
-				}
-				set_variable = gag_guelphs_winner_may_form_italy_without_location_requirements
-				form_country = formable_country:ITA_f
-				remove_variable = gag_guelphs_winner_may_form_italy_without_location_requirements
-			}
+			set_variable = gag_guelphs_winner_may_form_italy_without_location_requirements
+			form_country = formable_country:ITA_f
+			remove_variable = gag_guelphs_winner_may_form_italy_without_location_requirements
 		}
 
-		c:HOL ?= {
-			international_organization:hre ?= {
-				remove_country_from_international_organization = c:HOL
-			}
-			make_subject_of = {
-				target = c:LOT
-				type = subject_type:vassal
-			}
-			scripted_geography:holland_scripted_geography = {
-				every_location_in_scripted_geography = {
-					change_integration_level = integrated
-					change_location_owner = c:HOL
-				}
-			}
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:FLA
+			scripted_geography = scripted_geography:flanders_scripted_geography
+		}
+
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:HOL
+			scripted_geography = scripted_geography:holland_scripted_geography
 		}
 
 		if = {
 			limit = { has_variable = br_lot_master_of_spain }
-			c:CAS ?= {
-				international_organization:hre ?= {
-					remove_country_from_international_organization = c:CAS
-				}
-				make_subject_of = {
-					target = c:LOT
-					type = subject_type:vassal
-				}
-				scripted_geography:castile_scripted_geography = {
-					every_location_in_scripted_geography = {
-						change_integration_level = integrated
-						change_location_owner = c:CAS
-					}
-				}
+			br_hre_civil_war_annexe_scripted_geography = {
+				country = c:CAS
+				scripted_geography = scripted_geography:castile_scripted_geography
 			}
-			c:ARA ?= {
-				international_organization:hre ?= {
-					remove_country_from_international_organization = c:ARA
-				}
-				make_subject_of = {
-					target = c:LOT
-					type = subject_type:vassal
-				}
-				scripted_geography:aragon_scripted_geography = {
-					every_location_in_scripted_geography = {
-						change_integration_level = integrated
-						change_location_owner = c:ARA
-					}
-				}
+			br_hre_civil_war_annexe_scripted_geography = {
+				country = c:ARA
+				scripted_geography = scripted_geography:aragon_scripted_geography
 			}
+		}
+
+		br_hre_civil_war_annexe_scripted_geography = {
+			country = c:PAP
+			scripted_geography = scripted_geography:papal_scripted_geography
 		}
 
 		c:PAP ?= {
-			international_organization:hre ?= {
-				remove_country_from_international_organization = c:PAP
-			}
-			make_subject_of = {
-				target = c:LOT
-				type = subject_type:vassal
-			}
-			scripted_geography:papal_scripted_geography = {
-				every_location_in_scripted_geography = {
-					change_integration_level = integrated
-					change_location_owner = c:PAP
-				}
-			}
-		}
-
-		international_organization:hre ?= {
-			every_international_organization_member = {
-				limit = {
-					NOT = { tag = LOT }
-					NOT = { tag = UBV }
-					NOT = { tag = AQN }
-					NOT = { tag = MLO }
-					NOT = { tag = FLA }
-					NOT = { tag = HOL }
-					NOT = { tag = PAP }
-					NOT = {
-						AND = {
-							tag = LON
-							root = { has_variable = br_lot_master_of_spain }
-						}
-					}
-					NOT = {
-						AND = {
-							tag = ARA
-							root = { has_variable = br_lot_master_of_spain }
-						}
-					}
-					NOT = {
-						AND = {
-							tag = CAS
-							root = { has_variable = br_lot_master_of_spain }
-						}
-					}
-				}
-				save_scope_as = hre_prince_to_integrate
-				br_annex_country_as_integrated_territory = {
-					country = scope:hre_prince_to_integrate
+			if = {
+				limit = { is_member_of_international_organization = international_organization:hre }
+				international_organization:hre = {
+					remove_country_from_international_organization = c:PAP
 				}
 			}
 		}
 
 		trigger_event_non_silently = hre.102
-		trigger_event_non_silently = br_hre_events.10
 	}
     }
 
-	br_hre_events.10 = {
-	type = country_event
-    title = br_hre_events.10.title
-    desc = br_hre_events.10.desc
-    outcome = neutral
-    image = "gfx/interface/illustrations/disaster/curse_of_stefan_uros_iii.dds"
-	fire_only_once = yes
+	
 
-	illustration_tags = {
-		10 = regular
-		10 = interior
-	}
-
-    option = {
-        name = br_hre_events.10.a
-
-	}
-	 }

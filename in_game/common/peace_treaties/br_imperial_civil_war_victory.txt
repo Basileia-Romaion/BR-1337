@@ -63,12 +63,6 @@ br_imperial_civil_war_victory = {
 				}
 			}
 		}
-		c:PAP ?= {
-			can_make_subject_of = {
-				target = c:LOT
-				type = subject_type:vassal
-			}
-		}
 	}
 
 	allow = {
