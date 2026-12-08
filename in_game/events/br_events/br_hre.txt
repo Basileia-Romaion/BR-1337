@@ -70,10 +70,10 @@ br_hre_events.2 = { #Initiale event
 			factor = 90
 		}
 		declare_war_with_cb = {
-	    target = c:GRA
-	    type = casus_belli:cb_iberian_crusade
-    }
-	c:GRA = {
+			target = c:GRA
+			type = casus_belli:cb_iberian_crusade
+    	}
+		c:GRA = {
 			random_current_war = {
 				limit = {
 					attacker_leader = root
@@ -83,69 +83,60 @@ br_hre_events.2 = { #Initiale event
 			}
 		}
 
-	c:POR = {
+		c:POR = {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
-
-	}
-	c:LON = {
-			join_war_as_attacker = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:CAS = {
-			join_war_as_attacker = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:NAV = {
-			join_war_as_attacker = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:ARA = {
-			join_war_as_attacker = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:AD0 = {
-			join_war_as_defender = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:AD1 = {
-			join_war_as_defender = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-	c:AD2 = {
-			join_war_as_defender = {
-				war = scope:iberian_crusade_war
-			}
-
-	}
-
-	international_organization:hre = {
-		add_country_to_international_organization = c:POR
-		add_country_to_international_organization = c:LON
-		add_country_to_international_organization = c:CAS
-		add_country_to_international_organization = c:NAV
-		add_country_to_international_organization = c:ARA
-
-		# Leon elector
-		international_organization_add_special_status = {
-			type = special_status:elector
-			country = c:CAS
 		}
-	}
+		c:LON = {
+			join_war_as_attacker = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:CAS = {
+			join_war_as_attacker = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:NAV = {
+			join_war_as_attacker = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:ARA = {
+			join_war_as_attacker = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:AD0 = {
+			join_war_as_defender = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:AD1 = {
+			join_war_as_defender = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:AD2 = {
+			join_war_as_defender = {
+				war = scope:iberian_crusade_war
+			}
+		}
 
+		international_organization:hre = {
+			add_country_to_international_organization = c:POR
+			add_country_to_international_organization = c:LON
+			add_country_to_international_organization = c:CAS
+			add_country_to_international_organization = c:NAV
+			add_country_to_international_organization = c:ARA
+
+			# Leon elector
+			international_organization_add_special_status = {
+				type = special_status:elector
+				country = c:CAS
+			}
+		}
 	}
 
 	option = {
@@ -154,11 +145,11 @@ br_hre_events.2 = { #Initiale event
 			factor = 10
 		}
 		declare_war_with_cb = {
-	    target = c:FRA
-		type = casus_belli:cb_war_against_electors
-	}
+			target = c:FRA
+			type = casus_belli:cb_war_against_electors
+		}
 
-	c:FRA = {
+		c:FRA = {
 			random_current_war = {
 				limit = {
 					attacker_leader = root
@@ -167,50 +158,46 @@ br_hre_events.2 = { #Initiale event
 				save_scope_as = war_against_electors
 			}
 		}
-	c:AQN = {
+		c:AQN = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
+		}
 
-	}
-
-	c:BUR = {
+		c:BUR = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
+		}
 
-	}
-
-	c:PRO = {
+		c:PRO = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
+		}
 
-	}
-
-	c:MLO = {
+		c:MLO = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
+		}
 
-	}
-
-	c:UBV = {
+		c:UBV = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
-
-	}
+		}
 	
-	c:LOT = {
+		c:LOT = {
 			add_country_modifier = {
 				modifier = br_disloyal_army_hre
 				years = 5
 				mode = add_and_extend
 			}
 		}
-	 }
-	  }
+	}
+
+}
 	br_hre_events.3 = { #Win the iberian crusade
 	type = country_event
 	title = br_hre_events.3.title
