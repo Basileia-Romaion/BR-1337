@@ -54,6 +54,7 @@ br_hre_events.2 = { #Initiale event
 	outcome = neutral
 	fire_only_once = yes
 	image = "gfx/interface/illustrations/international_organization_types/hre.dds" #wip
+	orphan = yes
 
 	trigger = {
 		has_or_had_tag = LOT
