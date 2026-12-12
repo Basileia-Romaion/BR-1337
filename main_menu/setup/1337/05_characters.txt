@@ -7534,7 +7534,7 @@ character_db={
 		#mother = Unknown
 		spouse = "random"
 		dynasty = arianiti_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 
 	ant_gjerj_arianiti = {
@@ -7548,7 +7548,7 @@ character_db={
 		#mother = Unknown
 		spouse = "random"
 		dynasty = arianiti_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 	
 	# HOUSE OF ASEN (Old Tsars of Bulgaria)		
@@ -10235,7 +10235,7 @@ character_db={
 		#mother = Unknown
 		spouse = mzk_andrea_ii_muzaka
 		dynasty = mataranga_dynasty
-		tag = MZK
+		tag = ALB #MZK
 	}
 
 	# Son of the Lord of Mataranga
@@ -10293,7 +10293,7 @@ character_db={
 		#father = Lal Muzaka
 		#mother = Unknown
 		dynasty = muzakajt_dynasty
-		tag = MZK
+		tag = ALB #MZK
 	}
 	
 	# Father of the Lord of Muzaka & Previous Lord
@@ -10308,7 +10308,7 @@ character_db={
 		father = mzk_andrea_i_muzaka
 		#mother = Unknown
 		dynasty = muzakajt_dynasty
-		tag = MZK
+		tag = ALB #MZK
 	}
 	
 	# Lord of Muzaka
@@ -10323,7 +10323,7 @@ character_db={
 		father = mzk_teodor_i_muzaka
 		#mother = Unknown
 		dynasty = muzakajt_dynasty
-		tag = MZK
+		tag = ALB #MZK
 		ruler_trait = expansionist
 	}
 	
@@ -10338,7 +10338,7 @@ character_db={
 		father = mzk_andrea_ii_muzaka
 		mother = mzk_efimia_mataranga
 		dynasty = muzakajt_dynasty
-		tag = MZK
+		tag = ALB #MZK
 	}
 	
 	# Son of the Lord of Muzaka
@@ -10352,7 +10352,7 @@ character_db={
 		father = mzk_andrea_ii_muzaka
 		mother = mzk_efimia_mataranga
 		dynasty = muzakajt_dynasty
-		tag = MZK
+		tag = ALB #MZK
 	}
 	
 	# Brother of the Lord of Muzaka
@@ -10366,7 +10366,7 @@ character_db={
 		father = mzk_teodor_i_muzaka
 		#mother = Unknown
 		dynasty = muzakajt_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 	
 	# HOUSE NEMANJIC (Kings & Emperors of Serbia)
@@ -11649,7 +11649,7 @@ character_db={
 		#father = Sevasto Thopia
 		#mother = Unknown
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 		ruler_trait = bold_fighter
 	}
 
@@ -11664,7 +11664,7 @@ character_db={
 		birth_date = 1280.1.1 #Unknown
 		birth = sora
 		spouse = thp_tanush_thopia
-		tag = THP
+		tag = ALB #THP
 		ruler_trait = bold_fighter
 	}
 
@@ -11695,7 +11695,7 @@ character_db={
 		father = thp_tanush_thopia
 		mother = thp_maria_aquino
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 	}	
 
 	# Grandson of the Thopia Lord
@@ -11710,7 +11710,7 @@ character_db={
 		father = thp_andrea_thopia
 		mother = thp_helene_anjou
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 		child_trait = child_ambitious
 	}	
 
@@ -13672,7 +13672,7 @@ character_db={
 		#mother = A Mistress
 		spouse = thp_andrea_thopia
 		dynasty = anjou_dynasty
-		tag = THP
+		tag = ALB #THP
 		timed_modifier = {
 			modifier = "bastard"
 			start_date = 1315.1.1

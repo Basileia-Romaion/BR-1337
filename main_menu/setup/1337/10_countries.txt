@@ -13260,10 +13260,11 @@ countries = {
 
 	ALB = {
 		own_control_core = {
+			kruje tirana debar elbasan dukagjini
 		}
 
 		our_cores_conquered_by_others = {
-			durres elbasan kavaje kruje tirana
+			durres kavaje
 		}
 
 		starting_technology_level = 3
@@ -13277,16 +13278,53 @@ countries = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 
+			ruler = mzk_andrea_ii_muzaka
+
+			ruler_term = { character = mzk_andrea_i_muzaka start_date = 1279.1.1 end_date = 1319.1.1 regnal_number = 1 }
+			ruler_term = { character = mzk_teodor_i_muzaka start_date = 1319.1.1 end_date = 1331.1.1 regnal_number = 1 }
+			ruler_term = { character = mzk_andrea_ii_muzaka start_date = 1331.1.1 regnal_number = 2 }
+
 			regnal_numbers = {
+				name_andrew = 2
+				name_theodore = 1
 			}
-			ruler = random
+			reforms = {
+				local_army_organization
+			}
+			privilege = {
+				peasants_allowed_weapons_privilege
+				peasants_free_peasantry
+				peasants_protected_faith
+				access_to_royal_and_ecclesiastical_courts
+				peasants_in_administration
+				peasants_autonomous_villages
+				peasants_yeomanry
+
+				tribes_land_rights
+				tribes_allow_gatherings
+				tribes_pasture_access
+				tribes_tribal_levies
+				tribes_protected_faith
+				br_albanian_tribes_privilege
+			}
+			centralization_vs_decentralization = 75
+			serfdom_vs_free_subjects = 75
+			offensive_vs_defensive = 100
+			land_vs_naval = -100
+			individualism_vs_communalism = 75
+			outward_vs_inward = 100
 		}
-		country_rank = rank_kingdom
-		capital = durres
+
+		tolerated_cultures = {
+			aromanian
+		}
+		country_rank = rank_duchy
+		capital = kruje
+		dynasty = muzakajt_dynasty
 	}
 
 	THP = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kruje tirana
 		}
 
@@ -13340,7 +13378,7 @@ countries = {
 	}
 
 	MZK = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			debar
 		}
 
@@ -13402,7 +13440,7 @@ countries = {
 	}
 
 	ANT = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			elbasan
 		}
 
@@ -13519,7 +13557,7 @@ countries = {
 			uzice pljevlja
 			trgoviste_SER sjenica 
 			arilje brvenik
-			koman has dukagjini lezha
+			koman has lezha
 			gacko
 		}
 
@@ -13542,7 +13580,7 @@ countries = {
 			velbuzd
 			ohrid bitola prilep florina kicevo tetovo
 			prosek skopje kumanovo veles kratovo
-
+			dukagjini
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
