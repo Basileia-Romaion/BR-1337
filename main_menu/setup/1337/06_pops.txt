@@ -16933,17 +16933,19 @@ lichiresti = {
 }
 meteleu = {
 	define_pop = {	type = clergy	size = 0.009	culture = wallachian	religion = orthodox }
-	define_pop = {	type = peasants	size = 5.887	culture = wallachian	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.387	culture = wallachian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.570	culture = bulgarian	religion = bogomilism }
 }
 orasul_de_floci = {
 	define_pop = {	type = nobles	size = 0.005	culture = bulgarian	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.015	culture = bulgarian	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.317	culture = wallachian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 0.670	culture = bulgarian	religion = bogomilism }
+	define_pop = {	type = tribesmen	size = 1.370	culture = bulgarian	religion = bogomilism }
 }
 slobozia = {
 	define_pop = {	type = clergy	size = 0.009	culture = wallachian	religion = orthodox }
-	define_pop = {	type = peasants	size = 8.566	culture = wallachian	religion = orthodox }
+	define_pop = {	type = peasants	size = 8.166	culture = wallachian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.870	culture = bulgarian	religion = bogomilism }
 }
 calafat = {
 	define_pop = {	type = nobles	size = 0.005	culture = bulgarian	religion = orthodox }
@@ -16986,6 +16988,7 @@ strehaia = {
 	define_pop = {	type = clergy	size = 0.015	culture = bulgarian	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.938	culture = wallachian	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.767	culture = bulgarian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.570	culture = bulgarian	religion = bogomilism }
 }
 turnu_magurele = {
 	define_pop = {	type = nobles	size = 0.005	culture = bulgarian	religion = orthodox }
@@ -26835,15 +26838,15 @@ ravno = {
 peja = {
 	define_pop = {	type = clergy	size = 0.022	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.195	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.463	culture = albanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 0.863	culture = aromanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 13.877	culture = serbian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
 }
 gjakova = {
 	define_pop = {	type = clergy	size = 0.022	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.195	culture = serbian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 1.205	culture = albanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 0.855	culture = aromanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 10.841	culture = serbian	religion = orthodox }
 }
 mitrovica = {
@@ -26851,34 +26854,31 @@ mitrovica = {
 	define_pop = {	type = peasants	size = 7.143	culture = serbian	religion = orthodox }
 	define_pop = {	type = tribesmen	size = 1.871	culture = serbian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 2.738	culture = german_transylvanian	religion = catholic }
-	define_pop = {	type = slaves	size = 2.346	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.346	culture = aromanian	religion = orthodox }
 }
 novo_brdo = {
 	define_pop = {	type = clergy	size = 0.005	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.005	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.140	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 2.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = tribesmen	size = 1.470	culture = bulgarian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 6.655	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.093	culture = german_transylvanian	religion = catholic }
-	define_pop = {	type = peasants	size = 2.046	culture = dalmatian	religion = catholic }
-	define_pop = {	type = slaves	size = 2.346	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.093	culture = german_transylvanian	religion = catholic }
+	define_pop = {	type = peasants	size = 3.346	culture = aromanian	religion = orthodox }
 }
 pristina = {
 	define_pop = {	type = clergy	size = 0.022	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.195	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.810	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 15.264	culture = serbian	religion = orthodox }
-	define_pop = {	type = slaves	size = 2.346	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.346	culture = aromanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.093	culture = german_transylvanian	religion = catholic }
 }
 prizren = {
 	define_pop = {	type = nobles	size = 0.037	culture = serbian	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.031	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.072	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 5.700	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.925	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 2.700	culture = aromanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 8.885	culture = serbian	religion = orthodox }
 	define_pop = {	type = tribesmen	size = 0.170	culture = romani_culture	religion = orthodox }
 }
@@ -27012,11 +27012,10 @@ podgorica = {
 }
 bar_cg = {
 	define_pop = {	type = clergy	size = 0.011	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.786	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.160	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.325	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 4.800	culture = serbian	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.303	culture = dalmatian	religion = catholic }
+	define_pop = {	type = peasants	size = 3.886	culture = illyrikoi_greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 4.950	culture = serbian	religion = orthodox }
+	define_pop = {	type = peasants	size = 1.503	culture = dalmatian	religion = catholic }
 }
 gradina = {
 	define_pop = {	type = clergy	size = 0.010	culture = serbian	religion = orthodox }
@@ -27431,7 +27430,7 @@ balkan_mountains2 = {
 edessa = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 8.115	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.021	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.021	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 2.575	culture = sclavene	religion = br_slavic_religion }
 }
 giannitsa = {
@@ -27457,7 +27456,7 @@ kilkis = {
 veria = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 13.094	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.364	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.364	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 1.275	culture = sclavene	religion = br_slavic_religion } #religion is so they can be slaves
 }
 thessaloniki = {
@@ -27509,7 +27508,7 @@ kavala = {
 rentina = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 13.374	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.887	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.887	culture = sclavene	religion = br_slavic_religion }
 }
 thasos = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
@@ -27583,18 +27582,17 @@ kicevo = {
 	define_pop = {	type = peasants	size = 6.482	culture = aromanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.739	culture = bulgarian	religion = bogomilism }
 	define_pop = {	type = tribesmen	size = 4.470	culture = bulgarian	religion = bogomilism }
-	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = bogomilism }
 }
 ohrid = {
 	define_pop = {	type = nobles	size = 0.017	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.091	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = burghers	size = 1.839	culture = boulgaroi	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.897	culture = boulgaroi religion = orthodox }
-	define_pop = {	type = peasants	size = 6.439	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 6.639	culture = aromanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 9.198	culture = bulgarian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 1.916	culture = romanyoti religion = judaism }
-	define_pop = {	type = peasants	size = 4.439	culture = albanian	religion = catholic }
-	define_pop = {	type = tribesmen	size = 1.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 4.225	culture = albanian	religion = bogomilism }
 	define_pop = {	type = tribesmen	size = 0.450	culture = romani_culture	religion = orthodox }
 }
 tetovo = {
@@ -27603,7 +27601,7 @@ tetovo = {
 	define_pop = {	type = peasants	size = 0.897	culture = boulgaroi religion = orthodox }
 	define_pop = {	type = tribesmen	size = 3.482	culture = serbian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 6.741	culture = bulgarian	religion = bogomilism }
-	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = bogomilism }
 }
 lake_ohrid = {
 }
@@ -27621,35 +27619,35 @@ pindus_mountains8 = {
 }
 grevena = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.294	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.771	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.294	culture = greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.771	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = tribesmen	size = 2.107	culture = arvanite	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.224	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.224	culture = aromanian	religion = orthodox }
 }
 kastoria = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.680	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.579	culture = aromanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 2.680	culture = greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = br_slavic_religion }
+	define_pop = {	type = peasants	size = 4.579	culture = aromanian	religion = bogomilism }
 	define_pop = {	type = tribesmen	size = 1.790	culture = bulgarian	religion = bogomilism }
 }
 servia = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.613	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 1.275	culture = sclavene	religion = br_slavic_religion } #religion is so they can be slaves
 }
 siatista = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.309	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.171	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.309	culture = greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.171	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = tribesmen	size = 2.190	culture = arvanite	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.983	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.983	culture = aromanian	religion = orthodox }
 }
 ostrovo = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.466	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 3.810	culture = aromanian	religion = bogomilism }
 	define_pop = {	type = tribesmen	size = 3.110	culture = bulgarian	religion = bogomilism }
 }
@@ -27666,8 +27664,7 @@ skopje = {
 	define_pop = {	type = peasants	size = 1.897	culture = boulgaroi religion = orthodox }
 	define_pop = {	type = peasants	size = 9.261	culture = serbian	religion = orthodox }
 	define_pop = {	type = peasants	size = 14.120	culture = bulgarian	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.439	culture = albanian	religion = catholic }
-	define_pop = {	type = tribesmen	size = 1.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 3.225	culture = albanian	religion = bogomilism }
 }
 prosek = {
 	define_pop = {	type = nobles	size = 0.017	culture = boulgaroi	religion = orthodox }
@@ -28034,13 +28031,12 @@ tsepina = {
 }
 durres = {
 	define_pop = {	type = nobles	size = 0.028	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = clergy	size = 0.032	culture = latinoi	religion = catholic }
 	define_pop = {	type = clergy	size = 0.060	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = burghers	size = 0.190	culture = romanyoti	religion = judaism }
 	define_pop = {	type = burghers	size = 0.622	culture = latinoi	religion = catholic }
 	define_pop = {	type = burghers	size = 2.249	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = burghers	size = 1.749	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 8.092	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 6.092	culture = albanian	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.197	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 14.197	culture = illyrikoi_greek_culture	religion = orthodox }
 	define_pop = {	type = soldiers	size = 0.097	culture = varangian	religion = orthodox }
@@ -28050,82 +28046,79 @@ durres = {
 }
 ballsh = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 7.246	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.733	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.164	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 7.646	culture = illyrikoi_greek_culture	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.533	culture = albanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.864	culture = albanian	religion = bogomilism }
 }
 berat = {
 	define_pop = {	type = nobles	size = 0.009	culture = illyrikoi_greek_culture	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.024	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 7.048	culture = albanian	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.209	culture = aromanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 3.414	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 6.248	culture = albanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 2.809	culture = aromanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.814	culture = albanian	religion = bogomilism }
 }
 debar = {
-	define_pop = {	type = nobles	size = 0.009	culture = albanian	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 9.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 2.328	culture = albanian	religion = orthodox }
-	define_pop = {	type = peasants	size = 7.508	culture = bulgarian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 11.925	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 3.328	culture = albanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 4.208	culture = bulgarian	religion = orthodox }
 	define_pop = {	type = peasants	size = 1.743	culture = illyrikoi_greek_culture	religion = orthodox }
 }
 devol = {
 	define_pop = {	type = clergy	size = 0.011	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 3.586	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.782	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 1.194	culture = bulgarian	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.990	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.686	culture = illyrikoi_greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 4.225	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 5.690	culture = aromanian	religion = orthodox }
 }
 elbasan = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 6.132	culture = albanian	religion = catholic }
-	define_pop = {	type = tribesmen	size = 11.925	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 9.132	culture = albanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 8.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 1.743	culture = illyrikoi_greek_culture	religion = orthodox }
 }
 kavaje = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.503	culture = illyrikoi_greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.517	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.002	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 2.002	culture = albanian	religion = bogomilism }
 }
 kruje = {
 	define_pop = {	type = clergy	size = 0.011	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.286	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 6.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 8.350	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 8.925	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 7.850	culture = albanian	religion = orthodox }
 }
 tirana = {
 	define_pop = {	type = clergy	size = 0.011	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.860	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 4.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 4.869	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 7.225	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 5.869	culture = albanian	religion = orthodox }
 }
 shkoder = {
 	define_pop = {	type = clergy	size = 0.011	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.286	culture = illyrikoi_greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 2.976	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 3.925	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 2.976	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 3.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 9.167	culture = serbian	religion = orthodox }
 }
 dukagjini = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 7.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 7.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 2.286	culture = serbian religion = orthodox }
 	define_pop = {	type = peasants	size = 1.743	culture = illyrikoi_greek_culture	religion = orthodox }
 }
 has = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 5.952	culture = albanian	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 6.925	culture = albanian	religion = catholic }
+	define_pop = {	type = peasants	size = 5.952	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 6.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 5.841	culture = serbian	religion = orthodox }
 	define_pop = {	type = peasants	size = 1.743	culture = illyrikoi_greek_culture	religion = orthodox }
 }
 koman = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 8.925	culture = albanian	religion = catholic }
-	define_pop = {	type = peasants	size = 2.429	culture = albanian	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 8.925	culture = albanian	religion = bogomilism }
+	define_pop = {	type = peasants	size = 2.429	culture = albanian	religion = catholic }
 	define_pop = {	type = peasants	size = 5.841	culture = serbian	religion = orthodox }
 	define_pop = {	type = peasants	size = 1.743	culture = illyrikoi_greek_culture	religion = orthodox }
 }
@@ -28133,7 +28126,7 @@ lezha = {
 	define_pop = {	type = clergy	size = 0.011	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.586	culture = illyrikoi_greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.186	culture = serbian religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.925	culture = albanian	religion = catholic }
+	define_pop = {	type = tribesmen	size = 2.925	culture = albanian	religion = bogomilism }
 	define_pop = {	type = peasants	size = 1.037	culture = albanian	religion = catholic }
 	define_pop = {	type = peasants	size = 1.135	culture = dalmatian religion = catholic }
 }
@@ -28184,7 +28177,7 @@ karpenisi = {
 loidoriki = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.281	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 3.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.150	culture = sclavene	religion = br_slavic_religion }
 }
 nafpaktos = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
@@ -28196,7 +28189,7 @@ salona = {
 	define_pop = {	type = clergy	size = 0.017	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 0.982	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 8.632	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.150	culture = sclavene	religion = br_slavic_religion }
 }
 vonitsa = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
@@ -28371,10 +28364,10 @@ farsala = {
 }
 karditsa = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.807	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.807	culture = greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.771	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = tribesmen	size = 2.031	culture = arvanite	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.599	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.599	culture = aromanian	religion = orthodox }
 	define_pop = {	type = slaves	size = 1.250	culture = sclavene	religion = br_slavic_religion }
 }
 stomio = {
@@ -28383,10 +28376,10 @@ stomio = {
 }
 trikala = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.943	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.771	culture = sclavene	religion = orthodox }
+	define_pop = {	type = peasants	size = 3.943	culture = greek_culture	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.771	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = tribesmen	size = 2.275	culture = arvanite	religion = orthodox }
-	define_pop = {	type = peasants	size = 4.555	culture = aromanian	religion = orthodox }
+	define_pop = {	type = peasants	size = 5.555	culture = aromanian	religion = orthodox }
 }
 tyrnavos = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
@@ -28397,7 +28390,7 @@ mount_olympos = {
 patras = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.003	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 0.450	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.450	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 0.539	culture = latinoi	religion = catholic }
 	define_pop = {	type = slaves	size = 1.250	culture = sclavene	religion = br_slavic_religion }
 }
@@ -28410,51 +28403,51 @@ chalandritsa = {
 kalavryta = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.868	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 4.950	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 4.950	culture = sclavene	religion = br_slavic_religion }
 }
 vostitsa = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.373	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.150	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 1.575	culture = sclavene	religion = br_slavic_religion }
 }
 tripolitsa = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.972	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.690	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.690	culture = sclavene	religion = br_slavic_religion }
 }
 karytaina = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.186	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 5.950	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 5.950	culture = sclavene	religion = br_slavic_religion }
 }
 veligosti = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.610	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 3.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.150	culture = sclavene	religion = br_slavic_religion }
 }
 argos = {
 	define_pop = {	type = nobles	size = 0.008	culture = latinoi	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.017	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 4.450	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.750	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.750	culture = sclavene	religion = br_slavic_religion }
 }
 astros = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.782	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.750	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.750	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 1.575	culture = sclavene	religion = br_slavic_religion }
 }
 ermioni = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.360	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.150	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 0.239	culture = latinoi	religion = catholic }
 }
 nafplio = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.253	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 0.750	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 0.750	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 0.839	culture = latinoi	religion = catholic }
 }
 corinth = {
@@ -28473,13 +28466,13 @@ corinth = {
 damala = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.572	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.250	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.250	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 0.839	culture = latinoi	religion = catholic }
 }
 xylokastro = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.210	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 2.150	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.150	culture = sclavene	religion = br_slavic_religion }
 }
 peloponnesian_mountains1 = {
 }
@@ -28493,7 +28486,7 @@ andravida = {
 andritsaina = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.353	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 3.750	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 3.750	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = slaves	size = 1.575	culture = sclavene	religion = br_slavic_religion }
 }
 pontikokastro = {
@@ -28529,7 +28522,7 @@ monemvasia = {
 oitylo = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.272	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 1.822	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.822	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 1.565	culture = greek_culture	religion = hellenism_religion }
 }
 kalamata = {
@@ -28537,7 +28530,7 @@ kalamata = {
 	define_pop = {	type = clergy	size = 0.080	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.565	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.065	culture = greek_culture	religion = hellenism_religion }
-	define_pop = {	type = tribesmen	size = 2.866	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 2.866	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 0.412	culture = romanyoti	religion = judaism }
 	define_pop = {	type = clergy	size = 0.018	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 1.839	culture = latinoi	religion = catholic }
@@ -28546,12 +28539,12 @@ kyparissia = {
 	define_pop = {	type = clergy	size = 0.008	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.508	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 1.765	culture = greek_culture	religion = hellenism_religion }
-	define_pop = {	type = tribesmen	size = 1.450	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 1.450	culture = sclavene	religion = br_slavic_religion }
 }
 leuktron = {
 	define_pop = {	type = clergy	size = 0.010	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.614	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = tribesmen	size = 4.253	culture = sclavene	religion = orthodox }
+	define_pop = {	type = tribesmen	size = 4.253	culture = sclavene	religion = br_slavic_religion }
 	define_pop = {	type = peasants	size = 1.565	culture = greek_culture	religion = hellenism_religion }
 }
 modon = {
@@ -31521,7 +31514,7 @@ kalecik = {
 	define_pop = {	type = clergy	size = 0.075	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 9.158	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 3.465	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 2.679	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia.
+	#define_pop = {	type = peasants	size = 2.679	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia.
 	define_pop = {	type = tribesmen	size = 0.170	culture = romani_culture	religion = miaphysite }
 }
 karakecili = {
@@ -31534,7 +31527,7 @@ polatli = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.257	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 2.107	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 1.564	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia.
+	#define_pop = {	type = peasants	size = 1.564	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia.
 	define_pop = {	type = tribesmen	size = 0.160	culture = romani_culture	religion = miaphysite }
 }
 beysehir = {
@@ -31642,7 +31635,7 @@ emirdag = {
 	define_pop = {	type = peasants	size = 3.881	culture = greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 10.902	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 2.279	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 2.445	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 2.445	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 sandikli = {
 	define_pop = {	type = peasants	size = 4.033	culture = greek_culture	religion = orthodox }
@@ -31654,7 +31647,7 @@ seyitgazi = {
 	define_pop = {	type = peasants	size = 3.881	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.655	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 2.175	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 2.957	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 2.957	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 suhut = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
@@ -31761,26 +31754,26 @@ sivrihisar = {
 	define_pop = {	type = peasants	size = 1.881	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.451	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 1.952	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 1.719	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 1.719	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 beypazari = {
 	define_pop = {	type = clergy	size = 0.76	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 6.968	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
-	#define_pop = {	type = peasants	size = 1.406	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 1.406	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 bozan = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 4.928	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 10.347	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 2.798	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 2.849	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 2.849	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 kaymaz = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 2.881	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.160	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 1.902	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 1.651	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 1.651	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 kibrus = {
 	define_pop = {	type = peasants	size = 9.747	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
@@ -31795,7 +31788,7 @@ mihaliccik = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 9.957	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 1.978	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 1.759	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 1.759	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 koroglu_mountains_1 = {
 }
@@ -32198,7 +32191,7 @@ balikesir = {
 	define_pop = {	type = nobles	size = 0.018	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = clergy	size = 0.013	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 17.191	culture = greek_culture	religion = orthodox }
-	#define_pop = {	type = peasants	size = 5.686	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 5.686	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 	define_pop = {	type = peasants	size = 0.654	culture = romanyoti	religion = judaism }
 }
 balya = {
@@ -32220,7 +32213,7 @@ bergama = {
 }
 bigadic = {
 	define_pop = {	type = peasants	size = 22.148	culture = greek_culture	religion = orthodox }
-	#define_pop = {	type = peasants	size = 7.561	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 7.561	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 edremit = {
 	define_pop = {	type = clergy	size = 0.076	culture = greek_culture	religion = orthodox }
@@ -32230,7 +32223,7 @@ edremit = {
 manyas = {
 	define_pop = {	type = clergy	size = 0.005	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 15.569	culture = greek_culture	religion = orthodox }
-	#define_pop = {	type = peasants	size = 2.125	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 2.125	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 mihalic = {
 	define_pop = {	type = clergy	size = 0.005	culture = greek_culture	religion = orthodox }
@@ -32298,7 +32291,7 @@ aslanapa = {
 	define_pop = {	type = peasants	size = 9.913	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 6.813	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.266	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 5.295	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 5.295	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 domanic = {
 	define_pop = {	type = peasants	size = 15.831	culture = greek_culture	religion = orthodox }
@@ -32323,7 +32316,7 @@ tavsanli = {
 	define_pop = {	type = peasants	size = 9.813	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 7.813	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 5.522	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 5.583	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 5.583	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 sultanonu = {
 	define_pop = {	type = clergy	size = 0.036	culture = greek_culture	religion = orthodox }
@@ -32361,7 +32354,7 @@ nalli = {
 	define_pop = {	type = peasants	size = 3.425	culture = greek_culture religion = orthodox }
 	define_pop = {	type = peasants	size = 7.226	culture = anatolian_greek_culture	religion = orthodox } #BR EDIT
 	define_pop = {	type = peasants	size = 3.123	culture = armenian_culture	religion = miaphysite }
-	#define_pop = {	type = peasants	size = 2.667	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 2.667	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 sogut = {
 	define_pop = {	type = nobles	size = 0.009	culture = greek_culture	religion = orthodox }
@@ -32751,7 +32744,7 @@ dinar = {
 	define_pop = {	type = clergy	size = 0.075	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 7.134	culture = greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 9.103	culture = anatolian_greek_culture	religion = orthodox }
-	#define_pop = {	type = peasants	size = 3.268	culture = sclavene	religion = orthodox } #Slavs, forcibly resettled to Anatolia. 
+	#define_pop = {	type = peasants	size = 3.268	culture = sclavene	religion = br_slavic_religion } #Slavs, forcibly resettled to Anatolia. 
 }
 egirdir = {
 	define_pop = {	type = clergy	size = 0.075	culture = greek_culture	religion = orthodox }
