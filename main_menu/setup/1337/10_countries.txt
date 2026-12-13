@@ -12682,10 +12682,8 @@ countries = {
 			}
 		}
 
-		accepted_cultures = {
-			aromanian 
-		}
 		tolerated_cultures = {
+			aromanian
 			latinoi
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
@@ -12800,7 +12798,7 @@ countries = {
 		country_rank = rank_duchy
 		liturgical_language = koine_dialect
 
-		accepted_cultures = {
+		tolerated_cultures = {
 			aromanian
 		}
 
@@ -55131,10 +55129,11 @@ countries = {
 			heir_selection = dynastic_elective_succession
 		}
 		country_rank = rank_county
-		accepted_cultures = {
+		tolerated_cultures = {
 			aromanian
 		}
-		tolerated_cultures = {
+		discriminated_culture = {
+			sclavene
 			bulgarian
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
@@ -55165,7 +55164,7 @@ countries = {
 			ruler_term = { character = br_ere_rdm_character_100 start_date = 1329.9.25 } 
 		}
 		country_rank = rank_county
-		accepted_cultures = {
+		tolerated_cultures = {
 			aromanian
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
