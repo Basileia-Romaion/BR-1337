@@ -389,7 +389,7 @@ REPLACE_OR_CREATE:HAB_f = {
 }
 
 REPLACE_OR_CREATE:WAL_f = {
-	level = 3
+	level = 2
 	required_locations_fraction = 0.75
 	rule = historical
 	
@@ -414,4 +414,23 @@ REPLACE_OR_CREATE:WAL_f = {
 		#set_country_rank_effect = { rank = country_rank:rank_kingdom }
         #trigger_event_non_silently = placeholder_event
     }
+}
+
+REPLACE_OR_CREATE:TUR_f = {
+	level = 3 #was 4, moved to 3 so they can form persia
+	rule = historical
+
+	potential = {
+		always = no #Formed by event
+	}
+
+	allow = {
+	}
+
+	tag = TUR
+
+	regions = {
+	}
+	form_effect = {
+	}
 }
