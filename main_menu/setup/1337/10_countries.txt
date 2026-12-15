@@ -19725,10 +19725,11 @@ countries = {
 			army_tradition = 100
 		}
 		tolerated_cultures = {
-			algerian
 			kabyle
 			chaoui
 			mustaarabi
+			african_greek_culture
+			african_latin_culture
 		}
 
 		capital = tunis
@@ -20199,7 +20200,7 @@ countries = {
 		}
 
 		own_control_integrated = {
-			gabes ajim medenine 
+			gabes medenine 
 			zuwarah tataouine zarzis 
 		}
 
@@ -20291,7 +20292,7 @@ countries = {
 	#Tripoli - TRP
 	TRP = {
 		own_control_core = {
-			tripoli al_kadwa ghariyan zawiya
+			tripoli al_kadwa ghariyan zawiya ajim
 		}
 
 		starting_technology_level = 3
@@ -20324,6 +20325,7 @@ countries = {
 		tolerated_cultures = {
 			eastern_amazigh
 			mustaarabi
+			african_greek_culture
 		}
 
 		capital = tripoli
@@ -33341,6 +33343,7 @@ countries = {
 		}
 
 		accepted_cultures = {
+			greek_culture
 			latinoi
 		}
 
@@ -33351,6 +33354,7 @@ countries = {
 			war_exhaustion = 2
 		}
 
+		culture = cypriot_greek_culture
 		liturgical_language = koine_dialect
 		capital = nicosia_cyp
 		country_rank = rank_duchy

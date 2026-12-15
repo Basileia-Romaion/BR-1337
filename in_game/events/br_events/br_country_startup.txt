@@ -1719,14 +1719,6 @@ br_country_startup.7 = {
 				}
 				change_max_raw_material_workers = 1
 			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
-			}
 		}
 		c:AN1 ?= {
 			every_owned_location = {
@@ -1801,14 +1793,6 @@ br_country_startup.7 = {
 				}
 				change_prosperity = prosperity_mild_penalty
 			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
-			}
 		}
 		c:AN5 ?= {
 			every_owned_location = {
@@ -1839,14 +1823,6 @@ br_country_startup.7 = {
 					location_rank = location_rank:rural_settlement
 				}
 				change_prosperity = prosperity_mild_penalty
-			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
 			}
 		}
 		c:AN8 ?= {
