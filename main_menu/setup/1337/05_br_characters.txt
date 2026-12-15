@@ -1577,6 +1577,37 @@ character_db={
 		dynasty = sratsimir_dynasty
 		tag = SE0
 	}
+ #Kamonas
+	br_balkan_rdm_character_7 = {
+		first_name = { name = "random" }
+		culture = illyrikoi_greek_culture
+		religion = bogomilism
+		birth_date = 1305.1.1
+		birth = durres
+		dynasty = kamonas_dynasty
+		tag = ALB
+	}
+	br_balkan_rdm_character_8 = {
+		first_name = { name = "random" }
+		culture = illyrikoi_greek_culture
+		religion = bogomilism
+		birth_date = 1321.1.1
+		birth = durres
+		father = br_balkan_rdm_character_7
+		dynasty = kamonas_dynasty
+		tag = ALB
+	}
+	br_balkan_rdm_character_9 = {
+		first_name = { name = "random" }
+		female = yes
+		culture = illyrikoi_greek_culture
+		religion = bogomilism
+		birth_date = 1322.1.1
+		birth = durres
+		father = br_balkan_rdm_character_7
+		dynasty = kamonas_dynasty
+		tag = ALB
+	}
 #Caucasia
 	br_caucasian_rdm_character_1 = {
 		first_name = { name = "random" }
