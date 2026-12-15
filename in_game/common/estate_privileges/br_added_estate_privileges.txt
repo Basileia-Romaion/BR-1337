@@ -1400,12 +1400,34 @@
 
 	br_albanian_tribes_privilege = {
 		estate = tribes_estate
-		icon = tribes_tribal_levies
+		icon = tribes_pasture_access
 		potential = {
 			culture = culture:albanian
 		}
 		country_modifier = {
 			global_tribes_estate_power = 2.5
+			tribes_estate_target_satisfaction = large_privilege_target_satisfaction
+			tribes_estate_levy_size = 1
+			levy_maintenance_modifier = -0.5
+			monthly_towards_free_subjects = societal_value_large_monthly_move
+			monthly_towards_decentralization = societal_value_monthly_move
+			global_tribal_promotion = -0.5
+			tribes_estate_allowed_leading_military = yes
+			tribes_estate_allowed_private_army = yes
+		}
+		ai_weight = {
+			add = 25
+		}
+	}
+
+	br_vlachian_tribes_privilege = {
+		estate = tribes_estate
+		icon = tribes_pasture_access
+		potential = {
+			culture = culture:aromanian
+		}
+		country_modifier = {
+			global_tribes_estate_power = 1
 			tribes_estate_target_satisfaction = large_privilege_target_satisfaction
 			tribes_estate_levy_size = 1
 			levy_maintenance_modifier = -0.5

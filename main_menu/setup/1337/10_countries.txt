@@ -12226,7 +12226,7 @@ countries = {
 		culture = latinoi
 		religion = catholic
 		accepted_cultures = {
-			greek_culture
+			cretan_greek_culture
 		}
 
 		currency_data = {
@@ -12411,7 +12411,11 @@ countries = {
 			war_exhaustion = 4
 		}
 
-		culture = greek_culture
+		accepted_cultures = {
+			greek_culture
+		}
+
+		culture = morean_greek_culture
 		religion = orthodox
 		country_rank = rank_county
 		court_language = achaean_dialect
@@ -12512,7 +12516,7 @@ countries = {
 		}
 		culture = latinoi
 		accepted_cultures = {
-			greek_culture
+			epirot_greek_culture
 		}
 		capital = cephalonia
 		court_language = venetian_dialect
@@ -12638,10 +12642,11 @@ countries = {
 	
 	EPI = { #BR EDITED
 		own_control_core = {
-			angelokastron vonitsa arta preveza parga ioannina pyli karpenisi
-			kleisoura_epirus butrint argyrokastro avlonya konitsa
+			angelokastron vonitsa arta preveza parga ioannina karpenisi
+			butrint argyrokastro avlonya
 		}
 		our_cores_conquered_by_others = {
+			kleisoura_epirus konitsa pyli
 			zakynthos leukas cephalonia corfu
 			salona nafpaktos loidoriki
 		}
@@ -12682,6 +12687,9 @@ countries = {
 			}
 		}
 
+		accepted_cultures = {
+			greek_culture
+		}
 		tolerated_cultures = {
 			aromanian
 			latinoi
@@ -12692,7 +12700,7 @@ countries = {
 			#inflation = 0.1
 			war_exhaustion = 6
 		}
-
+		culture = epirot_greek_culture
 		liturgical_language = koine_dialect
 
 		country_rank = rank_duchy
@@ -13275,34 +13283,16 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
+			ruler = br_balkan_rdm_character_7
+			ruler_term = { character = br_balkan_rdm_character_7 start_date = 1331.1.1 }
 
-			ruler = mzk_andrea_ii_muzaka
-
-			ruler_term = { character = mzk_andrea_i_muzaka start_date = 1279.1.1 end_date = 1319.1.1 regnal_number = 1 }
-			ruler_term = { character = mzk_teodor_i_muzaka start_date = 1319.1.1 end_date = 1331.1.1 regnal_number = 1 }
-			ruler_term = { character = mzk_andrea_ii_muzaka start_date = 1331.1.1 regnal_number = 2 }
-
-			regnal_numbers = {
-				name_andrew = 2
-				name_theodore = 1
-			}
 			reforms = {
 				local_army_organization
 			}
 			privilege = {
 				peasants_allowed_weapons_privilege
-				peasants_free_peasantry
-				peasants_protected_faith
-				access_to_royal_and_ecclesiastical_courts
-				peasants_in_administration
-				peasants_autonomous_villages
 				peasants_yeomanry
-
-				tribes_land_rights
-				tribes_allow_gatherings
-				tribes_pasture_access
 				tribes_tribal_levies
-				tribes_protected_faith
 				br_albanian_tribes_privilege
 			}
 			centralization_vs_decentralization = 75
@@ -13314,11 +13304,12 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			aromanian
+			illyrikoi_greek_culture
 		}
+		religion = bogomilism
 		country_rank = rank_duchy
 		capital = kruje
-		dynasty = muzakajt_dynasty
+		dynasty = kamonas_dynasty
 	}
 
 	THP = {
@@ -13370,14 +13361,13 @@ countries = {
 
 			
 		}
-
 		capital = kruje
 		dynasty = thopia_dynasty
 	}
 
 	MZK = {
-		our_cores_conquered_by_others = {
-			debar
+		own_control_core = {
+			berat
 		}
 
 		starting_technology_level = 3
@@ -13431,6 +13421,7 @@ countries = {
 
 		tolerated_cultures = {
 			aromanian
+			illyrikoi_greek_culture
 		}
 
 		capital = berat
@@ -13542,8 +13533,11 @@ countries = {
 			individualism_vs_communalism = 75
 			outward_vs_inward = 100
 		}
-
-		capital = kavaje
+		tolerated_cultures = {
+			aromanian
+			illyrikoi_greek_culture
+		}
+		capital = devol
 		dynasty = mataranga_dynasty
 	}
 
@@ -14341,12 +14335,16 @@ countries = {
 		}
 		country_rank = rank_duchy
 		liturgical_language = koine_dialect
+		accepted_cultures = {
+			greek_culture
+		}
 		currency_data = { #From ongoing civil war and turkic raiding
 			stability = -5
 			government_power = -5
 			#inflation = 0.1
 			war_exhaustion = 4
 		}
+		culture = morean_greek_culture
 		capital = mystras
 	}
 	
@@ -54358,7 +54356,10 @@ countries = {
 			ruler_term = { character = br_ere_rdm_character_96 start_date = 1329.9.25 }
 			#heir_selection = dynastic_elective_succession
 		}
-
+		
+		accepted_cultures = {
+			morean_greek_culture
+		}
 		tolerated_cultures = {
 			latinoi
 		}
@@ -54375,13 +54376,14 @@ countries = {
 	}
 
 	HE2 = {
-		#type = pop
-		our_cores_conquered_by_others = {
+		type = pop
+		add_pops_from_locations = {
+			kyparissia
+			vostitsa
+			pontikokastro
 			andritsaina kalavryta
-			pontikokastro 
 		}
 		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
 		include = "eurasian_orthodox_tribe"
 		starting_technology_level = 3
 		government = {
@@ -54399,20 +54401,20 @@ countries = {
 				br_slavic_tribes_privilege
 			}
 		}
-		capital = andritsaina
+		#capital = andritsaina
 	}
 
 	HE3 = {
-		our_cores_conquered_by_others = {
+		type = pop
+		add_pops_from_locations = {
 			karytaina
-			veligosti 
+			veligosti
 			leuktron
-			tripolitsa 
-			oitylo 
+			tripolitsa
+			oitylo
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
 		include = "eurasian_orthodox_tribe"
 		government = {
 			type = tribe
@@ -54430,7 +54432,99 @@ countries = {
 				br_slavic_tribes_privilege
 			}
 		}
-		capital = karytaina
+		#capital = karytaina
+	}
+
+	WA3 = {
+		our_cores_conquered_by_others = {
+			trikala karditsa
+			grevena siatista kastoria
+			kleisoura_epirus konitsa
+			pyli karpenisi
+			devol
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		country_rank = rank_duchy
+		capital = trikala
+	}
+
+	WA4 = {
+		#type = pop
+		own_control_core = {
+			kleisoura_epirus konitsa
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		accepted_cultures = { epirot_greek_culture }
+		country_rank = rank_county
+		capital = konitsa
+	}
+
+	WA5 = {
+		#type = pop
+		own_control_core = {
+			pyli
+		}
+		our_cores_conquered_by_others = {
+			karpenisi
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		accepted_cultures = { epirot_greek_culture }
+		country_rank = rank_county
+		capital = pyli
 	}
 
 	HC0 = {
@@ -54582,10 +54676,10 @@ countries = {
 	
 	DYR = { #BR EDITED
 		own_control_core = {
-			berat ballsh kavaje durres
+			ballsh kavaje durres
 		}
 		our_cores_conquered_by_others = {
-			elbasan kruje tirana devol debar
+			elbasan kruje tirana devol debar berat
 			kleisoura_epirus avlonya # butrint argyrokastro konitsa 
 		}
 		
@@ -55131,10 +55225,6 @@ countries = {
 		country_rank = rank_county
 		tolerated_cultures = {
 			aromanian
-		}
-		discriminated_culture = {
-			sclavene
-			bulgarian
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
 			stability = -5

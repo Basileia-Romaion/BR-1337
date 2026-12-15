@@ -480,6 +480,12 @@ diplomacy_manager = {
     # state_bank
 
     #Sub dependencies
+    dependency = { first = DYR second = MZK subject_type = vassal }
+    dependency = { first = DYR second = MTR subject_type = vassal }
+    dependency = { first = EPI second = WA4 subject_type = vassal }
+    dependency = { first = EPI second = WA5 subject_type = vassal }
+    dependency = { first = EPI second = DYR subject_type = vassal }
+    #dependency = { first = EPI second = ALB subject_type = br_phorophoros_subject }
     dependency = { first = PAF second = AN30 subject_type = br_thema_subject }
     dependency = { first = PAF second = P2N subject_type = br_thema_subject }
 
@@ -644,10 +650,6 @@ diplomacy_manager = {
     #scripted_mutual = { first = EPI second = S2C type = alliance }
     #Bulgaria
     dependency = { first = BUL second = B1L subject_type = vassal }
-    dependency = { first = B1L second = MZK subject_type = vassal }
-    dependency = { first = DYR second = ANT subject_type = vassal }
-    dependency = { first = DYR second = THP subject_type = vassal }
-    dependency = { first = DYR second = MTR subject_type = vassal }
     dependency = { first = BUL second = WA0 subject_type = vassal }
     dependency = { first = BUL second = WA1 subject_type = vassal }
     dependency = { first = BUL second = WA2 subject_type = vassal }
