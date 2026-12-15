@@ -1,0 +1,73 @@
+﻿
+REPLACE_OR_CREATE:tick_rate = {
+	default = tick_rate_hourly
+
+	tick_rate_daily = {
+		flag = general_rule
+	}
+
+	tick_rate_hourly = {
+		flag = general_rule
+		flag = hourly_ticks
+	}
+}
+
+REPLACE_OR_CREATE:ai_colonisation_rule = {
+	default = all_countries_colonize #br edit needed for Elysium and Vinland
+	
+	all_countries_colonize = {
+		flag = flavour_rule
+	}
+
+	western_colonisation_only = {
+		flag = flavour_rule
+	}
+}
+
+REPLACE_OR_CREATE:ai_exploration_rule = {
+	default = all_countries_explore #br edit needed for Elysium and Vinland
+	
+	western_exploration_only = {
+		flag = flavour_rule
+	}
+	all_countries_explore = {
+		flag = flavour_rule
+	}
+
+}
+
+REPLACE_OR_CREATE:institution_spawn_rule = {
+	default = institution_spawn_fixed_historical #br edit this is for better balance so western europe doesn't fall behind ERE/ east med or Andalusia. 
+	institution_spawn_plausible = {
+		flag = flavour_rule
+	}
+	institution_spawn_fixed_historical = {
+		flag = flavour_rule
+	}
+	institution_spawn_random_city = {
+		flag = blocks_achievements
+		flag = flavour_rule
+	}
+}
+
+REPLACE_OR_CREATE:institution_could_have_spawned_spread_rule = {
+	default = institution_could_have_spawned_spread_enabled #br edit this feels like a good balance for the game to help balance the change to the above rule.
+	institution_could_have_spawned_spread_enabled = {
+		flag = flavour_rule
+	}
+	institution_could_have_spawned_spread_disabled = {
+		flag = flavour_rule
+	}
+}
+
+#inmersion_mode = {
+	#default = inmersion_mode_hide_events #br change. 
+
+	#inmersion_mode_show_events = {
+		#flag = general_rule
+	#}
+	#inmersion_mode_hide_events = {
+		#flag = inmersion_mode_enabled
+		#flag = general_rule
+	#}
+#}
