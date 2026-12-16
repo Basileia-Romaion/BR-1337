@@ -23285,12 +23285,15 @@ countries = {
 			government_power = 75
 		}
 
-		tolerated_cultures = {
+		accepted = {
 			upper_egyptian_culture
-			coptic_culture #else they be slaves
 			libyan_arabic_culture
 			bedouin_culture
 			eastern_amazigh
+		}
+		tolerated_cultures = {
+			coptic_culture #else they be slaves
+			aegyptian_greek_culture
 			mizrahi
 		}
 		capital = cairo
@@ -33235,9 +33238,13 @@ countries = {
 			size = 1
 		}
 
+		accepted_cultures = {
+			levantine_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			#kurdish_culture
-			#iraqi_culture
+			syriac_culture
+			armenian_culture
 		}
 		currency_data = {
 			gold = 1000
@@ -33488,9 +33495,13 @@ countries = {
 		capital = kilis
 		country_rank = rank_duchy
 		religious_school = ismaili_school
-		tolerated_cultures = {
+		accepted_cultures = {
+			levantine_culture
 			kurdish_culture
-			#syriac_culture
+		}
+		tolerated_cultures = {
+			syriac_culture
+			armenian_culture
 		}
 	}
 	
@@ -33526,7 +33537,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = hasankeyf
@@ -33657,7 +33668,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture			
+			assyrian_culture			
 		}
 
 		capital = duhok
@@ -33704,7 +33715,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = hakkari
@@ -33779,7 +33790,7 @@ countries = {
 
 		tolerated_cultures = {
 			armenian_culture
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = van
@@ -34110,6 +34121,11 @@ countries = {
 		accepted_cultures = { 
 			turkoman_culture
 			farsi_culture
+		}
+		tolerated_cultures = {
+			kurdish_culture
+			iraqi_culture
+			assyrian_culture
 		}
 		currency_data = {
 			gold = 1500
@@ -34663,8 +34679,12 @@ countries = {
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = { 
+			turkoman_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			adhari_culture
+			armenian_culture
 		}
 		country_rank = rank_duchy
 		capital = hadishahr
@@ -34690,8 +34710,12 @@ countries = {
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = { 
+			turkoman_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			adhari_culture
+			armenian_culture
 		}
 		country_rank = rank_duchy
 		capital = beylagan
@@ -34820,8 +34844,12 @@ countries = {
 		}
 		capital = cermik
 		dynasty = doger_dynasty
-		tolerated_cultures = {
+		accepted_cultures = {
 			kurdish_culture
+			turkoman_culture
+		}
+		tolerated_cultures = {
+			armenian_culture
 		}
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
@@ -54966,6 +54994,9 @@ countries = {
 
 		}
 		accepted_cultures = {
+			greek_culture
+		}
+		tolerated_cultures = {
 			syriac_culture
 		}
 		currency_data = {
@@ -57816,6 +57847,12 @@ countries = {
 		religious_school = ismaili_school
 		government = { mysticism_vs_jurisprudence = 25 }
 		capital = damascus
+		tolerated_cultures = {
+			syriac_culture
+			turkoman_culture
+			mizrahi
+			syrenikoi_greek_culture
+		}
 	}
 
 	SY4 = {

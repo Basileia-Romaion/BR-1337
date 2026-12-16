@@ -58,3 +58,27 @@ REPLACE_OR_CREATE:turkoman_culture = {
 	}
 }
 
+REPLACE_OR_CREATE:br_tourkoromaioi_culture = {
+	language = tourkopoulika_dialect
+	color = rgb { 150 210 180 }
+	tags = { greek_gfx turkic_gfx persianate_gfx eastern_mediterranean_and_turkish_gfx central_asian_gfx middle_east_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+		turkic_group
+		roman_group
+	}
+	goods_demand_modifier = {
+		tea = 2
+		saffron = 1.5
+		legumes = 1.2
+		livestock = 1.5
+		olives = 1.2
+	}
+	
+	use_patronym = yes
+
+	dynasty_name_type = descendant	
+}
+
