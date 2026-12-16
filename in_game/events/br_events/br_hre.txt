@@ -83,7 +83,6 @@ br_hre_events.2 = { #Initiale event
 				save_scope_as = iberian_crusade_war
 			}
 		}
-
 		c:POR = {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
@@ -124,7 +123,6 @@ br_hre_events.2 = { #Initiale event
 				war = scope:iberian_crusade_war
 			}
 		}
-
 		international_organization:hre = {
 			add_country_to_international_organization = c:POR
 			add_country_to_international_organization = c:LON
@@ -149,7 +147,6 @@ br_hre_events.2 = { #Initiale event
 			target = c:FRA
 			type = casus_belli:cb_war_against_electors
 		}
-
 		c:FRA = {
 			random_current_war = {
 				limit = {
@@ -164,31 +161,26 @@ br_hre_events.2 = { #Initiale event
 				war = scope:war_against_electors
 			}
 		}
-
 		c:BUR = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-
 		c:PRO = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-
 		c:MLO = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-
 		c:UBV = {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-	
 		c:LOT = {
 			add_country_modifier = {
 				modifier = br_disloyal_army_hre
@@ -199,7 +191,8 @@ br_hre_events.2 = { #Initiale event
 	}
 
 }
-	br_hre_events.3 = { #Win the iberian crusade
+	
+br_hre_events.3 = { #Win the iberian crusade
 	type = country_event
 	title = br_hre_events.3.title
 	desc = br_hre_events.3.desc
@@ -224,15 +217,14 @@ br_hre_events.2 = { #Initiale event
 			value = yes
 		}
 		add_country_modifier = {
-				modifier = br_iberian_crusade_aftermatch_lot
-				years = 15
-				mode = add_and_extend
-			}
-			remove_reform = government_reform:br_aftermatch_louis_iv
-			add_reform = government_reform:br_succesfull_iberian_crusade
-
+			modifier = br_iberian_crusade_aftermatch_lot
+			years = 15
+			mode = add_and_extend
 		}
+		remove_reform = government_reform:br_aftermatch_louis_iv
+		add_reform = government_reform:br_succesfull_iberian_crusade
 	}
+}
 
 br_hre_events.4 = { #win against the electors
 	type = country_event
@@ -263,20 +255,20 @@ br_hre_events.4 = { #win against the electors
 			add_reform = government_reform:br_imperial_authority_restored
 
 			international_organization:hre = {
-	add_policy_to_international_organization = policy:electorate_policy
-	add_policy_to_international_organization = policy:imperial_armory_expanded
-	add_policy_to_international_organization = policy:only_treasury_payment
-	add_policy_to_international_organization = policy:landfriede_rank_2_policy
-	add_policy_to_international_organization = policy:kaisertum_policy
+			add_policy_to_international_organization = policy:electorate_policy
+			add_policy_to_international_organization = policy:imperial_armory_expanded
+			add_policy_to_international_organization = policy:only_treasury_payment
+			add_policy_to_international_organization = policy:landfriede_rank_2_policy
+			add_policy_to_international_organization = policy:kaisertum_policy
 
-	every_international_organization_member = {
-		limit = { NOT = { this = international_organization:hre.leader_country } }
-		remove_opinion = {
-			target = international_organization:hre.leader_country
-			modifier = opinion_hre_passed_controversial_law
+			every_international_organization_member = {
+				limit = { NOT = { this = international_organization:hre.leader_country } }
+				remove_opinion = {
+					target = international_organization:hre.leader_country
+					modifier = opinion_hre_passed_controversial_law
+				}
+			}
 		}
-	}
-}
 	}
 }
 
@@ -300,7 +292,7 @@ br_hre_events.5 = { # Imperial authority restored
 	}
 }
 
-br_hre_events.6 = { # No more feodalism
+br_hre_events.6 = { # No more feudalism
 	type = country_event
 	title = br_hre_events.6.title
 	desc = br_hre_events.6.desc
@@ -340,13 +332,13 @@ br_hre_events.7 = { #Imperial civil war begun
         name = br_hre_events.7.a
 
         international_organization:prince_faction = {
-       leader_country = {
-        declare_war_with_cb = {
-            target = c:LOT
-            type = casus_belli:cb_imperial_civil_war
-           }
-         }
-       }
+			leader_country = {
+				declare_war_with_cb = {
+					target = c:LOT
+					type = casus_belli:cb_imperial_civil_war
+				}
+			}
+		}
 
         # Retrieve the war
         c:LOT = {
@@ -537,7 +529,7 @@ br_hre_events.9 = {
 
 		trigger_event_non_silently = hre.102
 	}
-    }
+}
 
 	
 
