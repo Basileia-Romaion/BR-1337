@@ -647,6 +647,11 @@ diplomacy_manager = {
     #Balkans:
     scripted_mutual = { first = HUN second = POL type = alliance }
     dependency = { first = HUN second = CRO subject_type = dominion }
+
+    dependency = { first = HUN second = TRA subject_type = vassal }
+    dependency = { first = TRA second = SZE subject_type = fiefdom }
+    dependency = { first = TRA second = SBN subject_type = vassal }
+
     #scripted_mutual = { first = EPI second = S2C type = alliance }
     #Bulgaria
     dependency = { first = BUL second = B1L subject_type = vassal }

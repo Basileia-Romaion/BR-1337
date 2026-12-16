@@ -4225,6 +4225,9 @@ countries = {
 		our_cores_conquered_by_others = {
 			amasra tana
 		}
+		own_control_integrated = {
+            mapa copa balzimachi akhtar #dashev
+        }
 
 		starting_technology_level = 3
 		government = {
@@ -18665,10 +18668,8 @@ countries = {
 
 	HUN = {	#Hungary
 		own_control_core = {
-			aiud hunedoara cincu
-			cristuru_secuiesc reghin
 			mezhorje sighet
-			baita carei hodod
+			carei hodod
 			recas semlacu_mare
 			cheresig ineu lipova mako oradea szarvas
 			baja_hungary
@@ -18693,18 +18694,15 @@ countries = {
 			trencin oravsky_podzamok turciansky_svaty_martin liptovsky_mikulas
 			gemer rimavska_sobota levoca lubica presov turna
 			zemplin kosice humenne uzhorod beregovo
-			miercurea_cluc chezdi_osorheiu covasna odorhei gheorgheni
-			bistrita cuhea rakhiv khust sic dej
-			turda targu_mures cetatea_balta felvint cluj
-			fagaras sibiu sebes alba_iulia medias sighisoara brasov sfantu_gheorghe
-			hateg caransebes lugoj deva
-			bihar beius baia_de_aries huedin crasna
+			cuhea rakhiv khust
+			caransebes lugoj
+			bihar beius crasna
 			debrecen nagyboszormeny nagykallo nagyecsed varda szatmar syvlyush zalau baia_mare
 			szolnok eger karcag borsod
 			bekes csanad szeged
 			kovin veliky_beckerek carasova mihalt
 			timisoara arad zarand
-			dabaca baia_crisului gurghiu
+			baia_crisului
 		}
 
 		own_control_integrated = {
@@ -18961,25 +18959,119 @@ countries = {
 		capital = storozhynets
 	}
 
-	TRA = { #Transylvania
+	TRA = { #Transylvania 
+		own_control_core = {
+            dabaca baita dej sic #doboka_province
+            alba_iulia aiud cetatea_balta deva felvint hateg hunedoara #feher_province
+            turda baia_de_aries cluj huedin reghin #torda_province
+            gurghiu #szekelyfold_province
+        }
 		our_cores_conquered_by_others = {
-			dabaca baita bistrita dej sic #doboka_province
-			alba_iulia aiud cetatea_balta deva felvint hateg hunedoara #feher_province
-			turda baia_de_aries cluj huedin reghin #torda_province
+			bistrita #doboka_province
 			sibiu brasov cincu fagaras medias sebes sighisoara #kiralyfold_province
-			targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni gurghiu odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
+			targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
 		}
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
-		include = "eastern_european_catholic_monarchy_no_auxilium_no_coast_not_present"
+		include = "eastern_european_monarchy_no_coast"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
 		country_rank = rank_duchy
-		capital = huedin
+		capital = alba_iulia #huedin
 	}
+
+	SZE = { #Székelyland
+        own_control_core = {
+            targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
+        }
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+        }
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
+        capital = cristuru_secuiesc
+    }
+
+    SBN = { #Siebenbürgen
+        own_control_core = {
+            sibiu brasov cincu fagaras medias sebes sighisoara #kiralyfold_province
+            bistrita #doboka_province
+        }
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+        }
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
+        capital = brasov
+    }
+
+	POD = {
+        #Podolia
+        own_control_core = {
+            bratslav balta bershad drahushiv karabul savran
+            torhovytsia teplyk tsybuliv uman zavallia
+            vinnytsia buzhskyi pohrebyshche sokilets
+        }
+        our_cores_conquered_by_others = {
+            ushytsia khmilnyk letychiv mezhybozhe mohyliv_podilskyi rov
+            bakota horodok kamianets_podilskyi zalishchyky hotin
+        }
+
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+
+            privilege = {
+                #Burghers
+                novi_fori
+                market_fairs
+            }
+        }
+
+        liturgical_language = church_slavonic_language
+
+        tolerated_cultures = {
+            volhynian_culture
+            halychian_culture
+        }
+
+        capital = bratslav
+        country_rank = rank_duchy
+    }
 
 	CLI = {	#Cilli
 		own_control_core = {
@@ -51834,13 +51926,13 @@ countries = {
 	}
 
 	CPA = { #Copa
-		own_control_core = {
-			copa akhtar 
+		our_cores_conquered_by_others = {
+			copa akhtar
 		}
 
 		starting_technology_level = 3
 		include = "expl_christian_caucasus"
-		include = "eurasian_orthodox_tribe"
+		include = "eurasian_horde_not_present"
 		government = {
 			ruler = random
 		}
@@ -51852,17 +51944,13 @@ countries = {
 	}
 
 	HTY = { #Hatukay
-		own_control_core = {
-			mapa
-		}
-
 		our_cores_conquered_by_others = {
-			taman
+			taman mapa
 		}
 
 		starting_technology_level = 3
 		include = "expl_christian_caucasus"
-		include = "eurasian_orthodox_tribe"
+		include = "eurasian_horde_not_present"
 		government = {
 			ruler = random
 		}
