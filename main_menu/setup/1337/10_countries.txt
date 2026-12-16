@@ -5317,7 +5317,7 @@ countries = {
 			ballycastle
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		include = "expl_western_europe"
 
 		government = {
@@ -5548,7 +5548,7 @@ countries = {
 			ruler = clr_ulick_de_burgh_of_annaghkeen
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = galway
 		accepted_cultures = { irish }
 	}
@@ -5564,7 +5564,7 @@ countries = {
 			ruler = cwm_edmond_mac_an_iarla_de_burgh
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = castleconnell
 		tolerated_cultures = { irish }
 	}
@@ -5590,19 +5590,11 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler_term = {	 character = uls_walter_de_burgh start_date = 1271.7.28	end_date = 1312.1.1 }
-			ruler_term = {	 character = uls_richard_og_de_burgh_2nd_earl_ulster start_date = 1312.1.1	end_date = 1326.7.29 }
-			ruler_term = {	 character = uls_william_donn_de_burgh_3rd_earl_ulster start_date = 1326.7.29	end_date = 1333.6.6 }
-
-			regency = lordship_of_ireland_regency
-			active_regent = eng_edward_iii
-			start_regency_date = 1333.6.6
-			end_regency_date = 1350.3.5
-			heir = uls_elizabeth_de_burgh_4th_countess_ulster
+			ruler = random
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = carrickfergus
 	}
 	MYO = { # Mayo
@@ -5617,7 +5609,7 @@ countries = {
 			ruler = myo_edmond_albanach_de_burgh
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = castlebar
 		accepted_cultures = { irish }
 	}
@@ -5634,7 +5626,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = clonmel
 	}
 	DCI = { # Decies
@@ -5651,7 +5643,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = carrickbeg
 	}
 	DMS = { # Desmond
@@ -5677,7 +5669,7 @@ countries = {
 			irish
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = youghal
 	}
 	KID = { # Kildare
@@ -5699,7 +5691,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = kildare
 	}
 	UMH = { #Umhaill Owill

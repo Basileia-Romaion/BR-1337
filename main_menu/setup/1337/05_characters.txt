@@ -2307,7 +2307,7 @@ character_db={
 	
 	ord_james_butler_i = {		
 		first_name = { name = name_james }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		birth_date = 1304.1.1
 		birth = wicklow
@@ -2328,7 +2328,7 @@ character_db={
 	}
 	ord_elizabeth_butler = {		
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
 		religion = catholic
@@ -2340,7 +2340,7 @@ character_db={
 	}
 	ord_james_butler_ii = {		
 		first_name = { name = name_james }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
 		religion = catholic
@@ -2351,7 +2351,7 @@ character_db={
 	}
 	ord_pernel_butler = {		
 		first_name = { name = Pernel }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
 		religion = catholic
@@ -3054,7 +3054,7 @@ character_db={
 	
 	uls_walter_de_burgh = {
 		first_name = { name = name_walter }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_richard_mor_de_burgh
 		birth_date = 1210.1.1
@@ -3067,7 +3067,7 @@ character_db={
 	uls_richard_og_de_burgh_2nd_earl_ulster = {
 		first_name = { name = name_richard }
 		nickname = { name = nick_the_red }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = uls_walter_de_burgh
 		birth_date = 1240.1.1
@@ -3079,7 +3079,7 @@ character_db={
 	
 	cwm_edmond_mac_an_iarla_de_burgh = {
 		first_name = { name = name_edmond }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = uls_richard_og_de_burgh_2nd_earl_ulster
 		spouse = ple_slainy_o_brien
@@ -3091,7 +3091,7 @@ character_db={
 	
 	cwm_sir_richard_burke = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = cwm_edmond_mac_an_iarla_de_burgh
 		mother = ple_slainy_o_brien
@@ -3103,7 +3103,7 @@ character_db={
 	
 	cwm_sir_david_burke = {
 		first_name = { name = name_david }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = cwm_edmond_mac_an_iarla_de_burgh
 		mother = ple_slainy_o_brien
@@ -3115,7 +3115,7 @@ character_db={
 	
 	ple_john_de_burgh = {
 		first_name = { name = name_john }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = uls_richard_og_de_burgh_2nd_earl_ulster
 		birth_date = 1286.1.1
@@ -3138,7 +3138,7 @@ character_db={
 	
 	ple_richard_mor_de_burgh = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_william_de_burgh
 		birth_date = 1180.1.1 # unknown
@@ -3150,7 +3150,7 @@ character_db={
 	
 	ple_william_og_de_burgh = {
 		first_name = { name = name_william }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_richard_mor_de_burgh
 		birth_date = 1240.1.1 # unknown
@@ -3162,7 +3162,7 @@ character_db={
 	
 	ple_william_liath_de_burgh = {
 		first_name = { name = name_william }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_william_og_de_burgh
 		birth_date = 1265.1.1 # unknown
@@ -3174,7 +3174,7 @@ character_db={
 	
 	ple_walter_liath_de_burgh = {
 		first_name = { name = name_walter }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_william_liath_de_burgh
 		birth_date = 1300.1.1 # unknown
@@ -3186,7 +3186,7 @@ character_db={
 	
 	clr_ulick_de_burgh_of_annaghkeen = {
 		first_name = { name = name_william }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_william_liath_de_burgh
 		birth_date = 1305.1.1 # unknown
@@ -3197,7 +3197,7 @@ character_db={
 	
 	clr_richard_og_burke = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = clr_ulick_de_burgh_of_annaghkeen
 		birth_date = 1330.1.1 # unknown
@@ -3209,7 +3209,7 @@ character_db={
 	myo_edmond_albanach_de_burgh = {
 		first_name = { name = name_edmond }
 		nickname = { name = nick_the_scotsman }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = ple_william_liath_de_burgh
 		spouse = umh_sadhbh_ni_maillie
@@ -3235,7 +3235,7 @@ character_db={
 	
 	myo_thomas_mac_edmond_albanach_de_burgh = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
+		culture = irish
 		father = myo_edmond_albanach_de_burgh
 		mother = umh_sadhbh_ni_maillie
 		religion = catholic
@@ -3247,7 +3247,7 @@ character_db={
 	
 	uls_william_donn_de_burgh_3rd_earl_ulster = {
 		first_name = { name = name_william }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		spouse = eng_maud_lancaster
 		father = ple_john_de_burgh
@@ -3260,7 +3260,7 @@ character_db={
 	
 	sco_elizabeth_de_burgh = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		female = yes
 		spouse = sco_robert_the_bruce
@@ -3274,7 +3274,7 @@ character_db={
 
 	uls_joan_de_burgh = {
 		first_name = { name = name_joanna }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		female = yes
 		spouse = ple_john_darcy_baron_darcy_de_knayth
@@ -3287,7 +3287,7 @@ character_db={
 	
 	uls_elizabeth_de_burgh_4th_countess_ulster = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		female = yes
 		birth_date = 1332.6.6
@@ -4132,7 +4132,7 @@ character_db={
 
 	dci_le_poer = { 
 		first_name = { name = name_roger } # unknown, all made up except the dynasty
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		birth_date = 1290.1.1 
 		birth = carrickbeg
@@ -4179,7 +4179,7 @@ character_db={
 	
 	kid_maurice_fitzgerald_1184 = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = kid_gerald_fitzgerald_1150
 		birth_date = 1184.1.1 # unknown
@@ -4191,7 +4191,7 @@ character_db={
 	
 	kid_john_fitzgerald_1250 = {
 		first_name = { name = name_john }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = kid_maurice_fitzgerald_1184
 		birth_date = 1250.1.1 # unknown
@@ -4203,7 +4203,7 @@ character_db={
 	
 	kid_thomas_fitzgerald = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = kid_john_fitzgerald_1250
 		birth_date = 1285.1.1 # unknown
@@ -4215,7 +4215,7 @@ character_db={
 	}
 	kid_maurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = kid_thomas_fitzgerald
 		mother = uls_joan_de_burgh
@@ -4227,7 +4227,7 @@ character_db={
 	
 	ple_robert_le_poer = {
 		first_name = { name = name_robert }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		birth_date = 1290.1.1 # unknown
 		birth = kildare
@@ -4257,7 +4257,7 @@ character_db={
 
 	ple_john_darcy_2nd_baron_darcy_of_knaith = {
 		first_name = { name = name_john }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		birth = drogheda # Platten Hall, Meath
 		birth_date = 1317.1.1
@@ -4269,7 +4269,7 @@ character_db={
 
 	ple_elizabeth_darcy_countess_of_ormond = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		female = yes
 		birth = drogheda # Platten Hall, Meath
@@ -4685,7 +4685,7 @@ character_db={
 	
 	cma_joyce_1 = {
 		first_name = { name = "random" }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		birth_date = 1300.1.1 # unknown
 		birth = clifden
@@ -4694,7 +4694,7 @@ character_db={
 	}
 	cma_joyce_2 = {
 		first_name = { name = "random" }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = cma_joyce_1
 		birth_date = 1330.1.1 # unknown
@@ -4725,7 +4725,7 @@ character_db={
 	
 	dms_john_fitzthomas_fitzgerald = {
 		first_name = { name = name_john }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = kid_thomas_fitzgerald_1175
 		birth_date = 1208.1.1 # unknown
@@ -4736,7 +4736,7 @@ character_db={
 	}	
 	dms_maurice_fitzjohn_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = dms_john_fitzthomas_fitzgerald
 		birth_date = 1235.1.1 # unknown
@@ -4747,7 +4747,7 @@ character_db={
 	}
 	dms_thomas_fitzgerald = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = dms_maurice_fitzjohn_fitzgerald
 		birth_date = 1261.1.1 # unknown
@@ -4758,7 +4758,7 @@ character_db={
 	}
 	dms_maurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = dms_thomas_fitzgerald
 		birth_date = 1295.1.1 # unknown
@@ -4768,7 +4768,7 @@ character_db={
 	}
 	dms_maurice_fitzmaurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
+		culture = irish
 		religion = catholic
 		father = dms_maurice_fitzgerald
 		birth_date = 1325.1.1 # unknown

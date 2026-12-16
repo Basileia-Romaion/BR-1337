@@ -18,12 +18,12 @@ diplomacy_manager = {
 	dependency = { first = POS second = AUD subject_type = vassal }
 	
 	# Ireland
-	dependency = { first = HBA second = CWM subject_type = vassal }
-	dependency = { first = HBA second = KID subject_type = vassal }
-	dependency = { first = HBA second = ORD subject_type = vassal }
-	dependency = { first = HBA second = DMS subject_type = vassal }
-	dependency = { first = HBA second = AMA subject_type = vassal }
-	dependency = { first = HBA second = DCI subject_type = vassal }
+	#dependency = { first = HBA second = CWM subject_type = vassal }
+	#dependency = { first = HBA second = KID subject_type = vassal }
+	#dependency = { first = HBA second = ORD subject_type = vassal }
+	#dependency = { first = HBA second = DMS subject_type = vassal }
+	#dependency = { first = HBA second = AMA subject_type = vassal }
+	#dependency = { first = HBA second = DCI subject_type = vassal }
 	
 	dependency = { first = TRY second = AMH subject_type = vassal }
 	dependency = { first = TYR second = INI subject_type = vassal }
