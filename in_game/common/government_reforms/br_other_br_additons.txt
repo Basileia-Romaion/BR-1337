@@ -194,23 +194,24 @@ br_alandalus_reform = {
 }
 
 ###Other###
-br_mongol_tolerance = {
-	age = age_1_traditions
-	potential = {
-		has_or_had_tag = GLH
-	}
-	country_modifier = {
-		add_accepted_culture_cost_modifier = -1
-		cultures_capacity = 3
-		tolerance_heathen = 2
-
-        global_pop_assimilation_speed_modifier = -0.5
-        global_pop_conversion_speed_modifier = -0.5
-        wrong_culture_levy_size = 0.25
-	}
-	unique = yes
-	years = 2
-}
+#moved to estate privilege
+#br_mongol_tolerance = { 
+	#age = age_1_traditions
+	#potential = {
+		#has_or_had_tag = GLH
+	#}
+	#country_modifier = {
+		#add_accepted_culture_cost_modifier = -1
+		#cultures_capacity = 3
+		#tolerance_heathen = 2
+#
+        #global_pop_assimilation_speed_modifier = -0.5
+        #global_pop_conversion_speed_modifier = -0.5
+        #wrong_culture_levy_size = 0.25
+	#}
+	#unique = yes
+	#years = 2
+#}
 
 ###HRE###
 br_carolingian_heritage = {

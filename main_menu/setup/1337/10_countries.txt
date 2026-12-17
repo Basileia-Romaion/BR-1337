@@ -3913,27 +3913,15 @@ countries = {
 			savinka rovnoye pokrovsk baronsk taskala dergachi chertanla alexandrov_gay
 			ozinki mechetnaya perelyub ivanteyevka balakovo dukhovnitskoye
 			sakminskoye_vodokhranilishche yershov mekletin kok_usn yashkul
-			iki_burul priyutnoye elista remontnoye gorodovikovsk raguli majar zelenokumsk arzgir levokumskoye
-			naurskaya kara_bazaar terekli_mekteb kurskaya kamysh_burun
-			kobda tas_kichu kaynar tenteksor mavliberda
-			
-			kiyl koptam
-
+			iki_burul priyutnoye elista remontnoye gorodovikovsk raguli
 			
 			azok bagayevskaya shcherbinovka balzimachi kanevskaya starominskaya yegorlykskaya semikarakorsk
 			yundin mityakinskaya belaya_kalitva millerovo oblivskaya
 			kashary chertkovo bokovskaya milyutinskaya boguchar
 			kalach uryupin mikhaylovka novoanninsky alexeyevskaya veesky kumylzhenskaya
 			yelan machekha novonikolayevsky samoylovka
-			novopavlovsk yessentuq alexandrovskoye blagodarnoye novoselitskoye
-			kalininskaya bryukhovetskaya bzhedygu_kal ust_labinsk pavlovskaya tbilisskaya romanovsky_khutor
-			adyukh stavropol grigoropolisskaya uspenskoye shad_kirman petrovskoye_pontic privolnoye belaya_glina peschanokopskoye
-			novo_alexandrovskoye bezopasnoye ipatovo
 
-			chatyun
-			alkhan_kala nazran dzhulat tatartup
 			bondari
-			ushkan koskuduk zhaksy_karasay
 			samara
 			mordovo zherdevka uvarovo kirsanov rasskazovo tambov
 			staroyuryevo
@@ -3941,10 +3929,10 @@ countries = {
 			khvorostyanka pestravka
 			poganovka
 			ukek
-			armavir
 
-
-			# might make unowned
+			#CRI
+			luhansk novoaidar
+			krasny_sulin shakhty rovenky kalmius kamenskaya
 
 			#Formerly BR subjects
 			imantau
@@ -3992,6 +3980,7 @@ countries = {
 			privilege = {
 				br_ghazi_privilege
 				br_turkoman_privilege
+				br_mongol_tolerance
 		
 				br_ottoman_dhimmi_levies
 				dhimmi_military_service
@@ -4000,7 +3989,6 @@ countries = {
 				dhimmi_promote_tolerance
 				dhimmi_legal_autonomy
 				dhimmi_mazalim_court
-				
 			}
 			
 			laws = {
@@ -4022,7 +4010,7 @@ countries = {
 		}
 
 		accepted_cultures = {
-			mongolian_culture
+			astrakhani
 			nogai
 			kazani
 			mishar
@@ -4058,8 +4046,8 @@ countries = {
 			poltava kremenchuk velyki_sorochyntsi hovtva opishnya
 			barvinkove adalaga sloviansk
 
-			luhansk
-			krasny_sulin shakhty rovenky kalmius kamenskaya
+			#luhansk
+			#krasny_sulin shakhty rovenky kalmius kamenskaya
 		}
 		
 		starting_technology_level = 3
@@ -4098,10 +4086,17 @@ countries = {
 
 	NOG = {
 		type = location
+		own_control_core = {
+			baytak ilek kargaly_aktobe kobda
+			mavliberda kiyl koptam uil
+			tas_kichu kaynar tenteksor shagiz
+			emba atzhaksy shatyrlysay temir
+			ushkan koskuduk zhaksy_karasay manysai shagan
+		}
 		our_cores_conquered_by_others = {
 			bokey zhanybek kalmyk karatobe shyngyrlau aksay_pointic zhympity terekti oral ryn ushtagan sarayjuk kisikkamys kulagin saryadyn talowski piterka 
-			taskala dergachi chertanla alexandrov_gay ozinki sakminskoye_vodokhranilishche yershov baytak ilek kargaly_aktobe kobda irek ushkan koskuduk 
-			manysai shagan zhaksy_karasay tas_kichu kaynar shagiz tenteksor mavliberda kiyl koptam uil emba atzhaksy shatyrlysay temir or_aktobe kath 
+			taskala dergachi chertanla alexandrov_gay ozinki sakminskoye_vodokhranilishche yershov irek 
+			or_aktobe kath 
 			khurgancha pulzhai qonirat shimbay xojeli khiva urgench kyat_kala nyzvar vezir masat_ata beket_ata beki kenderli_kayasan koshkar_ata temir_baba 
 			ketik_kala kabakty karatobe_mangyshlak kyzylkala beleuli kyushe sam shuruk sisem_ata uchkuduk 
 		}
@@ -4110,7 +4105,7 @@ countries = {
 		
 		starting_technology_level = 3
 		include = "expl_mongols"
-		include = "eurasian_horde_not_present"
+		include = "br_eurasian_horde"
 		country_rank = rank_duchy
 		religious_school = hanafi_school
 		government = { 
@@ -56530,8 +56525,10 @@ countries = {
 	}
 	
 	RH1 = { #Tula Principality
-		our_cores_conquered_by_others = {
+		own_control_core = {
 			tula_russia bogoroditsk arkhangelskoye kurkino
+		}
+		our_cores_conquered_by_others = {
 			donkov yelets talitsa_yelets gogol
 			ust_livny
 		}
@@ -56547,10 +56544,12 @@ countries = {
 	}
 	
 	RH2 = { #Principality of Kursk
-		our_cores_conquered_by_others = {
+		own_control_core = {
 			kursk fatezh kosozhichi olgov
-			manturovo_kursk troitskoye_na_shchigrakh
 			opalkova
+		}
+		our_cores_conquered_by_others = {
+			manturovo_kursk troitskoye_na_shchigrakh
 			belgorod rakitnoye muzhech sudzha oboyan
 		}
 		starting_technology_level = 3
@@ -56671,7 +56670,7 @@ countries = {
 			zharkol sasykkol kartaly alakol
 			arykbalyk kak
 			gebergeyel
-			atzhaksy baytak emba ilek kargaly_aktobe manysai or_aktobe shagan shagiz shatyrlysay temir uil
+			or_aktobe
 			almenevo chebarkul miass safkul shchuchye troitsk uyskoye yetkul
 			atbasar aybas gulshara karaturgay kokshetau kyzylkorgan kyzylsay shoindykol zhaldama
 
@@ -56823,12 +56822,10 @@ countries = {
 		type = army
 		starting_technology_level = 3
 		own_control_core = { 
-			tula_russia bogoroditsk arkhangelskoye kurkino
 			donkov yelets talitsa_yelets gogol
 			ust_livny
 			lipetsk usman ust_stanovykh_ryas izberdey teshevka kozlov
-
-			kursk fatezh opalkova kosozhichi manturovo_kursk olgov oskol troitskoye_na_shchigrakh
+			manturovo_kursk oskol troitskoye_na_shchigrakh
 			belgorod korocha oboyan muzhech rakitnoye sudzha
 			yelets gogol talitsa_yelets terbuny ust_livny zemlyansk
 			alexeyevka rovenki valuyki chernyanka kastornoye
@@ -56838,7 +56835,7 @@ countries = {
 			izium kupiansk vovchansk
 			krasnopillia
 			donets_kharkiv chuhuiv khotmyzh kotelva okhtyrka zmiiv
-			kreminna novoaidar
+			kreminna
 			
 		}
 		flag = "GLH"
@@ -56910,8 +56907,8 @@ countries = {
 	#}
 
 	#G6L = {
-		#type = army
-		#culture = bashkir
+		##type = army
+		##culture = bashkir
 
 		#own_control_core = {
 			#sorochinskaya buzuluk grachevka bol_shoy_uran malyy_uran sadak s_ezzaja bogatoye
@@ -56921,14 +56918,6 @@ countries = {
 			#burayevo baltas askino ufa
 
 			#irek khaiylmysh khaqmar shikashin yuldibay
-		#}
-
-		#discovered_regions = {
-			#russian_region
-			#ruthenia_region
-			#ural_region
-			#west_siberia_region
-			#khorasan_region
 		#}
 
 		#starting_technology_level = 3
@@ -56944,9 +56933,9 @@ countries = {
 
 		#capital = khaiylmysh
 
-		#tolerated_cultures = {
-			#bolghar_culture chiyalik_culture kazani mongolian_culture
-			#nogai
+		##tolerated_cultures = {
+			##bolghar_culture chiyalik_culture kazani mongolian_culture
+			##nogai
 		#}
 	#}
 

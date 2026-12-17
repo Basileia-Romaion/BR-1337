@@ -105,6 +105,10 @@ diplomacy_manager = {
     dependency = { first = GLH second = G7L subject_type = vassal }
     dependency = { first = GLH second = CRI subject_type = vassal }
 	dependency = { first = GLH second = ATR subject_type = vassal }
+    dependency = { first = CRI second = POD subject_type = vassal }
+    dependency = { first = G4L second = RH1 subject_type = vassal }
+    dependency = { first = G4L second = RH2 subject_type = vassal }
+    dependency = { first = GLH second = NOG subject_type = fiefdom }
 
 
 	#Moldova
