@@ -28,8 +28,38 @@ diplomacy_manager = {
 	dependency = { first = TRY second = AMH subject_type = vassal }
 	dependency = { first = TYR second = INI subject_type = vassal }
 	dependency = { first = TYR second = KEE subject_type = vassal }
+	dependency = { first = TYR second = FMA subject_type = vassal }
+	dependency = { first = TYR second = CLA subject_type = vassal }
+	
+	dependency = { first = LEI second = IMA subject_type = vassal }
+	dependency = { first = LEI second = KID subject_type = vassal }
 	dependency = { first = LEI second = OSS subject_type = vassal }
+	dependency = { first = LEI second = FLY subject_type = vassal }
+	dependency = { first = LEI second = EIL subject_type = vassal }
+	
+	
+	dependency = { first = MTH second = FCL subject_type = vassal }
+	dependency = { first = MTH second = ANN subject_type = vassal }
+	dependency = { first = MTH second = CVN subject_type = vassal }
+	dependency = { first = MTH second = OIL subject_type = vassal }
+	dependency = { first = MTH second = IVG subject_type = vassal }
+	dependency = { first = MTH second = FCL subject_type = vassal }
+	
+	dependency = { first = CNN second = SLN subject_type = vassal }
+	dependency = { first = CNN second = BFN subject_type = vassal }
+	dependency = { first = CNN second = HYM subject_type = vassal }
+	dependency = { first = CNN second = CLR subject_type = vassal }
+	dependency = { first = CNN second = CMA subject_type = vassal }
+	dependency = { first = CNN second = FCL subject_type = vassal }
+	dependency = { first = CNN second = MYO subject_type = vassal }
+	dependency = { first = CNN second = UMH subject_type = vassal }
+	
 	dependency = { first = MCM second = BEA subject_type = vassal }
+	dependency = { first = MCM second = DMS subject_type = vassal }
+	dependency = { first = MCM second = ORD subject_type = vassal }
+	dependency = { first = MCM second = CWM subject_type = vassal }
+	dependency = { first = MCM second = THO subject_type = vassal }
+	dependency = { first = MCM second = DCI subject_type = vassal }
 	
 	scripted_mutual = { first = THO second = CWM type = alliance }
 	scripted_mutual = { first = MYO second = UMH type = alliance }

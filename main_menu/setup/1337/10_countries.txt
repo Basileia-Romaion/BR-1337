@@ -5139,7 +5139,7 @@ countries = {
 			killarney muskerry dunhallow kilbrittain
 		}
 		
-		include = "gaelic_tribe"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
 			ruler = mcm_cormac_mac_carthaigh
@@ -5176,7 +5176,7 @@ countries = {
 			ballymena belfast iveagh newtownards
 		}
 
-		include = "gaelic_tribe_no_coast"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
 			ruler_term = { character = tyr_muirchertach_mac_lochlainn start_date = 1125.1.1 end_date = 1166.1.1 }
@@ -5319,7 +5319,7 @@ countries = {
 
 		tolerated_cultures = { anglo_irish }
 
-		include = "gaelic_tribe"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
 			ruler = lei_domhnall_mac_art_caomhanach
@@ -5384,7 +5384,7 @@ countries = {
 			roscommon castlereagh
 		}
 
-		include = "gaelic_tribe_no_coast"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
 			ruler = cnn_toirdelbach_o_conchobair
@@ -5415,7 +5415,7 @@ countries = {
 			dublin fingal 
 		}
 
-		include = "gaelic_tribe_not_present"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		country_rank = rank_duchy # remnants of an old provincial kingdom
 		capital = athlone
