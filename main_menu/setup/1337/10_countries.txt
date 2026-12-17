@@ -5087,45 +5087,25 @@ countries = {
 	HBA = { # The Pale
 		own_control_core = {
 			# the pale proper
-			dublin navan fingal drogheda dundalk
+			dublin  fingal 
 			
-			waterford wexford new_ross
+			waterford wexford 
 		}
 		own_control_integrated = {
 			limerick cork
 		}
 		own_control_conquered = {
-			# lordship of meath
-			trim kells ballymore
 			# kilkenny frontier
-			carlow kilkenny
-			mullingar
-			wicklow
+			
 		}
+		include = "peasant_republic"
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
 			ruler = random
 
 			quality_vs_quantity = 25
 			offensive_vs_defensive = 75
 
-			parliament = {
-				parliament_type = estate_parliament
-			}
-
-			privilege = {
-				noble_fortification_licenses
-			}
-			laws = {
-				distribution_of_power_law = dop_law_english_parliament
-				language_of_pleading = language_of_pleading_court
-				medieval_levy_law = longbow_competitions
-				feudal_de_jure_law = by_tradition
-			}
 		}
-		include = "catholic_monarchy"
-		include = "feudal_europe"
 		include = "expl_western_europe"
 		capital = dublin
 		country_rank = rank_duchy
@@ -5299,6 +5279,7 @@ countries = {
 	IMA = {
 		own_control_core = {
 			glendalough
+			wicklow
 		}
 
 		our_cores_conquered_by_others = {
@@ -5329,10 +5310,11 @@ countries = {
 	LEI = { # Leinster
 		own_control_core = {
 			ferns
+			carlow kilkenny new_ross
 		}
 
 		our_cores_conquered_by_others = {
-			wexford new_ross carlow athy kildare naas glendalough dublin wicklow # the fifth of leinster
+			wexford carlow athy kildare naas glendalough dublin wicklow # the fifth of leinster
 		}
 
 		tolerated_cultures = { anglo_irish }
@@ -5426,8 +5408,11 @@ countries = {
 		capital = longford
 	}
 	MTH = { # Meath Midhe
+		own_control_core = {
+			drogheda trim navan kells dundalk mullingar ballymore
+		}
 		our_cores_conquered_by_others = {
-			dublin fingal drogheda trim navan kells dundalk mullingar longford ardagh ballymore
+			dublin fingal 
 		}
 
 		include = "gaelic_tribe_not_present"
