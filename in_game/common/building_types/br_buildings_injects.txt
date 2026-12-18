@@ -32,46 +32,6 @@ TRY_INJECT:nobles_recruitment_center = {
 # Not estate buildings, but edited here for convenience
 
 TRY_INJECT:fortress_church = {
-	country_potential = {
-		OR = {
-			modifier:can_have_monasteries = yes
-			has_reform = government_reform:shield_of_the_faith_reform
-			religion ?= religion:orthodox
-			religion ?= religion:insular
-		}
-	}
-	location_potential = {
-		OR = {
-			location_building_level = {
-				building_type = building_type:monastery
-				value > 0
-			}
-			location_building_level = {
-				building_type = building_type:orthodox_monastery
-				value > 0
-			}
-			owner ?= {
-				has_reform = government_reform:shield_of_the_faith_reform
-			}
-			owner ?= {
-				religion ?= religion:insular
-			}
-		}
-	}
-	remove_if = {
-		location = {
-			NOT = { has_building = building_type:monastery }
-			NOT = { has_building = building_type:orthodox_monastery }
-			}
-		NOT = {
-			location.owner = {
-				OR = {
-					has_reform = government_reform:shield_of_the_faith_reform
-					religion ?= religion:insular
-				}
-			}
-		}
-	}
 	raw_modifier = {
 		minimum_fort_level = 1
 	}
