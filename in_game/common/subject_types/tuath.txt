@@ -4,20 +4,38 @@
 	annullment_favours_required = 30
 	level = 2
 	join_offensive_wars_always = {
-		NOT = {
+		NOR = {
 			scope:actor ?= { is_subject_of = scope:recipient }
+			custom_tooltip = {
+				text = has_not_been_exempted_tt
+				scope:recipient ?= { has_variable = demanded_exemption_longterm_variable }
+			}
+			custom_tooltip = {
+				text = french_subject_prevented_from_call_to_war_join_war_tt
+				scope:recipient ?= { modifier:french_subject_prevented_from_call_to_war = yes }
+			}
 		}
 	}
-	join_offensive_wars_can_call = {
-		scope:actor ?= { is_subject_of = scope:recipient }
-	}
+
+	#root = subject type, scope:actor = caller, scope:recipient = callee, scope:target (optional) = against who)
 	join_defensive_wars_always = {
 		custom_tooltip = {
-			text = wont_be_auto_defended_by_overlord_join_war_tt
-			NOT = { scope:actor ?= { has_variable = wont_be_auto_defended_by_overlord } }
+			text = french_subject_prevented_from_call_to_war_join_war_tt
+			NOT = { scope:recipient ?= { modifier:french_subject_prevented_from_call_to_war = yes } }
+		}
+		custom_tooltip = {
+			text = wont_join_vs_other_appanages_with_granted_autonomy_to_expand_modifier_during_hyw_tt
+			trigger_if = {
+				limit = {
+					scope:target ?= { has_country_modifier = granted_autonomy_to_expand_modifier }
+				}
+				always = no
+			}
+			trigger_else = {
+				always = yes
+			}
 		}
 	}
-	
 	#root = subject type scope:overlord = overlord in relation scope:subject = subject in relation scope:attacker = country that wants to attack (will be either overlord or subject), scope:defender = country they want to attack)
 	can_attack = {
 		custom_tooltip = {
@@ -92,6 +110,23 @@
 		blocked_from_conversion = yes
 	}
 	
+	creation_visible = {
+		has_reform = government_reform:celtic_traditions_reform
+	}
+
+	subject_creation_enabled = {
+		has_reform = government_reform:celtic_traditions_reform
+
+	}
+	
+	release_country_enabled = {
+		has_reform = government_reform:celtic_traditions_reform
+
+	}
+
+	visible = {
+		has_reform = government_reform:celtic_traditions_reform
+	}
 
 	enabled = {
 		scope:target = {
