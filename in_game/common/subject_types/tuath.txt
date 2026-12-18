@@ -1,0 +1,225 @@
+﻿tuath = { 
+	subject_pays = subject_pays_vassal
+	color = map_IRE
+	annullment_favours_required = 30
+	level = 2
+	join_offensive_wars_always = {
+		NOR = {
+			scope:actor ?= { is_subject_of = scope:recipient }
+			custom_tooltip = {
+				text = has_not_been_exempted_tt
+				scope:recipient ?= { has_variable = demanded_exemption_longterm_variable }
+			}
+			custom_tooltip = {
+				text = french_subject_prevented_from_call_to_war_join_war_tt
+				scope:recipient ?= { modifier:french_subject_prevented_from_call_to_war = yes }
+			}
+		}
+	}
+
+	#root = subject type, scope:actor = caller, scope:recipient = callee, scope:target (optional) = against who)
+	join_defensive_wars_always = {
+		custom_tooltip = {
+			text = french_subject_prevented_from_call_to_war_join_war_tt
+			NOT = { scope:recipient ?= { modifier:french_subject_prevented_from_call_to_war = yes } }
+		}
+		custom_tooltip = {
+			text = wont_join_vs_other_appanages_with_granted_autonomy_to_expand_modifier_during_hyw_tt
+			trigger_if = {
+				limit = {
+					scope:target ?= { has_country_modifier = granted_autonomy_to_expand_modifier }
+				}
+				always = no
+			}
+			trigger_else = {
+				always = yes
+			}
+		}
+	}
+	#root = subject type scope:overlord = overlord in relation scope:subject = subject in relation scope:attacker = country that wants to attack (will be either overlord or subject), scope:defender = country they want to attack)
+	can_attack = {
+		custom_tooltip = {
+			text = has_demanded_autonomy_tt
+			OR = {
+				AND = {
+					scope:attacker = { has_country_modifier = granted_autonomy_to_expand_modifier }
+					trigger_if = {
+						limit = { exists = scope:defender.overlord }
+						scope:attacker.overlord ?= scope:defender.overlord
+					}
+					trigger_else = {
+						always = no
+					}
+				}
+				scope:attacker.overlord ?= scope:defender
+			}
+		}
+	}
+	has_overlords_ruler = no
+	will_join_independence_wars = yes 
+	annexation_speed = 1
+	annexation_min_years_before = 15
+	annexation_min_opinion = 190
+	annexation_stall_opinion = 175
+	subject_can_cancel = no
+	overlord_can_cancel = no
+	overlord_inherit_if_no_heir = no
+	
+	allow_declaring_wars = { always = yes }
+	has_limited_diplomacy = yes
+	fleet_basing_rights = yes
+	food_access = yes
+	
+	can_change_rank = no
+	can_change_heir_selection = yes
+
+	minimum_opinion_for_offer = 200
+
+	great_power_score_transfer = 0.25
+	
+	strength_vs_overlord = -0.40
+	
+	diplomatic_capacity_cost_scale = 0.25
+	
+	
+	can_overlord_build_roads = yes
+	can_overlord_build_buildings = yes
+	can_overlord_build_rgos = yes
+	can_overlord_recruit_regiments = yes
+	can_overlord_build_ships = yes
+	
+	institution_spread_to_overlord = monthly_institution_spread_moderate
+	institution_spread_to_subject = monthly_institution_spread_moderate
+	
+	overlord_modifier = {
+		monthly_prestige = 0.01
+		monthly_legitimacy = 0.03
+		global_crown_estate_power = -0.025
+		global_nobles_estate_power = 0.033
+		global_levy_size_modifier = 0.025
+		monthly_towards_decentralization = societal_value_tiny_monthly_move
+		diplomatic_capacity_modifier = 0.2
+		always_allow_army_levies = yes
+		subject_income_modifier = -0.005
+	}
+	subject_modifier = {
+		monthly_prestige = 0.15
+		country_cabinet_efficiency = -0.35
+		diplomatic_capacity_modifier = 0.2
+		always_allow_army_levies = yes
+		blocked_from_conversion = yes
+	}
+	
+	creation_visible = {
+		has_reform = government_reform:celtic_traditions_reform
+	}
+
+	subject_creation_enabled = {
+		has_reform = government_reform:celtic_traditions_reform
+
+	}
+	
+	release_country_enabled = {
+		has_reform = government_reform:celtic_traditions_reform
+
+	}
+
+	visible = {
+		has_reform = government_reform:celtic_traditions_reform
+	}
+
+	enabled = {
+		scope:target = {
+			is_subject_of = root		
+			exists = root.ruler_or_heir_if_regent.dynasty
+			exists = ruler_or_heir_if_regent
+			OR = {
+				ruler_or_heir_if_regent = { is_patrilineal_descendant_of = root.ruler_or_heir_if_regent.dynasty }
+				AND = {
+					root.ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+					ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+				}
+				heir ?= { is_patrilineal_descendant_of = root.ruler_or_heir_if_regent.dynasty }
+				AND = {
+					root.ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+					heir ?= { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+				}
+				AND = {
+					has_or_had_tag = NAV
+					custom_tooltip = {
+						text = variable_nav_appanage_rights_granted_tt
+						has_variable = nav_appanage_rights_granted
+					}
+				}
+			}
+		}	
+	}	
+
+	on_enable = {
+		if = {
+			limit = {
+				government_reform:celtic_traditions_reform = { is_available_for = root }
+			}
+			add_reform = government_reform:celtic_traditions_reform
+		}
+	}
+	
+	diplo_chance_accept_subject = {
+		base = -92
+		current_strength = 0.2
+		border_distance = -0.3
+		negative_opinion = -5
+		positive_opinion = 0.25
+		rank_difference = -5
+		giving_defensive_support = 2
+		receiving_defensive_support = 5
+		royal_ties = 1
+		trust_in_actor = 0.2
+
+		num_of_limited_subjects = -5
+		culture_war = 3
+		diplomatic_reputation = 0.8
+		different_religion = -20
+		same_common_language = 5
+		same_court_language = 10
+		different_culture = -10
+		different_government_type = -25
+		actor_at_war = -20
+		competing_power = -200
+		tax_base = -0.25
+		
+		reject_subjugation_reasons = -1
+		accept_subjugation_reasons = 1
+	}
+
+	diplo_chance_accept_overlord = {
+		base = -52
+		border_distance = -0.3
+		negative_opinion = -5
+		positive_opinion = 0.25
+		same_common_language = 5
+		same_court_language = 10
+		different_culture = -10
+		different_government_type = -25
+		actor_at_war = -20
+		competing_power = -200
+		trust_in_actor = 0.2
+	}
+
+	ai_wants_to_be_overlord = {
+        scope:subject ?= {
+			add = {
+                desc = "COALITION_GRADE_ANTAGONISM_TOWARDS_THEM_SUBJECT"
+                value = {
+                    every_country_with_coalition_grade_antagonism_against_us = {                    
+                        add = {
+                            value = -10
+                        }
+                    }
+                }
+            }
+        }
+	}
+
+}
+
