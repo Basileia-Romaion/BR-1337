@@ -1,8 +1,173 @@
 
+# Github
+git log 0.27..HEAD --pretty=format:"- %s"
 
 # Patch Notes
 
-# 24.1
+## 0.28: Steppe Rework
+
+### Map Changes
+- Large rework of the Steppe/Mongolia
+  - New and enlarged tags, plus pop and building reworks
+- Greenland enlarged slightly
+- Added one more wheat in Paphlagonia
+- Reduced the number of cities in Iberia and Anatolia, and added more villages
+- Updated starting town rights of Iberia
+- Updated various starting buildings
+
+### Balance Changes
+- Castles now unlock trebuchets
+- Reduced the Orthodox missionary building's conversion from 500 to 25 per month
+- A few balance edits to Markets around the Silk Road
+- Slightly decreased European/West Asian development
+- AI Inca and Aztecs now consolidate and form earlier, and are stronger
+
+### Tags & Formables
+- Ottomans visually replaced with Seljuks (dynasty, flag, name, and color)
+- Updated the Pontus formable to use the new vanilla flag/tag
+- Fixed/updated the Latinized ERE name option to be "Empire of the Romans"
+- Swapped the CAS and LON tags so Asturias is the primary Iberian Christian tag, with access to all base-game and DLC content
+  - Asturias now uses the CAS tag with the ATU (new base-game Asturias) flag, name, and color
+  - Castile now uses the LON tag with the CAS flag, name, and color
+- Benevento now uses the Naples tag, giving it access to all Naples content
+- Carinthia now uses the HAB tag with the CRH flag and name, offering a challenging way to create the Habsburg empire
+- Neustria and Austrasia can now form the HRE tag without full consolidation
+- Al-Andalus is now formed from Granada at game start instead of starting already active.
+- North Sea Empire is now formed from England at game start instead of starting already active.
+- Streamlined Andalusian tags
+
+### Events
+- North Sea Empire now has access to the English, Danish, and Norwegian dynamic events (over 300)
+- Austrasia can now access most of the french events 
+**Note:** Some event effects that require a specific tag may not function correctly. Please report any issues.
+- Increased the chances of Vinland events so they are guaranteed to fire
+- Added more scripted minor ERE revolts
+- Removed the scripted Iberian crusade, now that more dynamic ones are in the game
+
+### Bug Fixes
+- Fixed a number of benign errors
+
+# 0.27 The Vinland Saga
+
+## New Content for Vinland.
+
+### The Vinlandic countries are all members of a Colonial Union at game start.
+
+### 3 unique buildings
+* Riverside Outpost: "Established along the rivers that wind deep into the wilderness, these fortified settlements serve as outposts of civilization on the frontier. Combining modest defenses with local provisions, hunting, and river trade, they secure the surrounding countryside, protect vital waterways, and provide a foothold for further settlement into the vast lands beyond."
+* Frontier Stronghold: "In the distant reaches of the New World, a seat of government must be more than a mere gathering of dwellings. Protected by sturdy defenses and sustained by local craftsmen, provisions, and a garrison of warriors, these strongholds serve as bastions of authority on the frontier. They safeguard important settlements, provide a center for mustering troops and organizing trade, and extend the reach of the ruling power into the surrounding wilderness."
+* Coastal Village: "Along the shores of Vinland, fishing communities sustain themselves through the bounty of the sea. Their boats carry fish and goods between neighboring settlements, while local craftsmen maintain vessels, prepare tools, and produce wares for coastal trade. These villages are the lifeblood of Vinland's maritime communities, connecting its scattered settlements across the waters."
+
+### New Vinlandic Military Units
+* Vinlandic Warriors: "Generations of warfare across the forests, rivers, and rugged highlands of the New World have forged the Vinlandic warriors into formidable fighters. Wielding axes and drawing upon the martial traditions of their Norse forefathers, they are adept at navigating the wilderness and striking where their enemies least expect. Fiercely protective of their homeland, they stand ready to defend the settlements their ancestors carved from the untamed lands of Vinland."
+* Vinlandic Raiders: "Centuries of warfare in the forests, along the rivers, and across the rugged highlands of the New World have perfected the art of Vinlandic raiding. Armed with axes and hardened by generations of frontier warfare, these seasoned warriors excel at swift assaults, ambushes, and devastating strikes against their foes. Though their ancestors crossed the western ocean in search of new lands, the Vinlandic raiders now fight to preserve a homeland that is theirs by birthright."
+
+### New tags. Both are small outposts on Lake Ontario.
+* Markarborg
+* Humbernes
+
+### Eiríksson dynasty for Vinland
+* The descendants of Leif Eiríksson live on.
+
+### New Town Rights
+* Fortified Trading Post: "The privilege of maintaining a fortified trading post grants merchants protection within a defensible stronghold, encouraging commerce while strengthening the local garrison. The presence of soldiers safeguards the surrounding countryside, while the flow of goods and traders sustains the settlement and supports the mustering of troops."
+
+### Events
+* Split Vinland's opening event into two events, with the second occurring one month after the start date, when you found the new capital of Eiríksvágr (modern-day Quebec City).
+* Further improvements to the localization will explain the last 300 years of Vinland's history. I just need to iron out the details without making it too drawn-out or convoluted.
+* Added new events related to trade between Vinland and Elysium. Both parties can now unlock naval technologies that were previously locked behind the Banking institution. PP
+
+## Other Map/Balance Changes
+* Split the Haudenosaunee back into its confederated tribes.
+* Changed a dozen or so other Societies of Pops into landed countries along the St. Lawrence and Lake Ontario.
+* Added 100 rural settlements, commons, and villages to Vinland and the Great Lakes tribes so that markets should function properly.
+
+## ERE Content
+* Added 3 events regarding the conquest of Bulgaria, with options to restore the 11th-century themes.
+* Added a couple of events for the naval themes of Kibyrrhaiōtai and Aigaíon Pélagos.
+* Removed 3 events from the starting disaster that were more tedious, moving them to the late-game disaster instead.
+* The autocephalous patriarchates were frustrating to manage when playing as the Romans, as everyone constantly needed to be reinvited. For now, I merged the two remaining starting autocephalous Orthodox patriarchates, Georgia and Bulgaria, into the Ecumenical Patriarchate. Created events that allow Bulgaria and Georgia to reestablish their own autocephalous patriarchates if they become great powers.
+* Added a limit to the number of Greek Fire Ships and units you can have. The limit is based on the number of Naval Theme HQs and Tagmata buildings.
+
+## Bug Fixes
+* Fixed the Thema subjects to use unique laws instead of their overlord's laws, which could cause blank laws if the overlord had laws that the subjects couldn't have.
+* Fixed the Domestikos of the East to allow its capital to be in the Crescent region, so Antioch can serve as its capital as intended.
+
+
+# 0.26
+
+## Updated to 1.4 Beta.
+
+## New Content
+
+### Organization
+- Added new Auctoritas debuffs for locations owned by non-members, as well as members who have been subjugated by non-members.
+- Auctoritas is now more than just an IO currency.
+As leader of the Roman world, keep your Auctoritas high and reap the rewards: more Prestige, stronger Control, and happier Estates. Let it slip, and you'll face unrest at home: faster Stability decay, falling Legitimacy, and unhappy Estates.
+
+### Advances
+- Gateway of the East: "The Syrenikoi, Greek in tongue and faith but Syrian in blood and custom, hold the roads where Anatolia meets the Levant. Through their markets flow silk from the far East, spices from Arabia, and silver from every corner of the Roman world, binding Constantinople's trade to routes older than the Empire itself."
+- The Eastern Shield of Rome: "Antioch and the Syrian marches stand where the Roman world presses hardest against its Muslim neighbors. Here the throne cannot rely on distance or diplomacy alone — only stone, garrison, and the discipline of frontier soldiery hold the line for Christendom's oldest surviving realm."
+- Pronija System: "The Serbian Pronija is a military landholding institution derived from the Roman pronoia. Revenues from designated lands are entrusted to nobles in return for military service to the crown, providing the Serbian ruler with a dependable body of mounted retainers. The system strengthens the power of the nobility and the army, but places a growing burden upon the peasantry and ties the strength of the realm to the loyalty of its pronoiars."
+- Military Fiefs: "The Bulgarian crown grants estates and their revenues to members of the military aristocracy in return for service and loyalty. Influenced by Roman practices, these military fiefs provide the ruler with a dependable source of cavalry and levies while strengthening the great boyars who administer them. The system increases the military strength of the realm, but grants the nobility considerable influence over the countryside and places additional burdens upon the peasantry."
+
+### Buildings
+- Phrourion: "A modest watch-post, manned by a handful of soldiers and raised wherever the frontier presses close against Muslim neighbors and no greater fortification yet stands. It cannot hold a siege for long, but its garrison denies the enemy an easy road and buys time for word to reach the nearest kastron."
+- Kastron: "A proper frontier fortress-town, garrisoned, provisioned, and capable of raising soldiers from among its own people. Where the phrourion merely watches the border, the kastron holds it — anchoring the zone of control and giving the Syrian marches a heart that no raid can easily reach."
+
+### Bureaucracies
+- Pronija System: "The Serbian Pronija is a military landholding institution derived from the Roman pronoia. Revenues from designated lands are entrusted to nobles in return for military service to the crown, providing the Serbian ruler with a dependable body of mounted retainers. The system strengthens the power of the nobility and the army, but places a growing burden upon the peasantry and ties the strength of the realm to the loyalty of its pronoiars."
+- Military Fiefs: "The Bulgarian crown grants estates and their revenues to members of the military aristocracy in return for service and loyalty. Influenced by Roman practices, these military fiefs provide the ruler with a dependable source of cavalry and levies while strengthening the great boyars who administer them. The system increases the military strength of the realm, but grants the nobility considerable influence over the countryside and places additional burdens upon the peasantry."
+
+### Events 
+- Dozen new DHEs for Baselia Romaion.
+- Dozen new events for ERE minors & Subjects including a 5 event to become a Katepaníkion from Thema.
+
+### Balance/Fixes
+- rebalances Balkan military and estate modifiers,
+- fixes and improvements for disaster events
+- removed haudenosaune area from the Elysians explored area so
+- Added divert trade relationships to the Italian trade companies
+
+# 0.25
+
+## Disasters
+- New late-game disaster for the ERE.
+  - Includes 13 new disaster events.
+- Edited the DLC Fate of the Phoenix disaster
+  - Replaced the Mercenary cost increase with Court Cost Increase.
+  - Added 11 new events to spice things up. Please provide feedback on the events.
+
+## Pentarchy
+- All historical Patriarchs of 1337 set active at game start. This fixes a PDX bug or oversight that would only active the Patriarchs if the BYZ tag owned the location. 
+
+## Map Change
+- Unique Azoreas Norse tags added.
+
+## buildings
+- Arts and Sciences Academy of Elysium
+- Philosophical Society of Elysium
+- Bank of Elysium
+- Mint of Elysium
+- Trade Outpost: New building type for the new Norse tags and Vinland can be built in unowned land.
+
+## bureaucracies
+- The Lost Legions
+- Apikion
+- Elysian Apikía
+- Vinlandsráðuneyti
+
+## events
+- 8 more Elysian DHEs
+
+## laws
+- Starting Colonial/Native laws for Elysians $ Vinlanders
+- New unique Elysian colonial law
+
+## GFX
+- New roman inspired icons for the Elysian bureaucracies
+
+# 0.24.1
 
 - Fix: Elysian privilege wanting the opposite value than I intended.
 - Fix: Add some missing localization to a couple ere privileges

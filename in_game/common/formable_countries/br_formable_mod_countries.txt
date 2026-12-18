@@ -1,6 +1,6 @@
 ﻿REPLACE_OR_CREATE:ELY_f = {
     level = 3
-    required_locations_fraction = 0.75
+    required_locations_fraction = 0.5
     rule = historical
     potential = {
         OR = {
@@ -9,7 +9,16 @@
         }
     }
 
-    allow = {}
+    allow = {
+		OR = {
+			has_or_had_tag = E1Y
+			NOT = { country_exists = c:E1Y }
+		}
+		OR = {
+			has_or_had_tag = E2Y
+			NOT = { country_exists = c:E2Y }
+		}
+	}
 
     name = ELY
     flag = ELY
@@ -21,12 +30,19 @@
         maryland_area
         virginia_area
         north_carolina_area
-        #south_carolina_area
+        south_carolina_area
         new_jersey_area
         pennsylvania_area
     }
 	form_effect = {
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		if = {
+			limit = { 
+				NOT = { 
+					rank = country_rank:rank_kingdom
+				} 
+			}
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
         trigger_event_non_silently = elysium_event.1
     }
 }
@@ -93,8 +109,7 @@ REPLACE_OR_CREATE:ANA_f = {
 		sultanonu_province
 	}
 	form_effect = {
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+        trigger_event_non_silently = br_ere_subject_events.56
     }
 }
 
@@ -125,8 +140,7 @@ REPLACE_OR_CREATE:KAP_f = {
 		aksaray_province
 	}
 	form_effect = {
-		#set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+        trigger_event_non_silently = br_ere_subject_events.54
     }
 }
 
@@ -157,8 +171,7 @@ REPLACE_OR_CREATE:AN0_f = {
 		erzurum_province
 	}
 	form_effect = {
-		#set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+        trigger_event_non_silently = br_ere_subject_events.55
     }
 }
 
@@ -192,8 +205,14 @@ REPLACE_OR_CREATE:SY3_f = {
 			}
 			change_culture = culture:syrenikoi_greek_culture
 		}
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+		if = {
+			limit = { 
+				NOT = { 
+					rank = country_rank:rank_kingdom
+				} 
+			}
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
     }
 }
 
@@ -229,7 +248,14 @@ REPLACE_OR_CREATE:AGY_f = {
 			}
 			change_culture = culture:aegyptian_greek_culture
 		}
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		if = {
+			limit = { 
+				NOT = { 
+					rank = country_rank:rank_kingdom
+				} 
+			}
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
         #trigger_event_non_silently = placeholder_event
     }
 }
@@ -266,7 +292,14 @@ REPLACE_OR_CREATE:AFK_f = {
 			}
 			change_culture = culture:african_greek_culture
 		}
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		if = {
+			limit = { 
+				NOT = { 
+					rank = country_rank:rank_kingdom
+				} 
+			}
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
         #trigger_event_non_silently = placeholder_event
     }
 }
@@ -284,10 +317,11 @@ REPLACE_OR_CREATE:P0N_f = {
 		culture = culture:pontic_greek_culture
 	}
 	
-	name = P0N
-	flag = P0N
-	adjective = P0N_ADJ
-	tag = P0N
+	name = PON
+	flag = PON
+	adjective = PON_ADJ
+	tag = PON
+	color = map_pontus
 	#color = map_AN0
 
 	provinces = {
@@ -298,8 +332,7 @@ REPLACE_OR_CREATE:P0N_f = {
 		trebizond_province
 	}
 	form_effect = {
-		#set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+        trigger_event_non_silently = br_ere_subject_events.58
     }
 }
 
@@ -326,7 +359,7 @@ REPLACE_OR_CREATE:P1N_f = {
 		crimea_area
 	}
 	form_effect = {
-		#set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		set_country_rank_effect = { rank = country_rank:rank_kingdom }
         #trigger_event_non_silently = placeholder_event
     }
 }
@@ -356,8 +389,7 @@ IT0_f = {
 		campania_area
 	}
 	form_effect = {
-		set_country_rank_effect = { rank = country_rank:rank_kingdom }
-        #trigger_event_non_silently = placeholder_event
+        trigger_event_non_silently = br_ere_subject_events.57
     }
 }
 
@@ -375,10 +407,10 @@ IT1_f = {
 		#culture = culture:italiotai_culture 
 	}
 	
-	name = IT0
-	flag = IT0
-	adjective = IT0_ADJ
-	tag = IT0
+	name = IT1
+	flag = IT1
+	adjective = IT1_ADJ
+	tag = IT1
 
 	areas = {
 		emilia_area

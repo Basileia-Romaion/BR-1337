@@ -182,28 +182,33 @@
 		age = age_1_traditions
 		icon = hun_castle_warriors
 		potential = {
-			has_or_had_tag = LON
+			OR = {
+				has_or_had_tag = LON
+				has_or_had_tag = CAS
+				has_or_had_tag = ATU
+				culture = culture:leonese
+			}
 		}
 		requires = feudalism_advance
-		fort_limit_modifier = 0.2
-		fort_maintenance_efficiency = 0.2
-		global_garrison_size_modifier = 0.2
-		global_hostile_attrition = 0.1
-		mountains_proximity_impact = -0.1
-		hills_proximity_impact = -0.1
-		plateau_proximity_impact = -0.1
+		fort_limit_modifier = 0.1
+		fort_maintenance_efficiency = 0.1
+		global_garrison_size_modifier = 0.1
 	}
 	br_asturias_military = {
 		age = age_1_traditions
 		icon = hun_castle_warriors
 		potential = {
-			has_or_had_tag = LON
+			OR = {
+				has_or_had_tag = LON
+				has_or_had_tag = CAS
+				has_or_had_tag = ATU
+				culture = culture:leonese
+			}
 		}
 		requires = br_asturias_fortress
-		discipline = 0.05
-		nobles_estate_levy_size = 0.25
+		discipline = 0.02
+		nobles_estate_levy_size = 0.1
 		levy_maintenance_modifier = -0.1
-		army_heavy_cavalry_power = 0.1
 		army_heavy_cavalry_maintenance_cost_modifier = -0.1
 	}
 
@@ -213,6 +218,8 @@
 		potential = {
 			OR = {
 				has_or_had_tag = LON
+				has_or_had_tag = CAS
+				has_or_had_tag = ATU
 				culture = culture:leonese
 			}
 		}
@@ -226,10 +233,12 @@
 		potential = {
 			OR = {
 				has_or_had_tag = LON
+				has_or_had_tag = CAS
+				has_or_had_tag = ATU
 				culture = culture:leonese
 			}
 		}
-		land_morale_modifier = 0.15
+		land_morale_modifier = 0.1
 		requires = feudalism_advance
 	}
 	br_asturias_castilian_navy = {
@@ -798,10 +807,9 @@ br_balkan_mountain_strongholds = {
 	requires = feudalism_advance
 	global_garrison_size_modifier = 0.1
 	global_hostile_attrition = 0.1
-	trade_land_efficiency = 0.1
+	#trade_land_efficiency = 0.1
 	mountains_proximity_impact = -0.1
 	hills_proximity_impact = -0.1
-	plateau_proximity_impact = -0.1
 }
 
 br_balkan_tribal_heritage = {
@@ -815,9 +823,9 @@ br_balkan_tribal_heritage = {
             culture = culture:serbian
 		}
 	}
-	army_light_cavalry_build_cost_modifier = -0.15
-	army_light_cavalry_maintenance_cost_modifier = -0.15
-	tribes_estate_levy_size = 0.33
+	army_light_cavalry_build_cost_modifier = -0.1
+	army_light_cavalry_maintenance_cost_modifier = -0.1
+	tribes_estate_levy_size = 0.15
 	levy_maintenance_modifier = -0.15
 }
 br_magyar_cumen_cavalry = {
@@ -837,6 +845,27 @@ br_magyar_cumen_cavalry = {
 	unlock_unit = a_steppe_horse_archers
 }
 
+br_SER_pronoial_administration = {
+	age = age_1_traditions
+	requires = br_balkan_mountain_strongholds
+	potential = {
+		culture = culture:serbian
+	}
+	unlock_policy = br_pronoia_system
+	unlock_building = br_pronoia_estate
+	subject_opinions = 5
+}
+
+br_BUL_pronoial_administration = {
+	age = age_1_traditions
+	requires = br_balkan_mountain_strongholds
+	potential = {
+		culture = culture:bulgarian
+	}
+	unlock_policy = br_pronoia_system
+	unlock_building = br_pronoia_estate
+	subject_opinions = 5
+}
 
 ##############################-Norse-##############################
 br_norse_heritage = {

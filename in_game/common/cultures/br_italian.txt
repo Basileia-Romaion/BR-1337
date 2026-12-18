@@ -21,3 +21,29 @@
 		roman_group
 	}
 }
+
+
+REPLACE_OR_CREATE:african_latin_culture = {
+	language = african_latin_dialect
+	color = rgb { 135 55 145 }
+	
+	tags = { south_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		greek_culture = positive
+		african_greek_culture = kindred
+		sardinian = kindred
+		griko_culture = positive
+	}
+	country_modifier = {
+		global_supply_limit_modifier = 0.1
+	}
+	location_modifier = {
+		local_wheat_output_modifier = 0.1
+		local_pop_join_rebel_threshold = 0.05
+	}
+	
+	culture_groups = {
+		greek_group roman_group
+	}
+}

@@ -1,0 +1,203 @@
+
+unit_manager = {
+	#Italians
+	army = {
+		country = VTC
+		location = karystos
+		sub_units = {
+			a_men_at_arms = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+		}
+		#morale = 1.0
+		#leader = ven_pietro_rossi
+	}
+	army = {
+		country = GTC
+		location = tana
+		sub_units = {
+			a_men_at_arms = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+		}
+		#morale = 1.0
+		#leader = ven_pietro_rossi
+	}
+	army = {
+		country = MLO
+		location = milano
+		sub_units = {
+			a_men_at_arms = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+			a_crossbowmen = { strength = 1.0 }
+		}
+	}
+	#ERE
+	#army = {
+		#country = BYZ
+		#location = constantinople
+		#sub_units = {
+			#a_varangians = { strength = 1.0 }
+			#a_varangians = { strength = 1.0 }
+			#a_varangians = { strength = 1.0 }
+			#a_varangians = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+			#a_byzantine_cataphracts = { strength = 1.0 }
+		#}
+	#}
+	army = {
+		country = AOI
+		location = antioch
+		sub_units = {
+			a_akritai = { strength = 1.0 }
+			a_akritai = { strength = 1.0 }
+			a_akritai = { strength = 1.0 }
+			a_byzantine_cataphracts = { strength = 1.0 }
+			a_byzantine_cataphracts = { strength = 1.0 }
+			a_byzantine_cataphracts = { strength = 1.0 }
+		}
+	}
+
+
+ 	#New World
+	#Vinlanders
+	army = {
+		country = NRV
+		location = stadacona
+		sub_units = {
+			br_traditions_vinlanders = { strength = 1.0 }
+			br_traditions_vinlanders = { strength = 1.0 }
+			br_traditions_vinlanders = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = NRH
+		location = navchak
+		sub_units = {
+			br_traditions_vinlanders = { strength = 1.0 }
+			br_traditions_vinlanders = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = NRR
+		location = tikigaksuagusik
+		sub_units = {
+			br_traditions_vinlanders = { strength = 1.0 }
+			br_traditions_vinlanders = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = NRC
+		location = ingonish
+		sub_units = {
+			br_traditions_vinlanders = { strength = 1.0 }
+			br_traditions_vinlanders = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+
+
+	#Steppes
+	army = {
+		country = G0L
+		location = chimgi_tura
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = G1L
+		location = saryozen
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = G2L
+		location = urgench
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = G3L
+		location = simbirsk
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = G3L
+		location = oskol
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = CRI
+		location = qalancaq
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = ATR
+		location = astrakhan
+		sub_units = {
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = OGE
+		location = kurchum
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+	army = {
+		country = OGE
+		location = kurchum
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+
+	army = {
+		country = CHI
+		location = dadu
+		sub_units = {
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_steppe_horse_archers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+			a_camp_followers = { strength = 1.0 }
+		}
+	}
+}

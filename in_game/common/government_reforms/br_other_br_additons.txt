@@ -170,7 +170,10 @@ br_alandalus_reform = {
 	government = monarchy
     icon = the_jewel_of_alandalus_reform
 	potential = {
-		has_or_had_tag = ADU
+		OR = {
+			has_or_had_tag = GRA
+			has_or_had_tag = ADU
+		}
 	}
 	allow = {
 		has_embraced_institution = institution:legalism
@@ -191,23 +194,24 @@ br_alandalus_reform = {
 }
 
 ###Other###
-br_mongol_tolerance = {
-	age = age_1_traditions
-	potential = {
-		has_or_had_tag = GLH
-	}
-	country_modifier = {
-		add_accepted_culture_cost_modifier = -1
-		cultures_capacity = 3
-		tolerance_heathen = 2
-
-        global_pop_assimilation_speed_modifier = -0.5
-        global_pop_conversion_speed_modifier = -0.5
-        wrong_culture_levy_size = 0.25
-	}
-	unique = yes
-	years = 2
-}
+#moved to estate privilege
+#br_mongol_tolerance = { 
+	#age = age_1_traditions
+	#potential = {
+		#has_or_had_tag = GLH
+	#}
+	#country_modifier = {
+		#add_accepted_culture_cost_modifier = -1
+		#cultures_capacity = 3
+		#tolerance_heathen = 2
+#
+        #global_pop_assimilation_speed_modifier = -0.5
+        #global_pop_conversion_speed_modifier = -0.5
+        #wrong_culture_levy_size = 0.25
+	#}
+	#unique = yes
+	#years = 2
+#}
 
 ###HRE###
 br_carolingian_heritage = {
@@ -235,6 +239,10 @@ br_carolingian_heritage = {
 		potential_trigger = { prestige >= 50 }
 		army_heavy_cavalry_power = 0.1
 		power_projection = 10
+	}
+	country_modifier = {
+		potential_trigger = { tag = HRE }
+		subject_loyalty = 50
 	}
 	years = 2
 }

@@ -100,14 +100,20 @@ GAN = {
 }
 
 #Balkans
-B0L = {
-	color = rgb { 23 169 115 }
-	culture_definition = boulgaroi
-	religion_definition = orthodox
-}
+#B0L = {
+	#color = rgb { 23 169 115 }
+	#culture_definition = boulgaroi
+	#religion_definition = orthodox
+#}
 
 B1L = {
 	color = rgb { 53 129 55 }
+	culture_definition = bulgarian
+	religion_definition = orthodox
+}
+
+SMC = {
+	color = map_SMC
 	culture_definition = bulgarian
 	religion_definition = orthodox
 }
@@ -138,6 +144,12 @@ B5L = {
 
 B6L = {
 	color = rgb { 133 79 95 }
+	culture_definition = boulgaroi
+	religion_definition = orthodox
+}
+
+B7L = {
+	color = rgb { 73 169 95 }
 	culture_definition = boulgaroi
 	religion_definition = orthodox
 }
@@ -325,7 +337,7 @@ AN23 = {
 AN24 = { 
 	color = rgb { 163 185 168 }
 	culture_definition = br_tourkoromaioi_culture
-	religion_definition = orthodox
+	religion_definition = miaphysite
 }
 
 AN25 = {
@@ -337,7 +349,7 @@ AN25 = {
 AN26 = { 
 	color = rgb { 138 175 148 }
 	culture_definition = br_tourkoromaioi_culture
-	religion_definition = orthodox
+	religion_definition = miaphysite
 }
 
 AN27 = {
@@ -423,6 +435,30 @@ WA2 = {
 	religion_definition = orthodox
 }
 
+WA3 = {
+	color = rgb { 75 175 250 }
+	culture_definition = aromanian
+	religion_definition = orthodox
+}
+
+WA4 = {
+	color = rgb { 95 75 150 }
+	culture_definition = aromanian
+	religion_definition = orthodox
+}
+
+WA5 = {
+	color = rgb { 75 75 150 }
+	culture_definition = aromanian
+	religion_definition = orthodox
+}
+
+WA6 = {
+	color = rgb { 75 75 150 }
+	culture_definition = aromanian
+	religion_definition = orthodox
+}
+
 #Serbia
 
 SE0 = {
@@ -461,7 +497,7 @@ DLM = {
 	religion_definition = catholic
 }
 
-#Banks
+#Banks #technically should be unique cultures but would rather make use of an under-used base game culture.
 BNK = { #Bankaropoulos #funny but surprisingly plausible
 	color = rgb { 75 175 125 }
 
@@ -585,7 +621,7 @@ SAR	= { #arborea
 AGY = {
 	color = rgb { 185 58 75 }
 	culture_definition = aegyptian_greek_culture
-	religion_definition = orthodox
+	religion_definition = miaphysite
 }
 
 AFK = {
@@ -599,7 +635,7 @@ AFK = {
 RIC = {
 	color = rgb { 175 38 95 }
 	culture_definition = indikes_greek_culture
-	religion_definition = orthodox
+	religion_definition = miaphysite
 	description_category = administrative
 	difficulty = 3
 }

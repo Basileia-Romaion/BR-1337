@@ -56,6 +56,12 @@ br_country_startup.1 = { #naval units added
 			}
 		}
 		c:NRV ?= {
+			add_country_modifier = {
+				modifier = br_vinland_buff
+				years = 100
+				mode = add_and_extend
+				size = 1
+			}
 			capital = {
 				create_sub_unit = unit_type:n_vinland_longship
 				create_sub_unit = unit_type:n_vinland_longship
@@ -68,6 +74,12 @@ br_country_startup.1 = { #naval units added
 			}
 		}
 		c:NRR ?= {
+			add_country_modifier = {
+				modifier = br_vinland_buff
+				years = 100
+				mode = add_and_extend
+				size = 1
+			}
 			capital = {
 				create_sub_unit = unit_type:n_vinland_longship
 				create_sub_unit = unit_type:n_vinland_longship
@@ -76,6 +88,12 @@ br_country_startup.1 = { #naval units added
 			}
 		}
 		c:NRH ?= {
+			add_country_modifier = {
+				modifier = br_vinland_buff
+				years = 100
+				mode = add_and_extend
+				size = 1
+			}
 			capital = {
 				create_sub_unit = unit_type:n_vinland_longship
 				create_sub_unit = unit_type:n_vinland_longship
@@ -84,6 +102,12 @@ br_country_startup.1 = { #naval units added
 			}
 		}
 		c:NRC ?= {
+			add_country_modifier = {
+				modifier = br_vinland_buff
+				years = 100
+				mode = add_and_extend
+				size = 1
+			}
 			capital = {
 				create_sub_unit = unit_type:n_vinland_longship
 				create_sub_unit = unit_type:n_vinland_longship
@@ -512,6 +536,9 @@ br_country_startup.2 = { #units added
 			}
 		}
 		c:CAS ?= {
+			change_tag_cosmetic = { tag = ATU }
+			change_culture = culture:leonese
+			change_country_color = map_asturias
 			capital = {
 				create_sub_unit = unit_type:a_crusader_knights
 				create_sub_unit = unit_type:a_crusader_knights
@@ -622,6 +649,9 @@ br_country_startup.2 = { #units added
 			}
 		}
 		c:BYZ ?= {
+			#add_discriminated_culture = culture:sclavene
+			#add_discriminated_culture = culture:bulgarian
+
 			every_unit = {
 				destroy_unit = yes
 			}
@@ -824,20 +854,6 @@ br_country_startup.3 = { #cbs added
 				type = casus_belli:cb_border_war
 			}
 		}
-		c:LON ?= {
-			add_casus_belli = {
-				target = c:POR
-				type = casus_belli:cb_subjugation
-			}
-			add_casus_belli = {
-				target = c:CAS
-				type = casus_belli:cb_subjugation
-			}
-			add_casus_belli = {
-				target = c:NAV
-				type = casus_belli:cb_subjugation
-			}
-		}
 
 	}
 
@@ -861,6 +877,12 @@ br_country_startup.4 = {
 		tag = SAR
 	}
 	
+	dynamic_historical_event = {
+        tag = SAR
+        from = 1337.1.1
+        to = 1800.1.1
+        monthly_chance = 100
+    }
 	illustration_tags = {
 		10 = regular
 		10 = interior
@@ -1008,6 +1030,12 @@ br_country_startup.5 = {
 		tag = S1C
 	}
 	
+	dynamic_historical_event = {
+        tag = S1C
+        from = 1337.1.1
+        to = 1800.1.1
+        monthly_chance = 100
+    }
 	illustration_tags = {
 		10 = regular
 		10 = interior
@@ -1058,11 +1086,17 @@ br_country_startup.6 = {
 	outcome = neutral
 	fire_only_once = yes
 	image = "gfx/interface/illustrations/government/throne_rooms/throne_room_syrian.dds"
-	#orphan = yes
+	orphan = yes
 	trigger = {
-		tag = B0L
+		tag = KVN
 	}
 	
+	dynamic_historical_event = {
+        tag = KVN
+        from = 1337.1.1
+        to = 1800.1.1
+        monthly_chance = 100
+    }
 	illustration_tags = {
 		10 = regular
 		10 = interior
@@ -1070,8 +1104,8 @@ br_country_startup.6 = {
 
 	immediate = {
 		if = {
-			limit = { country_exists = c:B0L }
-			c:B0L = { save_scope_as = orthodox_country }
+			limit = { country_exists = c:KVN }
+			c:KVN = { save_scope_as = orthodox_country }
 		}
 		
 	}
@@ -1148,9 +1182,9 @@ br_country_startup.7 = {
                 }
             }
 		}
-		
+
 	#North Europe
-		c:NSE ?= {
+		c:ENG ?= {
 			every_owned_location = {
 				limit = {
 					region = region:great_britain_region
@@ -1292,7 +1326,7 @@ br_country_startup.7 = {
                 }
             }
 		}
-		c:BNV ?= {
+		c:NAP ?= {
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -1418,7 +1452,9 @@ br_country_startup.7 = {
 				change_max_raw_material_workers = 1
 			}
 		}
-		c:CRH ?= {
+		c:HAB ?= {
+			change_tag_cosmetic = { tag = CRH }
+			change_country_color = map_austrian
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -1526,6 +1562,7 @@ br_country_startup.7 = {
 			}
 		}
 		c:EPI ?= {
+			#add_discriminated_culture = culture:arvanite
 			every_owned_location = {
 				limit = {
 					raw_material = goods:gems
@@ -1549,6 +1586,8 @@ br_country_startup.7 = {
 			}
 		}
 		c:S1Y ?= {
+			#add_discriminated_culture = culture:sclavene
+			#add_discriminated_culture = culture:bulgarian
 			every_owned_location = {
 				limit = {
 					raw_material = goods:iron
@@ -1560,6 +1599,8 @@ br_country_startup.7 = {
 			}
 		}
 		c:B0R ?= {
+			#add_discriminated_culture = culture:sclavene
+			#add_discriminated_culture = culture:bulgarian
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -1678,14 +1719,6 @@ br_country_startup.7 = {
 				}
 				change_max_raw_material_workers = 1
 			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
-			}
 		}
 		c:AN1 ?= {
 			every_owned_location = {
@@ -1760,14 +1793,6 @@ br_country_startup.7 = {
 				}
 				change_prosperity = prosperity_mild_penalty
 			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
-			}
 		}
 		c:AN5 ?= {
 			every_owned_location = {
@@ -1798,14 +1823,6 @@ br_country_startup.7 = {
 					location_rank = location_rank:rural_settlement
 				}
 				change_prosperity = prosperity_mild_penalty
-			}
-			every_owned_location = {
-				every_pop = {
-					limit = {
-						culture = culture:turkoman_culture
-					}
-					change_pop_culture = culture:br_tourkoromaioi_culture
-				}
 			}
 		}
 		c:AN8 ?= {
@@ -2384,6 +2401,7 @@ br_country_startup.7 = {
 			}
 		}
 		c:ACH ?= {
+			#add_discriminated_culture = culture:sclavene
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -2399,6 +2417,7 @@ br_country_startup.7 = {
 			}
 		}
 		c:MOE ?= {
+			#add_discriminated_culture = culture:sclavene
 			every_owned_location = {
 				limit = {
 					raw_material = goods:fruit
@@ -2419,6 +2438,8 @@ br_country_startup.7 = {
 			}
 		}
 		c:HE1 ?= {
+			#add_discriminated_culture = culture:sclavene
+			#add_discriminated_culture = culture:arvanite
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -2436,6 +2457,7 @@ br_country_startup.7 = {
 			}
 		}
 		c:THS ?= {
+			#add_discriminated_culture = culture:sclavene
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -2456,7 +2478,7 @@ br_country_startup.7 = {
 		
 		
 	#Iberia
-		c:ADU ?= {
+		c:GRA ?= {
 			every_owned_location = {
 				limit = {
 					raw_material = goods:wheat
@@ -2533,6 +2555,8 @@ br_country_startup.7 = {
 			}
 		}
 		c:LON ?= {
+			change_tag_cosmetic = { tag = CAS }
+			change_culture = culture:castilian
 			every_owned_location = {
 				limit = {
 					raw_material = goods:iron
@@ -2793,36 +2817,89 @@ br_country_startup.7 = {
 
 }
 
+#br_country_startup.8 = {
+	#type = country_event
+	#title = br_country_startup.8.title
+	#desc = br_country_startup.8.desc
+	#outcome = neutral
+	#fire_only_once = yes
+	#trigger = {
+		#tag = IRO
+	#}
+#	
+	#illustration_tags = {
+		#10 = regular
+		#10 = interior
+	#}
+#
+	#dynamic_historical_event = {
+        #tag = IRO
+        #from = 1337.1.1
+        #to = 1338.1.1
+        #monthly_chance = 100
+    #}
+#
+	#immediate = {
+		#event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	#}
+#
+	#option = {
+		#historical_option = yes
+		#name = br_country_startup.8.a
+	#}
+#
+#}
 
-br_country_startup.8 = {
+br_country_startup.9 = {
 	type = country_event
-	title = br_country_startup.8.title
-	desc = br_country_startup.8.desc
+	title = br_country_startup.9.title
+	desc = br_country_startup.9.desc
 	outcome = neutral
 	fire_only_once = yes
+	#image = "gfx/interface/illustrations/government/throne_rooms/throne_room_syrian.dds"
+	#orphan = yes
 	trigger = {
-		tag = IRO
+		tag = ALB
 	}
 	
+	dynamic_historical_event = {
+        tag = ALB
+        from = 1337.1.1
+        to = 1350.1.1
+        monthly_chance = 100
+    }
 	illustration_tags = {
 		10 = regular
 		10 = interior
 	}
 
-	dynamic_historical_event = {
-        tag = IRO
-        from = 1337.1.1
-        to = 1338.1.1
-        monthly_chance = 100
-    }
-
 	immediate = {
-		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
 	}
 
+	option = { #Become subject of BYZ in exchange for protection
+		#historical_option = yes
+		name = br_country_startup.9.a
+		c:ALB = {
+			make_subject_of = {
+				target = c:EPI
+				type = subject_type:br_phorophoros_subject
+			}
+			change_tag_cosmetic = { tag = ALB_GREEK }
+			change_country_color = map_albanian
+			change_country_flag = ALB
+			change_religion = religion:orthodox
+
+			add_reform = government_reform:br_sub_foideratoi_subject
+			grant_estate_privilege = estate_privilege:br_ere_foederati_privilege
+		}
+	}
 	option = {
-		historical_option = yes
-		name = br_country_startup.8.a
+		name = br_country_startup.9.b
+
+		add_army_tradition = army_tradition_ultimate_bonus
+		add_legitimacy = 25
+		add_prestige = 25
 	}
 
 }
+

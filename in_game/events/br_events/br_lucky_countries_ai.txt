@@ -165,9 +165,13 @@ br_lucky_countries_ai.4 = {
 
 	trigger = {
 		is_ai = yes
+		c:KAR ?= {
+			is_ai = yes
+		}
 	}
 
 	immediate = {
+		annex_country = { country = c:KAR }
 		add_country_modifier = {
 			modifier = br_lucky_country_buff
 			years = 200
@@ -267,13 +271,14 @@ br_lucky_countries_ai.6 = {
 	}
 }
 
+#West HRE
 br_lucky_countries_ai.7 = {
 	type = country_event
 	outcome = neutral
 	title = empty_text
 	desc = empty_text
 	hidden = yes
-	#fire_only_once = yes
+	fire_only_once = yes
 
 	dynamic_historical_event = {
         tag = LOT
@@ -283,11 +288,20 @@ br_lucky_countries_ai.7 = {
     }
 	trigger = {
 		is_ai = yes
-		NOT = {
-			has_country_modifier = br_lucky_country_buff
+		c:LUX ?= {
+			is_ai = yes
+		}
+		c:DUN ?= {
+			is_ai = yes
+		}
+		c:AAC ?= {
+			is_ai = yes
 		}
 	}
 	immediate = { #decaying to 0.5% x150 years
+		annex_country = { country = c:LUX }
+		annex_country = { country = c:DUN }
+		annex_country = { country = c:AAC }
 		add_country_modifier = {
 			modifier = br_lucky_country_buff
 			years = 150
@@ -298,21 +312,252 @@ br_lucky_countries_ai.7 = {
 			modifier = br_levy_size_modifier
 			years = 75
 			mode = add_and_extend
-			size = 0.35
+			size = 0.25
 		}
 	}
 }
 
+#New World
 br_lucky_countries_ai.8 = {
 	type = country_event
 	outcome = neutral
 	title = empty_text
 	desc = empty_text
 	hidden = yes
-	#fire_only_once = yes
+	fire_only_once = yes
 
 	dynamic_historical_event = {
 		tag = TNC #Aztec
+        from = 1337.1.1
+        to = 1338.1.1
+        monthly_chance = 100
+    }
+	trigger = {
+		is_ai = yes
+		NOT = {
+			has_country_modifier = br_lucky_country_buff
+		}
+		c:TEP ?= {
+			is_ai = yes
+		}
+		c:TCP ?= {
+			is_ai = yes
+		}
+		c:XCH ?= {
+			is_ai = yes
+		}
+		c:CLC ?= {
+			is_ai = yes
+		}
+		c:CUL ?= {
+			is_ai = yes
+		}
+	}
+	immediate = {
+		annex_country = { country = c:TEP }
+		annex_country = { country = c:TCP }
+		annex_country = { country = c:XCH }
+		annex_country = { country = c:CLC }
+		annex_country = { country = c:CUL }
+		add_country_modifier = {
+			modifier = br_lucky_country_buff
+			years = 150
+			mode = add_and_extend
+			size = 1
+		}
+		add_country_modifier = {
+			modifier = br_levy_size_modifier
+			years = 150
+			mode = add_and_extend
+			size = 1
+		}
+		form_country = formable_country:AZT_f
+	}
+}
+
+#br_lucky_countries_ai.9 = {
+	#type = country_event
+	#outcome = neutral
+	#title = empty_text
+	#desc = empty_text
+	#hidden = yes
+	##fire_only_once = yes
+#
+	#dynamic_historical_event = {
+		#tag = IRO
+		#tag = CKH
+        #from = 1337.1.1
+        #to = 1339.1.1
+        #monthly_chance = 100
+    #}
+	#trigger = {
+		#is_ai = yes
+		#NOT = {
+			#has_country_modifier = br_levy_size_modifier
+		#}
+	#}
+	#immediate = { #decaying to 0.5% x150 years
+		#add_country_modifier = {
+			#modifier = br_levy_size_modifier
+			#years = 200
+			#mode = add_and_extend
+			#size = 0.5
+		#}
+		#research_advance = advance_type:north_american_warrior_societies
+		#research_advance = advance_type:tribal_religious_values_law_advance
+		#research_advance = advance_type:colonies
+	#}
+#}
+
+br_lucky_countries_ai.10 = {
+	type = country_event
+	outcome = neutral
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+	fire_only_once = yes
+
+	dynamic_historical_event = {
+		tag = E1Y
+        from = 1337.1.1
+        to = 1339.1.1
+        monthly_chance = 100
+    }
+	trigger = {
+		is_ai = yes
+		NOT = {
+			has_country_modifier = br_levy_size_modifier
+		}
+		c:E2Y ?= {
+			is_ai = yes
+		}
+	}
+	immediate = { #decaying to 0.5% x150 years
+		add_country_modifier = {
+			modifier = br_lucky_country_buff
+			years = 150
+			mode = add_and_extend
+			size = 0.5
+		}
+		add_country_modifier = {
+			modifier = br_levy_size_modifier
+			years = 150
+			mode = add_and_extend
+			size = 0.5
+		}
+
+		research_advance = advance_type:standardized_coins
+		research_advance = advance_type:br_colonial_militia
+
+		add_truce_with = {
+			target = c:ADR
+			years = 150
+		}
+		add_truce_with = {
+			target = c:ONG
+			years = 150
+		}
+		add_truce_with = {
+			target = c:KEN
+			years = 150
+		}
+		add_truce_with = {
+			target = c:ERI
+			years = 150
+		}
+		add_truce_with = {
+			target = c:WRO
+			years = 150
+		}
+		add_truce_with = {
+			target = c:ONN
+			years = 150
+		}
+		add_truce_with = {
+			target = c:GYO
+			years = 150
+		}
+		add_truce_with = {
+			target = c:ONY
+			years = 150
+		}
+		add_truce_with = {
+			target = c:KKA
+			years = 150
+		}
+		add_truce_with = {
+			target = c:ONO
+			years = 150
+		}
+	}
+}
+
+br_lucky_countries_ai.12 = {
+	type = country_event
+	outcome = neutral
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+	fire_only_once = yes
+
+	dynamic_historical_event = {
+        tag = FRA
+        from = 1337.1.1
+        to = 1338.1.1
+        monthly_chance = 100
+    }
+	trigger = {
+		is_ai = yes
+		c:TNE ?= {
+			is_ai = yes
+		}
+		c:ANJ ?= {
+			is_ai = yes
+		}
+		c:CEX ?= {
+			is_ai = yes
+		}
+		c:POI ?= {
+			is_ai = yes
+		}
+	}
+	immediate = {
+		c:TNE ?= {
+			make_subject_of = {
+				target = c:FRA
+				type = subject_type:vassal
+			}
+		}
+		c:ANJ ?= {
+			make_subject_of = {
+				target = c:FRA
+				type = subject_type:vassal
+			}
+		}
+		c:CEX ?= {
+			make_subject_of = {
+				target = c:FRA
+				type = subject_type:vassal
+			}
+		}
+		c:POI ?= {
+			make_subject_of = {
+				target = c:FRA
+				type = subject_type:vassal
+			}
+		}
+	}
+}
+
+br_lucky_countries_ai.13 = {
+	type = country_event
+	outcome = neutral
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+	fire_only_once = yes
+
+	dynamic_historical_event = {
 		tag = CSU #Inca
         from = 1337.1.1
         to = 1338.1.1
@@ -323,87 +568,186 @@ br_lucky_countries_ai.8 = {
 		NOT = {
 			has_country_modifier = br_lucky_country_buff
 		}
+		c:PIG ?= {
+			is_ai = yes
+		}
+		c:CNC ?= {
+			is_ai = yes
+		}
+		c:KKE ?= {
+			is_ai = yes
+		}
+		c:KNA ?= {
+			is_ai = yes
+		}
+		c:QUL ?= {
+			is_ai = yes
+		}
 	}
 	immediate = { #decaying to 0.5% x150 years
+		annex_country = { country = c:PIG }
+		annex_country = { country = c:CNC }
+		annex_country = { country = c:KKE }
+		annex_country = { country = c:KNA }
+		annex_country = { country = c:QUL }
+		location:maukallaqta = {
+			change_location_owner = c:CSU
+		}
+		location:cotapampa = {
+			change_location_owner = c:CSU
+		}
+		location:chumbivilcas = {
+			change_location_owner = c:CSU
+		}
+		location:kanamarca = {
+			change_location_owner = c:CSU
+		}
+		location:pukara = {
+			change_location_owner = c:CSU
+		}
+		location:picchu = {
+			change_location_owner = c:CSU
+		}
+		location:raqchi = {
+			change_location_owner = c:CSU
+		}
+		location:paucartambo = {
+			change_location_owner = c:CSU
+		}
+		location:pampahuaylla = {
+			change_location_owner = c:CSU
+		}
+		location:willkawaman = {
+			change_location_owner = c:CSU
+		}
+		location:tukri_apu_apu = {
+			change_location_owner = c:CSU
+		}
+		location:millcca = {
+			change_location_owner = c:CSU
+		}
+		location:seqse_qaqa = {
+			change_location_owner = c:CSU
+		}
+		location:caniche = {
+			change_location_owner = c:CSU
+		}
+		location:titimani = {
+			change_location_owner = c:CSU
+		}
+		location:ichuna = {
+			change_location_owner = c:CSU
+		}
+		location:churajon = {
+			change_location_owner = c:CSU
+		}
+		location:uyo_uyo = {
+			change_location_owner = c:CSU
+		}
+		location:antabamba = {
+			change_location_owner = c:CSU
+		}
+		location:wari_willka = {
+			change_location_owner = c:CSU
+		}
+		location:willka_ulo = {
+			change_location_owner = c:CSU
+		}
+		location:ingapirca = {
+			change_location_owner = c:CSU
+		}
+		location:llampqui = {
+			change_location_owner = c:CSU
+		}
+		location:tarmatambo = {
+			change_location_owner = c:CSU
+		}
+		location:tunanmarca = {
+			change_location_owner = c:CSU
+		}
+		location:hatun_xauxa = {
+			change_location_owner = c:CSU
+		}
+		location:pumaruri = {
+			change_location_owner = c:CSU
+		} 
+		location:garu = {
+			change_location_owner = c:CSU
+		}
+		location:wanuco_marka = {
+			change_location_owner = c:CSU
+		}
+		location:chiquia = {
+			change_location_owner = c:CSU
+		}
+		location:kotosh = {
+			change_location_owner = c:CSU
+		}
+		location:atash = {
+			change_location_owner = c:CSU
+		}
+		location:ichugan = {
+			change_location_owner = c:CSU
+		}
+		location:pumpu = {
+			change_location_owner = c:CSU
+		}
+		location:gochacalla = {
+			change_location_owner = c:CSU
+		}   
+		location:aqush = {
+			change_location_owner = c:CSU
+		}
+		location:yaino = {
+			change_location_owner = c:CSU
+		}
+		location:huari = {
+			change_location_owner = c:CSU
+		}
+		location:rapayan = {
+			change_location_owner = c:CSU
+		}
+		location:chavin = {
+			change_location_owner = c:CSU
+		}
+		location:japallan = {
+			change_location_owner = c:CSU
+		}
+		location:huacrachuco = {
+			change_location_owner = c:CSU
+		}
+		location:manchac = {
+			change_location_owner = c:CSU
+		}
+
+		every_owned_location = {
+			add_core = c:CSU
+			every_pop = {
+				limit = {
+					NOT = {
+						culture = culture:inka_culture
+					}
+				}
+				split_pop = {
+					fraction = 0.25 #25% of the pop will be changed to the new culture
+					culture = culture:inka_culture
+				}
+			}
+		}
+		
+
 		add_country_modifier = {
 			modifier = br_lucky_country_buff
-			years = 250
+			years = 150
 			mode = add_and_extend
-			size = 0.5
+			size = 1.5
 		}
 		add_country_modifier = {
 			modifier = br_levy_size_modifier
 			years = 150
 			mode = add_and_extend
-			size = 2
+			size = 1
 		}
-	}
-}
-
-br_lucky_countries_ai.9 = {
-	type = country_event
-	outcome = neutral
-	title = empty_text
-	desc = empty_text
-	hidden = yes
-	#fire_only_once = yes
-
-	dynamic_historical_event = {
-		tag = IRO
-		tag = CKH
-        from = 1337.1.1
-        to = 1339.1.1
-        monthly_chance = 100
-    }
-	trigger = {
-		is_ai = yes
-		NOT = {
-			has_country_modifier = br_levy_size_modifier
-		}
-	}
-	immediate = { #decaying to 0.5% x150 years
-		add_country_modifier = {
-			modifier = br_levy_size_modifier
-			years = 200
-			mode = add_and_extend
-			size = 0.5
-		}
-		research_advance = advance_type:north_american_warrior_societies
-		research_advance = advance_type:tribal_religious_values_law_advance
-		research_advance = advance_type:colonies
-	}
-}
-
-
-br_lucky_countries_ai.10 = {
-	type = country_event
-	outcome = neutral
-	title = empty_text
-	desc = empty_text
-	hidden = yes
-	#fire_only_once = yes
-
-	dynamic_historical_event = {
-		tag = E1Y
-		tag = NRV
-        from = 1337.1.1
-        to = 1339.1.1
-        monthly_chance = 100
-    }
-	trigger = {
-		is_ai = yes
-		NOT = {
-			has_country_modifier = br_levy_size_modifier
-		}
-	}
-	immediate = { #decaying to 0.5% x150 years
-		add_country_modifier = {
-			modifier = br_levy_size_modifier
-			years = 100
-			mode = add_and_extend
-			size = 0.5
-		}
-		research_advance = advance_type:standardized_coins
-		research_advance = advance_type:br_colonial_militia
+		form_country = formable_country:INC_f
 	}
 }

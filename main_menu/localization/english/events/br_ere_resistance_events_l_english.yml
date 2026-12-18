@@ -62,7 +62,7 @@
  br_ere_resistance_events.31.b: "Ragusa shall remain free."
 
  br_ere_resistance_events.32.title: "An Offer from Ragusa"
- br_ere_resistance_events.32.desc: "Envoys from Ragusa have arrived bearing gifts, tribute, and proposals of friendship. Fearing the growing might of the Empire, the republic seeks the protection of Constantinople rather than risking destruction through resistance.\n\nSome within our court see this as a wise arrangement: Ragusa's merchants and ports would enrich the Empire while securing Roman influence along the Adriatic. Others argue that the city is weak and vulnerable, and that outright annexation would better serve imperial interests."
+ br_ere_resistance_events.32.desc: "Envoys from Ragusa have arrived bearing gifts, tribute, and proposals of friendship. Fearing the growing might of the Empire, the republic seeks the protection of [ShowLocationName('constantinople')] rather than risking destruction through resistance.\n\nSome within our court see this as a wise arrangement: Ragusa's merchants and ports would enrich the Empire while securing Roman influence along the Adriatic. Others argue that the city is weak and vulnerable, and that outright annexation would better serve imperial interests."
  br_ere_resistance_events.32.a: "Let them submit willingly."
  br_ere_resistance_events.32.b: "The city should belong to the Empire directly."
 
@@ -84,7 +84,7 @@
 
  br_ere_resistance_events.43.title: "Refugees from the South"
  br_ere_resistance_events.43.entry: "$br_ere_resistance_events.43.title$"
- br_ere_resistance_events.43.desc: "The expansion of Roman authority across Wallachia and Moldavia has driven many Vlachs northward into Hungary. Peasants, clergy, merchants, and lesser nobles alike arrive in growing numbers, carrying tales of imperial governors, military levies, and the steady consolidation of Roman power along the Danube.\n\nSome within the court believe these refugees could strengthen the kingdom and replenish the population of the frontier. Others warn that accepting too many outsiders may bring instability and strain the resources of the realm."
+ br_ere_resistance_events.43.desc: "The expansion of Roman authority across Wallachia and Moldavia has driven many Vlachs northward into Hungary. Peasants, clergy, merchants, and lesser nobles alike arrive in growing numbers, carrying tales of imperial $country_rank_br_thema_ruler_male$, military levies, and the steady consolidation of Roman power along the Danube.\n\nSome within the court believe these refugees could strengthen the kingdom and replenish the population of the frontier. Others warn that accepting too many outsiders may bring instability and strain the resources of the realm."
  br_ere_resistance_events.43.a: "Permit them to settle within Hungary."
  br_ere_resistance_events.43.b: "We cannot bear this burden."
 
@@ -148,7 +148,7 @@
 
  br_ere_resistance_events.60.title: "Enemies of Our Enemy"
  br_ere_resistance_events.60.entry: "$br_ere_resistance_events.60.title$"
- br_ere_resistance_events.60.desc: "The continued strength of the Romans has become an increasing concern for the rulers of Egypt and Syria. From Constantinople, the emperors project their influence across the eastern Mediterranean, fielding armies that rival the greatest powers of the age.\n\nSome among the court now argue that pragmatic diplomacy is necessary to contain Roman expansion. Though relations with the [ShowReligionAdjective('catholic')] kingdoms of the west have long been marked by rivalry and distrust, shared fear of Roman power may provide the basis for cooperation.\n\nEnvoys have therefore proposed opening closer ties with certain western courts opposed to the Empire."
+ br_ere_resistance_events.60.desc: "The continued strength of the Romans has become an increasing concern for the rulers of Egypt and Syria. From [ShowLocationName('constantinople')], the emperors project their influence across the eastern Mediterranean, fielding armies that rival the greatest powers of the age.\n\nSome among the court now argue that pragmatic diplomacy is necessary to contain Roman expansion. Though relations with the [ShowReligionAdjective('catholic')] kingdoms of the west have long been marked by rivalry and distrust, shared fear of Roman power may provide the basis for cooperation.\n\nEnvoys have therefore proposed opening closer ties with certain western courts opposed to the Empire."
  br_ere_resistance_events.60.a: "We shall seek common cause against the Romans."
 
  br_ere_resistance_events.61.title: "Envoys from Egypt"
@@ -283,10 +283,14 @@
 
  br_ere_resistance_events.100.title: "The Bulgarian-Roman Struggle"
  br_ere_resistance_events.100.entry: "$br_ere_resistance_events.100.title$"
- br_ere_resistance_events.100.desc_victory: "The long struggle between Bulgaria and the Romans has once again entered the minds of the people and nobility alike. Tales of past victories against the Empire are celebrated throughout the realm, and many look back proudly upon the days when Bulgarian rulers humbled the emperors of Constantinople.\n\nThough the Romans remain powerful, confidence grows within the kingdom that Bulgaria can once again defend its independence and challenge imperial ambitions in the Balkans."
- br_ere_resistance_events.100.desc_defeat: "The shadow of the Roman Empire once more looms over Bulgaria. Memories of past defeats and lost wars against Constantinople continue to haunt the kingdom, while many fear that the Romans still seek to dominate the Balkans as they once did.\n\nAmong the nobility and military alike, fierce debate has emerged over how Bulgaria should confront the growing imperial threat."
+ br_ere_resistance_events.100.desc_victory: "The long struggle between Bulgaria and the Romans has once again entered the minds of the people and nobility alike. Tales of past victories against the Empire are celebrated throughout the realm, and many look back proudly upon the days when Bulgarian rulers humbled the emperors of [ShowLocationName('constantinople')].\n\nThough the Romans remain powerful, confidence grows within the kingdom that Bulgaria can once again defend its independence and challenge imperial ambitions in the Balkans."
+ br_ere_resistance_events.100.desc_defeat: "The shadow of the Roman Empire once more looms over Bulgaria. Memories of past defeats and lost wars against [ShowLocationName('constantinople')] continue to haunt the kingdom, while many fear that the Romans still seek to dominate the Balkans as they once did.\n\nAmong the nobility and military alike, fierce debate has emerged over how Bulgaria should confront the growing imperial threat."
  br_ere_resistance_events.100.a: "Bulgaria must stand strong against the Romans."
  br_ere_resistance_events.100.b: "We should avoid provoking the Empire."
+
+
+
+
 
  ### events for internal struggles and resistance to the Empire
   ### events for ERE subjects or administrative divisions.
@@ -318,7 +322,7 @@
  br_ere_resistance_events.206.a: "This is an outrage."
 
  br_ere_resistance_events.207.title: "A New [from.GetCountry.GetGovernment.GetRulerTitle]"
- br_ere_resistance_events.207.desc: "Rumors of [ROOT.GetCountry.GetGovernment.GetRuler.GetName]'s ineffective rule have inevitably reached the Imperial Court, raising concerns over the damage this unfortunate situation may bring to both their reputation and ours. Under threat of bringing the province under direct imperial administration, [ROOT.GetName] has offered us a conciliatory remedy: appoint a new [from.GetCountry.GetGovernment.GetRulerTitle] who can take the reins of our [ROOT.GetName] before the situation worsens."
+ br_ere_resistance_events.207.desc: "Rumors of [ROOT.GetCountry.GetGovernment.GetRuler.GetName]'s ineffective rule have inevitably reached the Imperial Court, raising concerns over the damage this unfortunate situation may bring to both their reputation and ours. Under threat of bringing the [ShowSubjectTypeName('br_thema_subject')] under direct imperial administration, [ROOT.GetName] has offered us a conciliatory remedy: appoint a new [from.GetCountry.GetGovernment.GetRulerTitle] who can take the reins of our [ROOT.GetName] before the situation worsens."
  br_ere_resistance_events.207.a: "We should heed their counsel."
  br_ere_resistance_events.207.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] can still govern."
 
@@ -343,5 +347,3 @@
 
  STATIC_MODIFIER_NAME_colonist_incentives: "Settler Incentives"
  STATIC_MODIFIER_DESC_colonist_incentives: "A new set of privileges has been granted to all faiths."
-
-

@@ -10,7 +10,7 @@ REPLACE_OR_CREATE:cappadocian_greek_culture = {
 	language = cappadocian_dialect
 	color = rgb { 125 65 75 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -41,7 +41,7 @@ REPLACE_OR_CREATE:greek_culture = {
 	language = constantinopolitan_dialect
 	color = map_BYZ
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		gothic_culture = positive
@@ -81,7 +81,7 @@ REPLACE_OR_CREATE:griko_culture = {
 	language = griko_dialect
 	color = { 188 51 159 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -108,7 +108,7 @@ REPLACE_OR_CREATE:pontic_greek_culture = {
 	language = trapezuntine_dialect
 	color = rgb { 145 85 148 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -139,7 +139,7 @@ REPLACE_OR_CREATE:gothic_culture = {
 	language = gothic_dialect
 	color = map_FEO
 	
-	tags = { german_gfx east_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+	tags = { gothic_gfx greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -159,7 +159,108 @@ REPLACE_OR_CREATE:gothic_culture = {
 
 #BR additional Regional Hellenic Cultures
 
-italiotai_culture = {
+REPLACE_OR_CREATE:cypriot_greek_culture = {
+	language = cypriot_dialect
+	
+	color = rgb { 185 78 130 }
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		greek_culture = kindred
+		kilikioi_greek_culture = positive
+		syrenikoi_greek_culture = positive
+	}
+
+	country_modifier = {
+		
+	}
+	location_modifier = {
+		local_wheat_output_modifier = 0.1
+		local_pop_join_rebel_threshold = 0.05
+		#local_peasants_estate_unrest = 0.1
+	}
+	
+	culture_groups = {
+		greek_group roman_group
+	}
+}
+
+REPLACE_OR_CREATE:cretan_greek_culture = {
+	language = cretan_dialect
+	color = rgb { 138  110  130 }
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		greek_culture = kindred
+		morean_greek_culture = positive
+	}
+
+	country_modifier = {
+		global_trade_center_power = 0.05
+		local_fish_output_modifier = 0.1
+	}
+	location_modifier = {
+		local_burghers_estate_unrest = 0.1
+	}
+	
+	culture_groups = {
+		greek_group roman_group
+	}
+}
+
+REPLACE_OR_CREATE:morean_greek_culture = {
+	language = morean_dialect
+	color = map_MOE
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		greek_culture = kindred
+		epirot_greek_culture = positive
+		cretan_greek_culture = positive
+	}
+
+	country_modifier = {
+		global_defensive = 0.2
+	}
+	location_modifier = {
+		local_peasants_estate_power = 0.5
+	}
+	
+	culture_groups = {
+		greek_group roman_group
+	}
+}
+
+REPLACE_OR_CREATE:epirot_greek_culture = {
+	language = epirot_dialect
+	color = map_epirus
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		greek_culture = kindred
+		morean_greek_culture = positive
+		illyrikoi_greek_culture = positive
+		italiotai_culture = positive
+	}
+
+	country_modifier = {
+		global_trade_center_power = 0.05
+		local_fish_output_modifier = 0.1
+	}
+	location_modifier = {
+		local_burghers_estate_unrest = 0.1
+	}
+	
+	culture_groups = {
+		greek_group roman_group
+	}
+}
+
+REPLACE_OR_CREATE:italiotai_culture = {
 	language = griko_dialect
 	color = rgb { 158 61 179 }
 	
@@ -186,11 +287,11 @@ italiotai_culture = {
 	}
 }
 
-anatolian_greek_culture = { #BR addition
+REPLACE_OR_CREATE:anatolian_greek_culture = {
 	language = cappadocian_dialect
 	color = rgb { 205 38 50 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = kindred
@@ -219,7 +320,7 @@ anatolian_greek_culture = { #BR addition
 	}
 }
 
-varangian = {
+REPLACE_OR_CREATE:varangian = {
 	language = varangian_dialect
 	color = rgb { 121 86 138 }
 	
@@ -243,7 +344,7 @@ varangian = {
 	
 }
 
-indikes_greek_culture = {
+REPLACE_OR_CREATE:indikes_greek_culture = {
 	language = indikes_dialect
 	color = rgb { 150 55 105 }
 	
@@ -269,7 +370,7 @@ indikes_greek_culture = {
 	}
 }
 
-aegyptian_greek_culture = {
+REPLACE_OR_CREATE:aegyptian_greek_culture = {
 	language = aegyptian_dialect
 	color = rgb { 155 75 105 }
 	
@@ -295,7 +396,7 @@ aegyptian_greek_culture = {
 	}
 }
 
-syrenikoi_greek_culture = {
+REPLACE_OR_CREATE:syrenikoi_greek_culture = {
 	language = syrenikoi_dialect
 	color = rgb { 160 68 95 }
 	
@@ -306,7 +407,8 @@ syrenikoi_greek_culture = {
 		kilikioi_greek_culture = kindred
 		aegyptian_greek_culture = positive
 		cappadocian_greek_culture = positive
-		syriac_culture = kindred
+		cypriot_greek_culture = positive
+		syriac_culture = positive
 
 		turkish_culture = negative
 		turkoman_culture = negative
@@ -324,7 +426,7 @@ syrenikoi_greek_culture = {
 	}
 }
 
-african_greek_culture = {
+REPLACE_OR_CREATE:african_greek_culture = {
 	language = african_dialect
 	color = rgb { 135 55 145 }
 	
@@ -348,7 +450,7 @@ african_greek_culture = {
 	}
 }
 
-illyrikoi_greek_culture = {
+REPLACE_OR_CREATE:illyrikoi_greek_culture = {
 	language = illyrikoi_dialect
 	color = rgb { 150 75 125 }
 	
@@ -358,7 +460,9 @@ illyrikoi_greek_culture = {
 		greek_culture = positive
 		dalmatian = positive
 		aromanian = kindred
-		albanian = positive
+		#albanian = positive
+		italiotai_culture = positive
+		epirot_greek_culture = positive
 	}
 	country_modifier = {
 		
@@ -373,11 +477,11 @@ illyrikoi_greek_culture = {
 	}
 }
 
-kilikioi_greek_culture = {
+REPLACE_OR_CREATE:kilikioi_greek_culture = {
 	language = kilikioi_dialect
 	color = rgb { 135 75 115 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -385,6 +489,7 @@ kilikioi_greek_culture = {
 		armenikon_greek_culture = positive
 		cappadocian_greek_culture = positive
 		anatolian_greek_culture = positive
+		cypriot_greek_culture = positive
 		armenian_culture = positive
 	}
 	country_modifier = {
@@ -401,7 +506,7 @@ kilikioi_greek_culture = {
 	}
 }
 
-rhos_culture = {
+REPLACE_OR_CREATE:rhos_culture = {
 	language = rhos_dialect
 	color = rgb { 121 186 138 }
 	
@@ -429,7 +534,7 @@ rhos_culture = {
 	
 }
 
-boulgaroi = { 
+REPLACE_OR_CREATE:boulgaroi = { #Mix of re-assimilated bulgarians and native moesian greeks.
 	language = boulgaroi_dialect
 	
 	color = rgb { 125 155 98 }
@@ -452,11 +557,11 @@ boulgaroi = {
 	}
 }
 
-armenikon_greek_culture = { #BR addition
+REPLACE_OR_CREATE:armenikon_greek_culture = { #BR addition
 	language = cappadocian_dialect
 	color = rgb { 175 38 75 }
 	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	tags = { greek_gfx east_mediterranean_gfx eastern_mediterranean_and_turkish_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
 	opinions = {
 		greek_culture = positive
@@ -481,95 +586,71 @@ armenikon_greek_culture = { #BR addition
 	}
 }
 
-br_tourkoromaioi_culture = {
-	language = tourkopoulika_dialect
-	color = rgb { 150 140 180 }
-	tags = { greek_gfx turkic_gfx persianate_gfx central_asian_gfx middle_east_gfx }
-
-	opinions = {
-	}
-	culture_groups = {
-		turkic_group
-		roman_group
-	}
-	goods_demand_modifier = {
-		tea = 2
-		saffron = 1.5
-		legumes = 1.2
-		livestock = 1.5
-		olives = 1.2
-	}
+#bank cultures 100% fictional #Not in use. 
+#bankariotai_culture = {
+	#language = romanyoti_dialect
+	#color = rgb { 75 175 125 }
 	
-	use_patronym = yes
+	#tags = { jewish_gfx greek_gfx east_mediterranean_gfx mediterranean_gfx european_gfx }
 
-	dynasty_name_type = descendant	
-}
+	#opinions = {
+		#romanyoti = kindred
+		#italki = kindred
+		#greek_culture = positive
+		#makrembolitai_culture = negative
+		#chrysotrapeziotai_culture = negative
+	#}
+	#country_modifier = {
+		#import_efficiency = 0.2
+		#global_foreign_build_buildings_efficiency = 0.1
+	#}
 
-#bank cultures 100% fictional
-bankariotai_culture = {
-	language = romanyoti_dialect
-	color = rgb { 75 175 125 }
-	
-	tags = { jewish_gfx greek_gfx east_mediterranean_gfx mediterranean_gfx european_gfx }
+	#culture_groups = {
+		#jewish_group
+		#roman_group
+	#}
+#}
 
-	opinions = {
-		romanyoti = kindred
-		italki = kindred
-		greek_culture = positive
-		makrembolitai_culture = negative
-		chrysotrapeziotai_culture = negative
-	}
-	country_modifier = {
-		import_efficiency = 0.2
-		global_foreign_build_buildings_efficiency = 0.1
-	}
-	
-	culture_groups = {
-		jewish_group
-		roman_group
-	}
-}
+#makrembolitai_culture = {
+	#language = trapezuntine_dialect
+	#color = rgb { 175 125 95 }
 
-makrembolitai_culture = {
-	language = trapezuntine_dialect
-	color = rgb { 175 125 95 }
-	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	#tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
 
-	opinions = {
-		greek_culture = kindred
-		bankariotai_culture = negative
-		chrysotrapeziotai_culture = negative
-	}
-	country_modifier = {
-		import_efficiency = 0.2
-		#estate_enrichment = -0.1
-		global_foreign_build_buildings_efficiency = 0.1
-	}
-	
-	culture_groups = {
-		roman_group
-	}
-}
+	#opinions = {
+		#greek_culture = kindred
+		#bankariotai_culture = negative
+		#chrysotrapeziotai_culture = negative
+	#}
+	#country_modifier = {
+		#import_efficiency = 0.2
+		##estate_enrichment = -0.1
+		#global_foreign_build_buildings_efficiency = 0.1
+	#}
 
-chrysotrapeziotai_culture = {
-	language = cappadocian_dialect
-	color = rgb { 75 125 175 }
-	
-	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+	#culture_groups = {
+		#roman_group
+	#}
+#}
 
-	opinions = {
-		greek_culture = kindred
-		makrembolitai_culture = negative
-		bankariotai_culture = negative
-	}
-	country_modifier = {
-		import_efficiency = 0.2
-		#estate_enrichment = -0.1
-		global_foreign_build_buildings_efficiency = 0.1
-	}
-	
-	culture_groups = {
-		roman_group
-	}
-}
+#chrysotrapeziotai_culture = {
+	#language = cappadocian_dialect
+	#color = rgb { 75 125 175 }
+
+	#tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+
+	#opinions = {
+		#greek_culture = kindred
+		#makrembolitai_culture = negative
+		#bankariotai_culture = negative
+	#}
+	#country_modifier = {
+		#import_efficiency = 0.2
+		##estate_enrichment = -0.1
+		#global_foreign_build_buildings_efficiency = 0.1
+	#}
+
+	#culture_groups = {
+		#roman_group
+	#}
+#}
