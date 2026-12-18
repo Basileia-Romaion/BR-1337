@@ -93,6 +93,41 @@
 	}
 	
 
+	enabled = {
+		scope:target = {
+			is_subject_of = root		
+			exists = root.ruler_or_heir_if_regent.dynasty
+			exists = ruler_or_heir_if_regent
+			OR = {
+				ruler_or_heir_if_regent = { is_patrilineal_descendant_of = root.ruler_or_heir_if_regent.dynasty }
+				AND = {
+					root.ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+					ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+				}
+				heir ?= { is_patrilineal_descendant_of = root.ruler_or_heir_if_regent.dynasty }
+				AND = {
+					root.ruler_or_heir_if_regent = { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+					heir ?= { is_patrilineal_descendant_of = dynasty:capet_dynasty }
+				}
+				AND = {
+					has_or_had_tag = NAV
+					custom_tooltip = {
+						text = variable_nav_appanage_rights_granted_tt
+						has_variable = nav_appanage_rights_granted
+					}
+				}
+			}
+		}	
+	}	
+
+	on_enable = {
+		if = {
+			limit = {
+				government_reform:celtic_traditions_reform = { is_available_for = root }
+			}
+			add_reform = government_reform:celtic_traditions_reform
+		}
+	}
 	
 	diplo_chance_accept_subject = {
 		base = -92
