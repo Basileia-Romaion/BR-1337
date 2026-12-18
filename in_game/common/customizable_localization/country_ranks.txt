@@ -36,6 +36,22 @@
 	}
 
 	text = {
+		localization_key = rank_duchy_serbo_croatian
+		trigger = {
+			OR = {
+				country_rank_is_duchy = yes
+				country_rank_is_county = yes
+			}
+			OR = {
+				tag = WA3
+				tag = WA4
+				tag = WA5
+				tag = WA6
+			}
+		}
+	}
+
+	text = {
 		localization_key = country_rank_br_foideratoi
 		trigger = {
 			has_reform = government_reform:br_sub_foideratoi_subject

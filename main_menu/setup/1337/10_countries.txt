@@ -3913,27 +3913,15 @@ countries = {
 			savinka rovnoye pokrovsk baronsk taskala dergachi chertanla alexandrov_gay
 			ozinki mechetnaya perelyub ivanteyevka balakovo dukhovnitskoye
 			sakminskoye_vodokhranilishche yershov mekletin kok_usn yashkul
-			iki_burul priyutnoye elista remontnoye gorodovikovsk raguli majar zelenokumsk arzgir levokumskoye
-			naurskaya kara_bazaar terekli_mekteb kurskaya kamysh_burun
-			kobda tas_kichu kaynar tenteksor mavliberda
-			
-			kiyl koptam
-
+			iki_burul priyutnoye elista remontnoye gorodovikovsk raguli
 			
 			azok bagayevskaya shcherbinovka balzimachi kanevskaya starominskaya yegorlykskaya semikarakorsk
 			yundin mityakinskaya belaya_kalitva millerovo oblivskaya
 			kashary chertkovo bokovskaya milyutinskaya boguchar
 			kalach uryupin mikhaylovka novoanninsky alexeyevskaya veesky kumylzhenskaya
 			yelan machekha novonikolayevsky samoylovka
-			novopavlovsk yessentuq alexandrovskoye blagodarnoye novoselitskoye
-			kalininskaya bryukhovetskaya bzhedygu_kal ust_labinsk pavlovskaya tbilisskaya romanovsky_khutor
-			adyukh stavropol grigoropolisskaya uspenskoye shad_kirman petrovskoye_pontic privolnoye belaya_glina peschanokopskoye
-			novo_alexandrovskoye bezopasnoye ipatovo
 
-			chatyun
-			alkhan_kala nazran dzhulat tatartup
 			bondari
-			ushkan koskuduk zhaksy_karasay
 			samara
 			mordovo zherdevka uvarovo kirsanov rasskazovo tambov
 			staroyuryevo
@@ -3941,10 +3929,10 @@ countries = {
 			khvorostyanka pestravka
 			poganovka
 			ukek
-			armavir
 
-
-			# might make unowned
+			#CRI
+			luhansk novoaidar
+			krasny_sulin shakhty rovenky kalmius kamenskaya
 
 			#Formerly BR subjects
 			imantau
@@ -3992,6 +3980,7 @@ countries = {
 			privilege = {
 				br_ghazi_privilege
 				br_turkoman_privilege
+				br_mongol_tolerance
 		
 				br_ottoman_dhimmi_levies
 				dhimmi_military_service
@@ -4000,7 +3989,6 @@ countries = {
 				dhimmi_promote_tolerance
 				dhimmi_legal_autonomy
 				dhimmi_mazalim_court
-				
 			}
 			
 			laws = {
@@ -4022,7 +4010,7 @@ countries = {
 		}
 
 		accepted_cultures = {
-			mongolian_culture
+			astrakhani
 			nogai
 			kazani
 			mishar
@@ -4058,8 +4046,8 @@ countries = {
 			poltava kremenchuk velyki_sorochyntsi hovtva opishnya
 			barvinkove adalaga sloviansk
 
-			luhansk
-			krasny_sulin shakhty rovenky kalmius kamenskaya
+			#luhansk
+			#krasny_sulin shakhty rovenky kalmius kamenskaya
 		}
 		
 		starting_technology_level = 3
@@ -4098,10 +4086,17 @@ countries = {
 
 	NOG = {
 		type = location
+		own_control_core = {
+			baytak ilek kargaly_aktobe kobda
+			mavliberda kiyl koptam uil
+			tas_kichu kaynar tenteksor shagiz
+			emba atzhaksy shatyrlysay temir
+			ushkan koskuduk zhaksy_karasay manysai shagan
+		}
 		our_cores_conquered_by_others = {
 			bokey zhanybek kalmyk karatobe shyngyrlau aksay_pointic zhympity terekti oral ryn ushtagan sarayjuk kisikkamys kulagin saryadyn talowski piterka 
-			taskala dergachi chertanla alexandrov_gay ozinki sakminskoye_vodokhranilishche yershov baytak ilek kargaly_aktobe kobda irek ushkan koskuduk 
-			manysai shagan zhaksy_karasay tas_kichu kaynar shagiz tenteksor mavliberda kiyl koptam uil emba atzhaksy shatyrlysay temir or_aktobe kath 
+			taskala dergachi chertanla alexandrov_gay ozinki sakminskoye_vodokhranilishche yershov irek 
+			or_aktobe kath 
 			khurgancha pulzhai qonirat shimbay xojeli khiva urgench kyat_kala nyzvar vezir masat_ata beket_ata beki kenderli_kayasan koshkar_ata temir_baba 
 			ketik_kala kabakty karatobe_mangyshlak kyzylkala beleuli kyushe sam shuruk sisem_ata uchkuduk 
 		}
@@ -4110,7 +4105,7 @@ countries = {
 		
 		starting_technology_level = 3
 		include = "expl_mongols"
-		include = "eurasian_horde_not_present"
+		include = "br_eurasian_horde"
 		country_rank = rank_duchy
 		religious_school = hanafi_school
 		government = { 
@@ -4225,6 +4220,9 @@ countries = {
 		our_cores_conquered_by_others = {
 			amasra tana
 		}
+		own_control_integrated = {
+            mapa copa balzimachi akhtar #dashev
+        }
 
 		starting_technology_level = 3
 		government = {
@@ -12226,7 +12224,7 @@ countries = {
 		culture = latinoi
 		religion = catholic
 		accepted_cultures = {
-			greek_culture
+			cretan_greek_culture
 		}
 
 		currency_data = {
@@ -12411,7 +12409,11 @@ countries = {
 			war_exhaustion = 4
 		}
 
-		culture = greek_culture
+		accepted_cultures = {
+			greek_culture
+		}
+
+		culture = morean_greek_culture
 		religion = orthodox
 		country_rank = rank_county
 		court_language = achaean_dialect
@@ -12512,7 +12514,7 @@ countries = {
 		}
 		culture = latinoi
 		accepted_cultures = {
-			greek_culture
+			epirot_greek_culture
 		}
 		capital = cephalonia
 		court_language = venetian_dialect
@@ -12638,10 +12640,11 @@ countries = {
 	
 	EPI = { #BR EDITED
 		own_control_core = {
-			angelokastron vonitsa arta preveza parga ioannina pyli karpenisi
-			kleisoura_epirus butrint argyrokastro avlonya konitsa
+			angelokastron vonitsa arta preveza parga ioannina karpenisi
+			butrint argyrokastro avlonya
 		}
 		our_cores_conquered_by_others = {
+			kleisoura_epirus konitsa pyli
 			zakynthos leukas cephalonia corfu
 			salona nafpaktos loidoriki
 		}
@@ -12683,9 +12686,10 @@ countries = {
 		}
 
 		accepted_cultures = {
-			aromanian 
+			greek_culture
 		}
 		tolerated_cultures = {
+			aromanian
 			latinoi
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
@@ -12694,7 +12698,7 @@ countries = {
 			#inflation = 0.1
 			war_exhaustion = 6
 		}
-
+		culture = epirot_greek_culture
 		liturgical_language = koine_dialect
 
 		country_rank = rank_duchy
@@ -12800,7 +12804,7 @@ countries = {
 		country_rank = rank_duchy
 		liturgical_language = koine_dialect
 
-		accepted_cultures = {
+		tolerated_cultures = {
 			aromanian
 		}
 
@@ -13260,10 +13264,11 @@ countries = {
 
 	ALB = {
 		own_control_core = {
+			kruje tirana debar elbasan dukagjini
 		}
 
 		our_cores_conquered_by_others = {
-			durres elbasan kavaje kruje tirana
+			durres kavaje
 		}
 
 		starting_technology_level = 3
@@ -13276,17 +13281,37 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
+			ruler = br_balkan_rdm_character_7
+			ruler_term = { character = br_balkan_rdm_character_7 start_date = 1331.1.1 }
 
-			regnal_numbers = {
+			reforms = {
+				local_army_organization
 			}
-			ruler = random
+			privilege = {
+				peasants_allowed_weapons_privilege
+				peasants_yeomanry
+				tribes_tribal_levies
+				br_albanian_tribes_privilege
+			}
+			centralization_vs_decentralization = 75
+			serfdom_vs_free_subjects = 75
+			offensive_vs_defensive = 100
+			land_vs_naval = -100
+			individualism_vs_communalism = 75
+			outward_vs_inward = 100
 		}
-		country_rank = rank_kingdom
-		capital = durres
+
+		tolerated_cultures = {
+			illyrikoi_greek_culture
+		}
+		religion = bogomilism
+		country_rank = rank_duchy
+		capital = kruje
+		dynasty = kamonas_dynasty
 	}
 
 	THP = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kruje tirana
 		}
 
@@ -13334,14 +13359,13 @@ countries = {
 
 			
 		}
-
 		capital = kruje
 		dynasty = thopia_dynasty
 	}
 
 	MZK = {
 		own_control_core = {
-			debar
+			berat
 		}
 
 		starting_technology_level = 3
@@ -13395,6 +13419,7 @@ countries = {
 
 		tolerated_cultures = {
 			aromanian
+			illyrikoi_greek_culture
 		}
 
 		capital = berat
@@ -13402,7 +13427,7 @@ countries = {
 	}
 
 	ANT = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			elbasan
 		}
 
@@ -13506,8 +13531,11 @@ countries = {
 			individualism_vs_communalism = 75
 			outward_vs_inward = 100
 		}
-
-		capital = kavaje
+		tolerated_cultures = {
+			aromanian
+			illyrikoi_greek_culture
+		}
+		capital = devol
 		dynasty = mataranga_dynasty
 	}
 
@@ -13519,7 +13547,7 @@ countries = {
 			uzice pljevlja
 			trgoviste_SER sjenica 
 			arilje brvenik
-			koman has dukagjini lezha
+			koman has lezha
 			gacko
 		}
 
@@ -13542,7 +13570,7 @@ countries = {
 			velbuzd
 			ohrid bitola prilep florina kicevo tetovo
 			prosek skopje kumanovo veles kratovo
-
+			dukagjini
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
@@ -13662,11 +13690,14 @@ countries = {
 			#}
 		#}
 
+		#accepted_cultures = {
+			#boulgaroi
+			#aromanian
+		#}
 		#tolerated_cultures = {
 			#serbian
 		#}
 
-		
 		#liturgical_language = church_slavonic_language
 
 		#capital = strumica
@@ -14041,19 +14072,30 @@ countries = {
 			sredets svoge dupnitsa samokov zemlungrad tsaribrod pirot
 			haskovo perperek smolyan stanimaka
 			burgas sozopol
-			dospat bansko krupnik melnik nevrokop beden
 			ustra
 			bukelon ormenio
 			karvuna pangalia kaliakra
+			babadag cernavoda constanta enisala isaccea
+			tulcea harsova
+			velbuzd
 		}
-
+		own_control_conquered = {
+			gaiseni gratia bucharest
+			slobozia meteleu
+		}
+		own_control_integrated = {
+			caracal calafat corabia plenita radovanu
+			turnu_magurele comana giurgiu rusii_de_vede zimnicea
+			lichiresti
+			cegani orasul_de_floci
+			viziru braila
+		}
 		our_cores_conquered_by_others = {
-			vranje velbuzd 
+			vranje 
 			ohrid bitola prilep florina kicevo tetovo
 			prosek shtip kocani strumica skopje kumanovo veles kratovo
 			karvuna pangalia kaliakra
-			babadag cernavoda constanta enisala isaccea
-			tulcea harsova
+			dospat bansko krupnik melnik nevrokop beden
 		}
 
 		starting_technology_level = 3
@@ -14163,12 +14205,7 @@ countries = {
 		}
 		accepted_cultures = {
 			boulgaroi
-		}
-		tolerated_cultures = {
-			serbian
 			wallachian
-			aromanian
-			armenian_culture
 		}
 
 		currency_data = {
@@ -14178,7 +14215,7 @@ countries = {
 			government_power = 100
 			army_tradition = 75
 		}
-		court_language = boulgaroi_dialect
+		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
 		
 		capital = tarnovo #sredets
@@ -14252,29 +14289,32 @@ countries = {
 
 	KVN = {
 		our_cores_conquered_by_others = {
-			
+			babadag cernavoda constanta enisala isaccea
+			tulcea harsova
+			varna
+			karvuna pangalia kaliakra
 		}
-	
 		starting_technology_level = 3
 		include = "expl_mediterranean"
+		#include = "br_pronoia_template"
 		include = "eastern_european_monarchy_not_present"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
-
-			regnal_numbers = {
-			}
-			
-			land_vs_naval = 40
+			#ruler_term = { character = br_ere_rdm_character_37 start_date = 1329.9.25 } 
+			#ruler = br_ere_rdm_character_37
 		}
-
+		accepted_cultures = {
+			boulgaroi
+		}
 		tolerated_cultures = {
 			wallachian
 		}
-
 		country_rank = rank_duchy
-		capital = karvuna
+		#culture = boulgaroi
+		#liturgical_language = koine_dialect
+		capital = constanta #karvuna
 	}
 
 	MOE = { #BR ADDED
@@ -14305,12 +14345,16 @@ countries = {
 		}
 		country_rank = rank_duchy
 		liturgical_language = koine_dialect
+		accepted_cultures = {
+			greek_culture
+		}
 		currency_data = { #From ongoing civil war and turkic raiding
 			stability = -5
 			government_power = -5
 			#inflation = 0.1
 			war_exhaustion = 4
 		}
+		culture = morean_greek_culture
 		capital = mystras
 	}
 	
@@ -18611,10 +18655,8 @@ countries = {
 
 	HUN = {	#Hungary
 		own_control_core = {
-			aiud hunedoara cincu
-			cristuru_secuiesc reghin
 			mezhorje sighet
-			baita carei hodod
+			carei hodod
 			recas semlacu_mare
 			cheresig ineu lipova mako oradea szarvas
 			baja_hungary
@@ -18639,18 +18681,15 @@ countries = {
 			trencin oravsky_podzamok turciansky_svaty_martin liptovsky_mikulas
 			gemer rimavska_sobota levoca lubica presov turna
 			zemplin kosice humenne uzhorod beregovo
-			miercurea_cluc chezdi_osorheiu covasna odorhei gheorgheni
-			bistrita cuhea rakhiv khust sic dej
-			turda targu_mures cetatea_balta felvint cluj
-			fagaras sibiu sebes alba_iulia medias sighisoara brasov sfantu_gheorghe
-			hateg caransebes lugoj deva
-			bihar beius baia_de_aries huedin crasna
+			cuhea rakhiv khust
+			caransebes lugoj
+			bihar beius crasna
 			debrecen nagyboszormeny nagykallo nagyecsed varda szatmar syvlyush zalau baia_mare
 			szolnok eger karcag borsod
 			bekes csanad szeged
 			kovin veliky_beckerek carasova mihalt
 			timisoara arad zarand
-			dabaca baia_crisului gurghiu
+			baia_crisului
 		}
 
 		own_control_integrated = {
@@ -18907,25 +18946,119 @@ countries = {
 		capital = storozhynets
 	}
 
-	TRA = { #Transylvania
+	TRA = { #Transylvania 
+		own_control_core = {
+            dabaca baita dej sic #doboka_province
+            alba_iulia aiud cetatea_balta deva felvint hateg hunedoara #feher_province
+            turda baia_de_aries cluj huedin reghin #torda_province
+            gurghiu #szekelyfold_province
+        }
 		our_cores_conquered_by_others = {
-			dabaca baita bistrita dej sic #doboka_province
-			alba_iulia aiud cetatea_balta deva felvint hateg hunedoara #feher_province
-			turda baia_de_aries cluj huedin reghin #torda_province
+			bistrita #doboka_province
 			sibiu brasov cincu fagaras medias sebes sighisoara #kiralyfold_province
-			targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni gurghiu odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
+			targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
 		}
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
-		include = "eastern_european_catholic_monarchy_no_auxilium_no_coast_not_present"
+		include = "eastern_european_monarchy_no_coast"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
 		country_rank = rank_duchy
-		capital = huedin
+		capital = alba_iulia #huedin
 	}
+
+	SZE = { #Székelyland
+        own_control_core = {
+            targu_mures chezdi_osorheiu covasna cristuru_secuiesc gheorgheni odorhei sfantu_gheorghe miercurea_cluc #szekelyfold_province
+        }
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+        }
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
+        capital = cristuru_secuiesc
+    }
+
+    SBN = { #Siebenbürgen
+        own_control_core = {
+            sibiu brasov cincu fagaras medias sebes sighisoara #kiralyfold_province
+            bistrita #doboka_province
+        }
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+        }
+		accepted_cultures = {
+			german_transylvanian
+			transylvanian
+		}
+		tolerated_cultures = {
+			szekely_culture
+		}
+        capital = brasov
+    }
+
+	POD = {
+        #Podolia
+        own_control_core = {
+            bratslav balta bershad drahushiv karabul savran
+            torhovytsia teplyk tsybuliv uman zavallia
+            vinnytsia buzhskyi pohrebyshche sokilets
+        }
+        our_cores_conquered_by_others = {
+            ushytsia khmilnyk letychiv mezhybozhe mohyliv_podilskyi rov
+            bakota horodok kamianets_podilskyi zalishchyky hotin
+        }
+
+        starting_technology_level = 3
+        include = "expl_eastern_europe"
+        include = "eastern_european_monarchy_no_coast"
+        government = {
+            type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+
+            privilege = {
+                #Burghers
+                novi_fori
+                market_fairs
+            }
+        }
+
+        liturgical_language = church_slavonic_language
+
+        tolerated_cultures = {
+            volhynian_culture
+            halychian_culture
+        }
+
+        capital = bratslav
+        country_rank = rank_duchy
+    }
 
 	CLI = {	#Cilli
 		own_control_core = {
@@ -19671,10 +19804,11 @@ countries = {
 			army_tradition = 100
 		}
 		tolerated_cultures = {
-			algerian
 			kabyle
 			chaoui
 			mustaarabi
+			african_greek_culture
+			african_latin_culture
 		}
 
 		capital = tunis
@@ -20145,7 +20279,7 @@ countries = {
 		}
 
 		own_control_integrated = {
-			gabes ajim medenine 
+			gabes medenine 
 			zuwarah tataouine zarzis 
 		}
 
@@ -20237,7 +20371,7 @@ countries = {
 	#Tripoli - TRP
 	TRP = {
 		own_control_core = {
-			tripoli al_kadwa ghariyan zawiya
+			tripoli al_kadwa ghariyan zawiya ajim
 		}
 
 		starting_technology_level = 3
@@ -20270,6 +20404,7 @@ countries = {
 		tolerated_cultures = {
 			eastern_amazigh
 			mustaarabi
+			african_greek_culture
 		}
 
 		capital = tripoli
@@ -23229,12 +23364,15 @@ countries = {
 			government_power = 75
 		}
 
-		tolerated_cultures = {
+		accepted = {
 			upper_egyptian_culture
-			coptic_culture #else they be slaves
 			libyan_arabic_culture
 			bedouin_culture
 			eastern_amazigh
+		}
+		tolerated_cultures = {
+			coptic_culture #else they be slaves
+			aegyptian_greek_culture
 			mizrahi
 		}
 		capital = cairo
@@ -33179,9 +33317,13 @@ countries = {
 			size = 1
 		}
 
+		accepted_cultures = {
+			levantine_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			#kurdish_culture
-			#iraqi_culture
+			syriac_culture
+			armenian_culture
 		}
 		currency_data = {
 			gold = 1000
@@ -33287,6 +33429,7 @@ countries = {
 		}
 
 		accepted_cultures = {
+			greek_culture
 			latinoi
 		}
 
@@ -33297,6 +33440,7 @@ countries = {
 			war_exhaustion = 2
 		}
 
+		culture = cypriot_greek_culture
 		liturgical_language = koine_dialect
 		capital = nicosia_cyp
 		country_rank = rank_duchy
@@ -33430,9 +33574,13 @@ countries = {
 		capital = kilis
 		country_rank = rank_duchy
 		religious_school = ismaili_school
-		tolerated_cultures = {
+		accepted_cultures = {
+			levantine_culture
 			kurdish_culture
-			#syriac_culture
+		}
+		tolerated_cultures = {
+			syriac_culture
+			armenian_culture
 		}
 	}
 	
@@ -33468,7 +33616,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = hasankeyf
@@ -33599,7 +33747,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture			
+			assyrian_culture			
 		}
 
 		capital = duhok
@@ -33646,7 +33794,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = hakkari
@@ -33721,7 +33869,7 @@ countries = {
 
 		tolerated_cultures = {
 			armenian_culture
-			syriac_culture
+			assyrian_culture
 		}
 
 		capital = van
@@ -34052,6 +34200,11 @@ countries = {
 		accepted_cultures = { 
 			turkoman_culture
 			farsi_culture
+		}
+		tolerated_cultures = {
+			kurdish_culture
+			iraqi_culture
+			assyrian_culture
 		}
 		currency_data = {
 			gold = 1500
@@ -34605,8 +34758,12 @@ countries = {
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = { 
+			turkoman_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			adhari_culture
+			armenian_culture
 		}
 		country_rank = rank_duchy
 		capital = hadishahr
@@ -34632,8 +34789,12 @@ countries = {
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+		accepted_cultures = { 
+			turkoman_culture
+			kurdish_culture
+		}
 		tolerated_cultures = {
-			adhari_culture
+			armenian_culture
 		}
 		country_rank = rank_duchy
 		capital = beylagan
@@ -34762,8 +34923,12 @@ countries = {
 		}
 		capital = cermik
 		dynasty = doger_dynasty
-		tolerated_cultures = {
+		accepted_cultures = {
 			kurdish_culture
+			turkoman_culture
+		}
+		tolerated_cultures = {
+			armenian_culture
 		}
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
@@ -51748,13 +51913,13 @@ countries = {
 	}
 
 	CPA = { #Copa
-		own_control_core = {
-			copa akhtar 
+		our_cores_conquered_by_others = {
+			copa akhtar
 		}
 
 		starting_technology_level = 3
 		include = "expl_christian_caucasus"
-		include = "eurasian_orthodox_tribe"
+		include = "eurasian_horde_not_present"
 		government = {
 			ruler = random
 		}
@@ -51766,17 +51931,13 @@ countries = {
 	}
 
 	HTY = { #Hatukay
-		own_control_core = {
-			mapa
-		}
-
 		our_cores_conquered_by_others = {
-			taman
+			taman mapa
 		}
 
 		starting_technology_level = 3
 		include = "expl_christian_caucasus"
-		include = "eurasian_orthodox_tribe"
+		include = "eurasian_horde_not_present"
 		government = {
 			ruler = random
 		}
@@ -54302,7 +54463,10 @@ countries = {
 			ruler_term = { character = br_ere_rdm_character_96 start_date = 1329.9.25 }
 			#heir_selection = dynastic_elective_succession
 		}
-
+		
+		accepted_cultures = {
+			morean_greek_culture
+		}
 		tolerated_cultures = {
 			latinoi
 		}
@@ -54319,13 +54483,14 @@ countries = {
 	}
 
 	HE2 = {
-		#type = pop
-		our_cores_conquered_by_others = {
+		type = pop
+		add_pops_from_locations = {
+			kyparissia
+			vostitsa
+			pontikokastro
 			andritsaina kalavryta
-			pontikokastro 
 		}
 		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
 		include = "eurasian_orthodox_tribe"
 		starting_technology_level = 3
 		government = {
@@ -54343,20 +54508,20 @@ countries = {
 				br_slavic_tribes_privilege
 			}
 		}
-		capital = andritsaina
+		#capital = andritsaina
 	}
 
 	HE3 = {
-		our_cores_conquered_by_others = {
+		type = pop
+		add_pops_from_locations = {
 			karytaina
-			veligosti 
+			veligosti
 			leuktron
-			tripolitsa 
-			oitylo 
+			tripolitsa
+			oitylo
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
 		include = "eurasian_orthodox_tribe"
 		government = {
 			type = tribe
@@ -54374,7 +54539,128 @@ countries = {
 				br_slavic_tribes_privilege
 			}
 		}
-		capital = karytaina
+		#capital = karytaina
+	}
+
+	WA3 = {
+		our_cores_conquered_by_others = {
+			trikala karditsa
+			grevena siatista kastoria
+			kleisoura_epirus konitsa
+			pyli karpenisi
+			devol
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		country_rank = rank_duchy
+		capital = trikala
+	}
+
+	WA4 = {
+		#type = pop
+		own_control_core = {
+			kleisoura_epirus konitsa
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		accepted_cultures = { epirot_greek_culture }
+		country_rank = rank_county
+		capital = konitsa
+	}
+
+	WA5 = {
+		#type = pop
+		own_control_core = {
+			pyli
+		}
+		our_cores_conquered_by_others = {
+			karpenisi
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		accepted_cultures = { epirot_greek_culture }
+		country_rank = rank_county
+		capital = pyli
+	}
+
+	WA6 = {
+		#type = pop
+		own_control_core = {
+			florina kastoria bitola
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eurasian_orthodox_tribe"
+		government = {
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
+
+			reforms = {
+				br_sub_foideratoi_subject
+			}
+			privilege = {
+				br_ere_foederati_privilege
+				peasants_allowed_weapons_privilege
+				tribes_land_rights
+				tribes_pasture_access
+				br_vlachian_tribes_privilege
+			}
+		}
+		accepted_cultures = { boulgaroi greek_culture }
+		country_rank = rank_county
+		capital = pyli
 	}
 
 	HC0 = {
@@ -54526,10 +54812,10 @@ countries = {
 	
 	DYR = { #BR EDITED
 		own_control_core = {
-			berat ballsh kavaje durres
+			ballsh kavaje durres
 		}
 		our_cores_conquered_by_others = {
-			elbasan kruje tirana devol debar
+			elbasan kruje tirana devol debar berat
 			kleisoura_epirus avlonya # butrint argyrokastro konitsa 
 		}
 		
@@ -54560,13 +54846,15 @@ countries = {
 	
 	B1L = {
 		own_control_core = {
-			ohrid bitola prilep florina kicevo tetovo
+			tetovo
 			prosek skopje kumanovo veles kratovo
-			velbuzd
-			kocani strumica shtip
+			vranje 
+			novo_brdo pristina
 		}
 		our_cores_conquered_by_others = {
-			vranje
+			prilep kicevo
+			florina bitola ohrid
+			kocani strumica shtip
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
@@ -54587,42 +54875,102 @@ countries = {
 		tolerated_cultures = {
 			serbian
 		}
-		court_language = boulgaroi_dialect
+		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
 		dynasty = sratsimir_dynasty
 		capital = skopje
 	}
-	
-	B0L = {
+
+	SMC = { #Strumica - Hrelja's domain
+ 		own_control_core = {
+			kocani strumica shtip
+		}
+		include = "expl_mediterranean"
+		include = "eastern_european_monarchy"
+		country_rank = rank_county
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = smc_hrelja
+			ruler_term = { character = smc_hrelja start_date = 1334.1.1 regnal_number = 1 }
+			regnal_numbers = {
+				name_hrelja = 1
+			}
+		}
+		accepted_cultures = {
+			boulgaroi
+			aromanian
+		}
+		liturgical_language = church_slavonic_language
+		capital = strumica
+		dynasty = ohmucevic_dynasty
+	}
+
+	B2L = {
 		own_control_core = {
-			babadag cernavoda constanta enisala isaccea
-			tulcea harsova
+			dospat bansko krupnik melnik nevrokop beden
 		}
 		our_cores_conquered_by_others = {
-			varna
-			karvuna pangalia kaliakra
+			kocani strumica shtip
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
-		include = "br_pronoia_template"
+		include = "eastern_european_monarchy"
 		country_rank = rank_county
 		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			reforms = {
+				autocracy
+			}
+			privilege = {
+				primacy_of_nobility
+				br_tsar_bulgars_romans
+			}
+		}
+		accepted_cultures = {
+			boulgaroi
+			aromanian
+		}
+		liturgical_language = church_slavonic_language
+		capital = melnik
+	}
+
+	B7L = {
+		own_control_core = {
+			ohrid prilep kicevo
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "eastern_european_monarchy"
+		include = "br_pronoia_template"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
 			ruler_term = { character = br_ere_rdm_character_37 start_date = 1329.9.25 } 
 			ruler = br_ere_rdm_character_37
 		}
-		tolerated_cultures = {
-			wallachian
+		accepted_cultures = {
+			aromanian
 		}
+		country_rank = rank_county
 		liturgical_language = koine_dialect
-		capital = constanta
+		capital = ohrid
 	}
+	
+	#B0L moved to KVN.
 
 	#Wallachia
 
 	WA0 = {	#Wallachia
 		own_control_core = {
-			severin strehaia targu_jiu targu_bengai ramnicu_valcea craiova caracal calafat corabia dragasani plenita
-			stramba radovanu cozia
+			severin strehaia 
+			targu_jiu targu_bengai ramnicu_valcea cozia
+			stramba craiova dragasani
+		}
+		our_cores_conquered_by_others = {
+			caracal calafat corabia plenita radovanu
 		}
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
@@ -54643,8 +54991,12 @@ countries = {
 	
 	WA1 = {	#Wallachia
 		own_control_core = {
-			targoviste ploesti campulung_muscel arges bucharest pitesti poenari cetateni glavacioc gaiseni gratia
-			slanic rusii_de_vede zimnicea giurgiu comana slatina turnu_magurele lichiresti
+			targoviste ploesti campulung_muscel arges pitesti poenari cetateni glavacioc
+			slanic slatina
+		}
+		our_cores_conquered_by_others = {
+			turnu_magurele comana giurgiu rusii_de_vede zimnicea
+			lichiresti
 		}
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
@@ -54664,8 +55016,13 @@ countries = {
 	
 	WA2 = {	#Wallachia
 		own_control_core = { 
-			buzau orasul_de_floci braila ramnicu_sarat slobozia viziru parscov meteleu bukov cegani 
+			buzau ramnicu_sarat parscov bukov 
 			valenii_de_munte
+		}
+		our_cores_conquered_by_others = {
+			slobozia meteleu
+			cegani orasul_de_floci
+			viziru braila
 		}
 		starting_technology_level = 3
 		include = "expl_eastern_europe"
@@ -54737,10 +55094,12 @@ countries = {
 
 	SE2 = {
 		own_control_core = {
-			nis glubocica vranje
+			nis glubocica
 			prokuplje medveda
-			novo_brdo
-			pristina
+		}
+		our_cores_conquered_by_others = {
+			vranje 
+			novo_brdo pristina
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
@@ -54812,6 +55171,9 @@ countries = {
 
 		}
 		accepted_cultures = {
+			greek_culture
+		}
+		tolerated_cultures = {
 			syriac_culture
 		}
 		currency_data = {
@@ -55073,11 +55435,8 @@ countries = {
 			heir_selection = dynastic_elective_succession
 		}
 		country_rank = rank_county
-		accepted_cultures = {
-			aromanian
-		}
 		tolerated_cultures = {
-			bulgarian
+			aromanian
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
 			stability = -5
@@ -55091,13 +55450,13 @@ countries = {
 
 	B0R = {
 		own_control_core = {
-			grevena siatista kastoria servia ostrovo
+			grevena siatista servia ostrovo
 			giannitsa veria edessa
 		}
-		#our_cores_conquered_by_others = {
-		#	florina
+		our_cores_conquered_by_others = {
+			florina kastoria
 		#	giannitsa veria edessa 
-		#}
+		}
 		starting_technology_level = 3
 		include = "br_pronoia_template"
 		include = "expl_mediterranean"
@@ -55107,7 +55466,7 @@ countries = {
 			ruler_term = { character = br_ere_rdm_character_100 start_date = 1329.9.25 } 
 		}
 		country_rank = rank_county
-		accepted_cultures = {
+		tolerated_cultures = {
 			aromanian
 		}
 		currency_data = { #From ongoing civil war and turkic raiding
@@ -56260,8 +56619,10 @@ countries = {
 	}
 	
 	RH1 = { #Tula Principality
-		our_cores_conquered_by_others = {
+		own_control_core = {
 			tula_russia bogoroditsk arkhangelskoye kurkino
+		}
+		our_cores_conquered_by_others = {
 			donkov yelets talitsa_yelets gogol
 			ust_livny
 		}
@@ -56277,10 +56638,12 @@ countries = {
 	}
 	
 	RH2 = { #Principality of Kursk
-		our_cores_conquered_by_others = {
+		own_control_core = {
 			kursk fatezh kosozhichi olgov
-			manturovo_kursk troitskoye_na_shchigrakh
 			opalkova
+		}
+		our_cores_conquered_by_others = {
+			manturovo_kursk troitskoye_na_shchigrakh
 			belgorod rakitnoye muzhech sudzha oboyan
 		}
 		starting_technology_level = 3
@@ -56401,7 +56764,7 @@ countries = {
 			zharkol sasykkol kartaly alakol
 			arykbalyk kak
 			gebergeyel
-			atzhaksy baytak emba ilek kargaly_aktobe manysai or_aktobe shagan shagiz shatyrlysay temir uil
+			or_aktobe
 			almenevo chebarkul miass safkul shchuchye troitsk uyskoye yetkul
 			atbasar aybas gulshara karaturgay kokshetau kyzylkorgan kyzylsay shoindykol zhaldama
 
@@ -56443,9 +56806,9 @@ countries = {
 		capital = saryozen
 
 		accepted_cultures = {
-			mongolian_culture
-			nogai
-			kazani
+			uzbek_culture
+		}
+		tolerated_cultures = {
 			bashkir
 		}
 	}
@@ -56490,7 +56853,8 @@ countries = {
 		capital = urgench
 
 		accepted_cultures = {
-			mongolian_culture
+			khorezmian_culture
+			nogai
 		}
 	}
 	# Bulghar
@@ -56553,12 +56917,10 @@ countries = {
 		type = army
 		starting_technology_level = 3
 		own_control_core = { 
-			tula_russia bogoroditsk arkhangelskoye kurkino
 			donkov yelets talitsa_yelets gogol
 			ust_livny
 			lipetsk usman ust_stanovykh_ryas izberdey teshevka kozlov
-
-			kursk fatezh opalkova kosozhichi manturovo_kursk olgov oskol troitskoye_na_shchigrakh
+			manturovo_kursk oskol troitskoye_na_shchigrakh
 			belgorod korocha oboyan muzhech rakitnoye sudzha
 			yelets gogol talitsa_yelets terbuny ust_livny zemlyansk
 			alexeyevka rovenki valuyki chernyanka kastornoye
@@ -56568,7 +56930,7 @@ countries = {
 			izium kupiansk vovchansk
 			krasnopillia
 			donets_kharkiv chuhuiv khotmyzh kotelva okhtyrka zmiiv
-			kreminna novoaidar
+			kreminna
 			
 		}
 		flag = "GLH"
@@ -56640,8 +57002,8 @@ countries = {
 	#}
 
 	#G6L = {
-		#type = army
-		#culture = bashkir
+		##type = army
+		##culture = bashkir
 
 		#own_control_core = {
 			#sorochinskaya buzuluk grachevka bol_shoy_uran malyy_uran sadak s_ezzaja bogatoye
@@ -56651,14 +57013,6 @@ countries = {
 			#burayevo baltas askino ufa
 
 			#irek khaiylmysh khaqmar shikashin yuldibay
-		#}
-
-		#discovered_regions = {
-			#russian_region
-			#ruthenia_region
-			#ural_region
-			#west_siberia_region
-			#khorasan_region
 		#}
 
 		#starting_technology_level = 3
@@ -56674,9 +57028,9 @@ countries = {
 
 		#capital = khaiylmysh
 
-		#tolerated_cultures = {
-			#bolghar_culture chiyalik_culture kazani mongolian_culture
-			#nogai
+		##tolerated_cultures = {
+			##bolghar_culture chiyalik_culture kazani mongolian_culture
+			##nogai
 		#}
 	#}
 
@@ -57665,6 +58019,12 @@ countries = {
 		religious_school = ismaili_school
 		government = { mysticism_vs_jurisprudence = 25 }
 		capital = damascus
+		tolerated_cultures = {
+			syriac_culture
+			turkoman_culture
+			mizrahi
+			syrenikoi_greek_culture
+		}
 	}
 
 	SY4 = {

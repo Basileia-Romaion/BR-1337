@@ -22,18 +22,17 @@ TRY_INJECT:is_regional_power = {
 }
 
 REPLACE_OR_CREATE:is_subject = {
-#BR added modifiers
-
+	pop_join_rebel_threshold = -0.05 #was 0.1
+	global_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty #was large_permanent_target_satisfaction
+	global_pop_assimilation_speed_modifier = -0.35 #was 0.5
+	global_pop_conversion_speed_modifier = -0.25 #was 0.5
+}
+	
 br_disloyal_army_hre = {
 	game_data = {
 		category = country
 		decaying = yes
 	}
-	pop_join_rebel_threshold = -0.05 #was 0.1
-	global_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty #was large_permanent_target_satisfaction
-	global_pop_assimilation_speed_modifier = -0.35 #was 0.5
-	global_pop_conversion_speed_modifier = -0.25 #was 0.5
-	
 	global_levy_size_modifier = -0.20
 	land_morale_modifier = -0.15
 	discipline = -0.1

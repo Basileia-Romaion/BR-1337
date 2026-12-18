@@ -7534,7 +7534,7 @@ character_db={
 		#mother = Unknown
 		spouse = "random"
 		dynasty = arianiti_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 
 	ant_gjerj_arianiti = {
@@ -7548,7 +7548,7 @@ character_db={
 		#mother = Unknown
 		spouse = "random"
 		dynasty = arianiti_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 	
 	# HOUSE OF ASEN (Old Tsars of Bulgaria)		
@@ -10197,7 +10197,7 @@ character_db={
 
 	mtr_mataranga_ancestor = {
 		first_name = { name = "random" }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1255.1.1 #Unknown
@@ -10212,7 +10212,7 @@ character_db={
 	# Lord of Mataranga
 	mtr_pal_mataranga = {
 		first_name = { name = name_paul }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		birth_date = 1280.1.1 #Unknown
 		birth = kavaje
@@ -10225,7 +10225,7 @@ character_db={
 	# Dame Consort of Muzaka & daughter of the Lord of Mataranga
 	mzk_efimia_mataranga = {
 		first_name = { name = name_euphemia }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		female = yes
@@ -10241,7 +10241,7 @@ character_db={
 	# Son of the Lord of Mataranga
 	mtr_gjin_mataranga = {
 		first_name = { name = name_john }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1322.1.1 #Unknown
@@ -10255,7 +10255,7 @@ character_db={
 	# Relatives of the Lord of Mataranga
 	mtr_father_vlash_mataranga = {
 		first_name = { name = "random" }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		birth_date = 1285.1.1 #Unknown
 		birth = kavaje
@@ -10268,7 +10268,7 @@ character_db={
 
 	mtr_vlash_mataranga = {
 		first_name = { name = name_blaise }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		birth_date = 1315.1.1 #Unknown
 		birth = kavaje
@@ -10283,7 +10283,7 @@ character_db={
 	# Grandfather of the Lord of Muzaka & Former Lord
 	mzk_andrea_i_muzaka = {
 		first_name = { name = name_andrew }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		adm = 66 dip = 55 mil = 75
@@ -10299,7 +10299,7 @@ character_db={
 	# Father of the Lord of Muzaka & Previous Lord
 	mzk_teodor_i_muzaka = {
 		first_name = { name = name_theodore }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1279.1.1 # Unknown
@@ -10314,7 +10314,7 @@ character_db={
 	# Lord of Muzaka
 	mzk_andrea_ii_muzaka = {
 		first_name = { name = name_andrew }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		adm = 45 dip = 66 mil = 75
@@ -10330,7 +10330,7 @@ character_db={
 	# Son & Heir of the Lord of Muzaka
 	mzk_gjin_muzaka = {
 		first_name = { name = name_john }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1336.1.1
@@ -10344,7 +10344,7 @@ character_db={
 	# Son of the Lord of Muzaka
 	mzk_teodor_ii_muzaka = {
 		first_name = { name = name_theodore }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1337.1.1
@@ -10358,7 +10358,7 @@ character_db={
 	# Brother of the Lord of Muzaka
 	mzk_mentulo_muzaka = {
 		first_name = { name = name_matarango }
-		culture = albanian
+		culture = illyrikoi_greek_culture #albanian
 		religion = orthodox
 		estate = nobles_estate
 		birth_date = 1321.1.1
@@ -10366,7 +10366,7 @@ character_db={
 		father = mzk_teodor_i_muzaka
 		#mother = Unknown
 		dynasty = muzakajt_dynasty
-		tag = ANT
+		tag = ALB #ANT
 	}
 	
 	# HOUSE NEMANJIC (Kings & Emperors of Serbia)
@@ -11649,7 +11649,7 @@ character_db={
 		#father = Sevasto Thopia
 		#mother = Unknown
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 		ruler_trait = bold_fighter
 	}
 
@@ -11664,7 +11664,7 @@ character_db={
 		birth_date = 1280.1.1 #Unknown
 		birth = sora
 		spouse = thp_tanush_thopia
-		tag = THP
+		tag = ALB #THP
 		ruler_trait = bold_fighter
 	}
 
@@ -11695,7 +11695,7 @@ character_db={
 		father = thp_tanush_thopia
 		mother = thp_maria_aquino
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 	}	
 
 	# Grandson of the Thopia Lord
@@ -11710,7 +11710,7 @@ character_db={
 		father = thp_andrea_thopia
 		mother = thp_helene_anjou
 		dynasty = thopia_dynasty
-		tag = THP
+		tag = ALB #THP
 		child_trait = child_ambitious
 	}	
 
@@ -13672,7 +13672,7 @@ character_db={
 		#mother = A Mistress
 		spouse = thp_andrea_thopia
 		dynasty = anjou_dynasty
-		tag = THP
+		tag = ALB #THP
 		timed_modifier = {
 			modifier = "bastard"
 			start_date = 1315.1.1

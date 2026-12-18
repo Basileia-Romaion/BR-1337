@@ -200,11 +200,11 @@ REPLACE_OR_CREATE:syriac_culture = {
 	
 	color = color_culture_syriac
 	
-	tags = { levantine_gfx middle_east_gfx }
+	tags = { levantine_gfx middle_east_gfx afrasian_gfx }
 
 	opinions = {
-		greek_culture = positive
-		syrenikoi_greek_culture = kindred
+		syrenikoi_greek_culture = positive
+		assyrian_culture = kindred
 	}
 
 	location_modifier = {
@@ -213,6 +213,27 @@ REPLACE_OR_CREATE:syriac_culture = {
 	
 	culture_groups = {
 		syria_group roman_group
+	}
+}
+
+REPLACE_OR_CREATE:assyrian_culture = {
+	language = aramaic_language
+	
+	color = color_culture_syriac
+	
+	tags = { levantine_gfx middle_east_gfx afrasian_gfx }
+
+	opinions = {
+		armenian_culture = positive
+		syriac_culture = kindred
+	}
+
+	location_modifier = {
+		local_pop_conversion_speed_modifier = -0.5
+	}
+	
+	culture_groups = {
+		syria_group
 	}
 }
 
@@ -539,4 +560,3 @@ REPLACE_OR_CREATE:ruthenian = { #KIE
 		slavic_group
 	}
 }
-

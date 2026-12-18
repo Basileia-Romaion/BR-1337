@@ -90,7 +90,7 @@ br_on_game_start = {
         #}
 		c:LOT ?= {
             trigger_event_silently = br_hre_events.1
-			trigger_event_silently = br_hre_events.2
+			#trigger_event_silently = br_hre_events.2
         }
 		c:SAR ?= {
             trigger_event_silently = br_country_startup.4
@@ -98,9 +98,9 @@ br_on_game_start = {
 		c:S1C ?= {
             trigger_event_silently = br_country_startup.5
         }
-		c:B0L ?= {
-            trigger_event_silently = br_country_startup.6
-        }
+		#c:KVN ?= { #formally B0L
+            #trigger_event_silently = br_country_startup.6
+        #}
 		c:BNK ?= {
             trigger_event_silently = br_country_startup.7
         }

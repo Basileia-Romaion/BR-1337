@@ -174,3 +174,21 @@ INJECT:PAT = {
 	is_historic = yes
 	culture_definition = latinoi
 }
+
+REPLACE_OR_CREATE:SZE = { #Székelyland
+    color = rgb { 45 43 214 }
+    culture_definition = szekely_culture
+    religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:SBN = { #Siebenbürgen
+    color = rgb { 148 148 168 }
+    culture_definition = german_transylvanian
+    religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:POD = { #Podolia
+    color = rgb { 181 38 38 }
+    culture_definition = ruthenian
+    religion_definition = orthodox
+}

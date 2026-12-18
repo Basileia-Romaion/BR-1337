@@ -1031,6 +1031,25 @@
 		}
 	}
 
+	br_mongol_tolerance = {
+		estate = clergy_estate
+		potential = {
+			has_or_had_tag = GLH
+			has_estate_privilege = estate_privilege:br_mongol_tolerance #only available by event or setup.
+		}
+		country_modifier = {
+			add_accepted_culture_cost_modifier = -1
+			cultures_capacity = 2
+			tolerance_heathen = 2
+			global_pop_assimilation_speed_modifier = -0.25
+			global_pop_conversion_speed_modifier = -0.25
+			wrong_culture_levy_size = 0.25
+		}
+		ai_weight = {
+			add = 999 #ai should not drop this privilege as they are important for the subjects to not be converted.
+		}
+	}
+
 #br_orthodox_military_orders = {
 #	estate = clergy_estate
 #	icon = clergy_military_orders
@@ -1400,12 +1419,34 @@
 
 	br_albanian_tribes_privilege = {
 		estate = tribes_estate
-		icon = tribes_tribal_levies
+		icon = tribes_pasture_access
 		potential = {
 			culture = culture:albanian
 		}
 		country_modifier = {
 			global_tribes_estate_power = 2.5
+			tribes_estate_target_satisfaction = large_privilege_target_satisfaction
+			tribes_estate_levy_size = 1
+			levy_maintenance_modifier = -0.5
+			monthly_towards_free_subjects = societal_value_large_monthly_move
+			monthly_towards_decentralization = societal_value_monthly_move
+			global_tribal_promotion = -0.5
+			tribes_estate_allowed_leading_military = yes
+			tribes_estate_allowed_private_army = yes
+		}
+		ai_weight = {
+			add = 25
+		}
+	}
+
+	br_vlachian_tribes_privilege = {
+		estate = tribes_estate
+		icon = tribes_pasture_access
+		potential = {
+			culture = culture:aromanian
+		}
+		country_modifier = {
+			global_tribes_estate_power = 1
 			tribes_estate_target_satisfaction = large_privilege_target_satisfaction
 			tribes_estate_levy_size = 1
 			levy_maintenance_modifier = -0.5
