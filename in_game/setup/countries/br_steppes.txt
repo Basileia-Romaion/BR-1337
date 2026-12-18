@@ -36,21 +36,18 @@ G0L = { #Sibir
 
 G1L = { #Ak Orda
 	color = rgb { 75 80 125 }
-
-	culture_definition = uzbek_culture
+	culture_definition = mongolian_culture #uzbek_culture
 	religion_definition = tengri
 }
 
 G2L = { #Khorazm
 	color = rgb { 127 106 0 }
-
-	culture_definition = nogai
+	culture_definition = mongolian_culture #nogai
 	religion_definition = sunni
 }
 
 G3L = { #Bulghar
 	color = rgb { 97 102 135 }
-
 	culture_definition = bolghar_culture
 	religion_definition = sunni
 }

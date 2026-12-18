@@ -181,35 +181,6 @@ countries = {
 			liturgical_language = koine_dialect
 			capital = shkoder
 		}
-		B2L = {
-			our_cores_conquered_by_others = {
-				dospat bansko krupnik melnik nevrokop beden
-			}
-			starting_technology_level = 3
-			include = "expl_mediterranean"
-			include = "eastern_european_monarchy"
-			country_rank = rank_county
-			government = {
-				type = monarchy
-				heir_selection = cognatic_primogeniture
-				reforms = {
-					autocracy
-				}
-				privilege = {
-					primacy_of_nobility
-					peasants_allowed_weapons_privilege
-				}
-			}
-			accepted_cultures = {
-				boulgaroi
-				greek_culture
-			}
-			tolerated_cultures = {
-				serbian
-			}
-			liturgical_language = church_slavonic_language
-			capital = melnik
-		}
 		B3L = {
 			our_cores_conquered_by_others = {
 				sredets svoge dupnitsa samokov zemlungrad tsaribrod pirot
