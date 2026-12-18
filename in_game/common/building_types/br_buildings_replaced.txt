@@ -85,6 +85,84 @@ REPLACE_OR_CREATE:galata = {
 	construction_demand = market_center_building_construction
 }
 
+REPLACE_OR_CREATE:fortress_church = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	
+	employment_size = large_religious_building_employment
+	category = defense_category
+	
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+	
+	build_time = religious_building_time
+
+	country_potential = {
+		OR = {
+			modifier:can_have_monasteries = yes
+			has_reform = government_reform:shield_of_the_faith_reform
+			religion ?= religion:orthodox
+			religion ?= religion:insular
+		}
+	}
+	
+	location_potential = {
+		OR = {
+			location_building_level = {
+				building_type = building_type:monastery
+				value > 0
+			}
+			location_building_level = {
+				building_type = building_type:orthodox_monastery
+				value > 0
+			}
+			owner ?= {
+				OR = {
+					has_reform = government_reform:shield_of_the_faith_reform
+					religion ?= religion:insular
+				}
+			}
+		}
+	}
+	remove_if = {
+		location = {
+			NOT = { has_building = building_type:monastery }
+			NOT = { has_building = building_type:orthodox_monastery }
+			}
+		NOT = {
+			location.owner = {
+				OR ={
+					has_reform = government_reform:shield_of_the_faith_reform
+					religion ?= religion:insular
+				}
+			}
+		}
+	}
+	graphical_tags = { medium_religious }
+
+	expensive = yes
+	possible_production_methods = {
+		fortress_church_maintenance
+	}
+	construction_demand = fortress_church_construction
+
+	modifier = {
+		local_clergy_food_consumption = 0.1
+		local_clergy_max_literacy = 10
+		local_clergy_estate_power = 0.2
+		local_garrison_size = 0.05
+	}
+	
+	raw_modifier = {
+		local_defensive = 0.1
+		pure_tooltip_entry = pte_no_propagating_zone_of_control            # propagating_zone_of_control = no
+		minimum_fort_level = 1
+	}
+}
 #Roman
 REPLACE_OR_CREATE:thema_headquarters = {
 	is_foreign = no
