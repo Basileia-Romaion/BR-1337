@@ -24,9 +24,9 @@ REPLACE_OR_CREATE:GAZ = {
 #	description_category = military
 #	difficulty = 4
 #}
-INJECT:GLH = {
-	culture_definition = astrakhani
-}
+#INJECT:GLH = {
+	#culture_definition = astrakhani
+#}
 
 G0L = { #Sibir
 	color = rgb { 16 41 202 }
@@ -36,66 +36,48 @@ G0L = { #Sibir
 
 G1L = { #Ak Orda
 	color = rgb { 75 80 125 }
-
-	culture_definition = uzbek_culture
+	culture_definition = mongolian_culture #uzbek_culture
 	religion_definition = tengri
 }
 
 G2L = { #Khorazm
 	color = rgb { 127 106 0 }
-
-	culture_definition = nogai
+	culture_definition = mongolian_culture #nogai
 	religion_definition = sunni
 }
 
 G3L = { #Bulghar
 	color = rgb { 97 102 135 }
-
 	culture_definition = bolghar_culture
 	religion_definition = sunni
 }
 
 G4L = { #Desht-i Qipchaq
 	color = rgb { 89 134 166 }
-	
 	culture_definition = mishar
 	religion_definition = tengri
 }
 
 G7L = { #Desht-i Qipchaq
 	color = rgb { 49 158 95 }
-	
 	culture_definition = astrakhani
 	religion_definition = sunni
 }
 
 BA0 = {
 	color = rgb { 74 69 96 }
-
 	culture_definition = pruthenian
 	religion_definition = romuva
 }
 
 BA1 = {
 	color = rgb { 54 149 76 }
-
 	culture_definition = latvian
 	religion_definition = romuva
 }
 
 BA2 = {
 	color = rgb { 154 79 112 }
-
 	culture_definition = estonian
 	religion_definition = muinaisusko
 }
-
-
-
-
-
-
-
-
-### Asia
-

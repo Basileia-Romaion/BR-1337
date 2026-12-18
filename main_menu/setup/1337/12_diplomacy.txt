@@ -133,6 +133,10 @@ diplomacy_manager = {
     dependency = { first = GLH second = G7L subject_type = vassal }
     dependency = { first = GLH second = CRI subject_type = vassal }
 	dependency = { first = GLH second = ATR subject_type = vassal }
+    dependency = { first = CRI second = POD subject_type = vassal }
+    dependency = { first = G4L second = RH1 subject_type = vassal }
+    dependency = { first = G4L second = RH2 subject_type = vassal }
+    dependency = { first = GLH second = NOG subject_type = fiefdom }
 
 
 	#Moldova
@@ -675,6 +679,11 @@ diplomacy_manager = {
     #Balkans:
     scripted_mutual = { first = HUN second = POL type = alliance }
     dependency = { first = HUN second = CRO subject_type = dominion }
+
+    dependency = { first = HUN second = TRA subject_type = vassal }
+    dependency = { first = TRA second = SZE subject_type = fiefdom }
+    dependency = { first = TRA second = SBN subject_type = vassal }
+
     #scripted_mutual = { first = EPI second = S2C type = alliance }
     #Bulgaria
     dependency = { first = BUL second = B1L subject_type = vassal }
@@ -684,7 +693,12 @@ diplomacy_manager = {
     dependency = { first = BUL second = SE0 subject_type = vassal }
     dependency = { first = BUL second = SE1 subject_type = vassal }
     dependency = { first = BUL second = SE2 subject_type = vassal }
-    dependency = { first = BUL second = B0L subject_type = march }
+    #dependency = { first = BUL second = KVN subject_type = march }
+    dependency = { first = B1L second = SMC subject_type = vassal }
+    dependency = { first = B1L second = B7L subject_type = vassal }
+    dependency = { first = BUL second = B2L subject_type = vassal }
+    dependency = { first = B1L second = WA6 subject_type = vassal }
+
 
     dependency = { first = HUN second = SE3 subject_type = fiefdom }
 

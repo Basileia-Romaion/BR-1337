@@ -1031,6 +1031,25 @@
 		}
 	}
 
+	br_mongol_tolerance = {
+		estate = clergy_estate
+		potential = {
+			has_or_had_tag = GLH
+			has_estate_privilege = estate_privilege:br_mongol_tolerance #only available by event or setup.
+		}
+		country_modifier = {
+			add_accepted_culture_cost_modifier = -1
+			cultures_capacity = 2
+			tolerance_heathen = 2
+			global_pop_assimilation_speed_modifier = -0.25
+			global_pop_conversion_speed_modifier = -0.25
+			wrong_culture_levy_size = 0.25
+		}
+		ai_weight = {
+			add = 999 #ai should not drop this privilege as they are important for the subjects to not be converted.
+		}
+	}
+
 #br_orthodox_military_orders = {
 #	estate = clergy_estate
 #	icon = clergy_military_orders
