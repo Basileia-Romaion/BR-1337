@@ -110,6 +110,13 @@ REPLACE_OR_CREATE:ANA_f = {
 	}
 	form_effect = {
         trigger_event_non_silently = br_ere_subject_events.56
+		if = {
+			limit = { NOT = { capital = location:ankara } }
+			move_capital_event_effect = {
+				from = root.capital
+				to = location:ankara
+			}
+		}
     }
 }
 
@@ -141,6 +148,13 @@ REPLACE_OR_CREATE:KAP_f = {
 	}
 	form_effect = {
         trigger_event_non_silently = br_ere_subject_events.54
+		if = {
+			limit = { NOT = { capital = location:kayseri } }
+			move_capital_event_effect = {
+				from = root.capital
+				to = location:kayseri
+			}
+		}
     }
 }
 
@@ -172,6 +186,13 @@ REPLACE_OR_CREATE:AN0_f = {
 	}
 	form_effect = {
         trigger_event_non_silently = br_ere_subject_events.55
+		if = {
+			limit = { NOT = { capital = location:sivas } }
+			move_capital_event_effect = {
+				from = root.capital
+				to = location:sivas
+			}
+		}
     }
 }
 

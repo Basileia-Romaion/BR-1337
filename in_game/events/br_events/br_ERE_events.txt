@@ -392,8 +392,8 @@ br_ere_events.3 = {
 		}
 		custom_tooltip = {
 			text = br_ere_events.3.btt
-			annex_country = { country = c:THE }
-			annex_country = { country = c:MOE }
+			#annex_country = { country = c:THE }
+			#annex_country = { country = c:MOE }
 
 			c:HE1 ?= {
 				make_subject_of = {
@@ -482,6 +482,7 @@ br_ere_events.4 = {
 			}
 			ordered_owned_non_rural_location = {
 				limit = {
+					NOT = { has_building = building_type:jewish_district }
 					"religion_percentage(religion:judaism)" > 0
 				}
 				order_by = "religion_percentage(religion:judaism)"
@@ -493,6 +494,7 @@ br_ere_events.4 = {
 		else = {
 			ordered_owned_location = {
 				limit = {
+					NOT = { has_building = building_type:jewish_district }
 					"religion_percentage(religion:judaism)" > 0	
 				}
 				order_by = "religion_percentage(religion:judaism)"
