@@ -199,8 +199,10 @@ br_glh_religious_tolerance = {
 
 #Irish Advances
 
-irish_booleying_advance = {
+TRY_INJECT:irish_booleying_advance = {
 	unlock_subject_type = tuath_subject
+	starting_technology_level = 2
 }
-celtic_raiders_advance = {
+TRY_INJECT:celtic_raiders_advance = {
+	starting_technology_level = 2
 }
