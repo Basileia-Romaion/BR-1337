@@ -6,6 +6,21 @@
 
 br_on_game_start = {
     effect = {
+		#BR insular 
+		religion:insular = {
+			every_country_in_religion = {
+				limit = {
+					not = {
+						is_member_of_international_organization_of_type = { type = catholic_church }
+						#they get added at the end
+						this = c:ARA
+					}
+				}
+				international_organization:catholic_church = {
+					add_country_to_international_organization_no_update = prev
+				}
+			}
+		}
 		every_country = {
 			limit = { 
 					has_special_status_in_international_organization = {

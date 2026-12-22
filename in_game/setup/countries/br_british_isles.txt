@@ -1,26 +1,32 @@
 ﻿
 INJECT:CLR = {
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:CWM = {
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:ULS = {
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:ORD = { # Ormond
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:DMS = { # Desmond
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:KID = { # Kildare
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 INJECT:PLE = {
@@ -34,7 +40,8 @@ INJECT:WLS = {
 }
 
 INJECT:DCI = {
-	culture_definition = norse_gael
+	culture_definition = irish
+	religion_definition = insular
 }
 
 EIL = { # Ely
@@ -42,11 +49,11 @@ EIL = { # Ely
 	color2 = rgb { 16 41 202 }
 	
 	culture_definition = irish
-	religion_definition = catholic
+	religion_definition = insular
 }
 
 INJECT:MYO = {
-	culture_definition = norse_gael
+	culture_definition = irish
 }
 
 INJECT:AUD = {
@@ -66,6 +73,122 @@ INJECT:PMB = {
 }
 
 
+INJECT:CLA = {
+	religion_definition = insular
+}
+
+INJECT:BEA = {
+	religion_definition = insular
+}
+
+INJECT:CMA = {
+	religion_definition = insular
+}
+
+INJECT:UMH = {
+	religion_definition = insular
+}
+
+INJECT:OSS = {
+	religion_definition = insular
+}
+
+INJECT:MCM = {
+	religion_definition = insular
+}
+
+INJECT:OIL = {
+	religion_definition = insular
+}
+
+INJECT:AMA = {
+	religion_definition = insular
+}
+
+INJECT:CNN = {
+	religion_definition = insular
+}
+
+INJECT:MTH = {
+	religion_definition = insular
+}
+
+INJECT:ANN = {
+	religion_definition = insular
+}
+
+INJECT:TYR = {
+	religion_definition = insular
+}
+
+
+INJECT:AMH = {
+	religion_definition = insular
+}
+
+INJECT:INI = {
+	religion_definition = insular
+}
+
+INJECT:LEI = {
+	religion_definition = insular
+}
+
+INJECT:TRY = {
+	religion_definition = insular
+}
+
+INJECT:IVG = {
+	religion_definition = insular
+}
+
+INJECT:HYM = {
+	religion_definition = insular
+}
+
+INJECT:IMA = {
+	religion_definition = insular
+}
+
+INJECT:TGH = {
+	religion_definition = insular
+}
+
+
+INJECT:FCL = { 
+	religion_definition = insular
+}
+
+INJECT:FMA = {
+	religion_definition = insular
+}
+
+INJECT:BFN = {
+	religion_definition = insular
+
+}
+
+INJECT:CVN = {
+	religion_definition = insular
+
+}
+
+INJECT:MYO = {
+	religion_definition = insular
+}
+
+
+INJECT:THO = {
+	religion_definition = insular
+}
+
+INJECT:SLN = {
+	religion_definition = insular
+}
+
+INJECT:FLY = {
+	religion_definition = insular
+}
 ## BR Additions ##
 AGL = { # Anglia
 	color = rgb { 242 55 48 }

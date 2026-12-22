@@ -2307,8 +2307,8 @@ character_db={
 	
 	ord_james_butler_i = {		
 		first_name = { name = name_james }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		birth_date = 1304.1.1
 		birth = wicklow
 		dynasty = butler_dynasty
@@ -2328,10 +2328,10 @@ character_db={
 	}
 	ord_elizabeth_butler = {		
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
-		religion = catholic
+		religion = insular
 		female = yes
 		birth_date = 1330.1.1
 		birth = kilkenny
@@ -2340,10 +2340,10 @@ character_db={
 	}
 	ord_james_butler_ii = {		
 		first_name = { name = name_james }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
-		religion = catholic
+		religion = insular
 		birth_date = 1331.10.4
 		birth = kilkenny
 		dynasty = butler_dynasty
@@ -2351,10 +2351,10 @@ character_db={
 	}
 	ord_pernel_butler = {		
 		first_name = { name = Pernel }
-		culture = anglo_irish
+		culture = irish
 		father = ord_james_butler_i
 		mother = ord_eleanor_de_bohun
-		religion = catholic
+		religion = insular
 		female = yes
 		birth_date = 1332.1.1
 		birth = kilkenny
@@ -3054,8 +3054,8 @@ character_db={
 	
 	uls_walter_de_burgh = {
 		first_name = { name = name_walter }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_richard_mor_de_burgh
 		birth_date = 1210.1.1
 		death_date = 1271.7.28
@@ -3067,8 +3067,8 @@ character_db={
 	uls_richard_og_de_burgh_2nd_earl_ulster = {
 		first_name = { name = name_richard }
 		nickname = { name = nick_the_red }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = uls_walter_de_burgh
 		birth_date = 1240.1.1
 		death_date = 1326.7.29
@@ -3079,8 +3079,8 @@ character_db={
 	
 	cwm_edmond_mac_an_iarla_de_burgh = {
 		first_name = { name = name_edmond }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = uls_richard_og_de_burgh_2nd_earl_ulster
 		spouse = ple_slainy_o_brien
 		birth_date = 1298.1.1
@@ -3091,8 +3091,8 @@ character_db={
 	
 	cwm_sir_richard_burke = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = cwm_edmond_mac_an_iarla_de_burgh
 		mother = ple_slainy_o_brien
 		birth_date = 1325.1.1
@@ -3103,8 +3103,8 @@ character_db={
 	
 	cwm_sir_david_burke = {
 		first_name = { name = name_david }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = cwm_edmond_mac_an_iarla_de_burgh
 		mother = ple_slainy_o_brien
 		birth_date = 1330.1.1
@@ -3115,8 +3115,8 @@ character_db={
 	
 	ple_john_de_burgh = {
 		first_name = { name = name_john }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = uls_richard_og_de_burgh_2nd_earl_ulster
 		birth_date = 1286.1.1
 		death_date = 1313.6.18
@@ -3138,8 +3138,8 @@ character_db={
 	
 	ple_richard_mor_de_burgh = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_william_de_burgh
 		birth_date = 1180.1.1 # unknown
 		death_date = 1242.1.1
@@ -3150,8 +3150,8 @@ character_db={
 	
 	ple_william_og_de_burgh = {
 		first_name = { name = name_william }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_richard_mor_de_burgh
 		birth_date = 1240.1.1 # unknown
 		death_date = 1270.1.1
@@ -3162,8 +3162,8 @@ character_db={
 	
 	ple_william_liath_de_burgh = {
 		first_name = { name = name_william }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_william_og_de_burgh
 		birth_date = 1265.1.1 # unknown
 		death_date = 1324.1.1 # unknown
@@ -3174,8 +3174,8 @@ character_db={
 	
 	ple_walter_liath_de_burgh = {
 		first_name = { name = name_walter }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_william_liath_de_burgh
 		birth_date = 1300.1.1 # unknown
 		death_date = 1332.2.1
@@ -3186,8 +3186,8 @@ character_db={
 	
 	clr_ulick_de_burgh_of_annaghkeen = {
 		first_name = { name = name_william }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_william_liath_de_burgh
 		birth_date = 1305.1.1 # unknown
 		birth = galway
@@ -3197,8 +3197,8 @@ character_db={
 	
 	clr_richard_og_burke = {
 		first_name = { name = name_richard }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = clr_ulick_de_burgh_of_annaghkeen
 		birth_date = 1330.1.1 # unknown
 		birth = galway
@@ -3209,8 +3209,8 @@ character_db={
 	myo_edmond_albanach_de_burgh = {
 		first_name = { name = name_edmond }
 		nickname = { name = nick_the_scotsman }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = ple_william_liath_de_burgh
 		spouse = umh_sadhbh_ni_maillie
 		birth_date = 1302.1.1 # unknown
@@ -3223,7 +3223,7 @@ character_db={
 	umh_sadhbh_ni_maillie = {
 		first_name = { name = name_sive }
 		culture = irish
-		religion = catholic
+		religion = insular
 		female = yes
 		spouse = myo_edmond_albanach_de_burgh
 		father = umh_diarmit_o_maille
@@ -3235,10 +3235,10 @@ character_db={
 	
 	myo_thomas_mac_edmond_albanach_de_burgh = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
+		culture = irish
 		father = myo_edmond_albanach_de_burgh
 		mother = umh_sadhbh_ni_maillie
-		religion = catholic
+		religion = insular
 		birth_date = 1330.1.1 # unknown
 		birth = castlebar
 		dynasty = de_burgh_dynasty
@@ -3247,8 +3247,8 @@ character_db={
 	
 	uls_william_donn_de_burgh_3rd_earl_ulster = {
 		first_name = { name = name_william }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		spouse = eng_maud_lancaster
 		father = ple_john_de_burgh
 		birth_date = 1312.9.17
@@ -3260,8 +3260,8 @@ character_db={
 	
 	sco_elizabeth_de_burgh = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		female = yes
 		spouse = sco_robert_the_bruce
 		birth_date = 1289.1.1
@@ -3274,8 +3274,8 @@ character_db={
 
 	uls_joan_de_burgh = {
 		first_name = { name = name_joanna }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		female = yes
 		spouse = ple_john_darcy_baron_darcy_de_knayth
 		birth = carrickfergus
@@ -3287,8 +3287,8 @@ character_db={
 	
 	uls_elizabeth_de_burgh_4th_countess_ulster = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		female = yes
 		birth_date = 1332.6.6
 		birth = carrickfergus
@@ -3887,7 +3887,7 @@ character_db={
 	mth_mael_sechnaill_mac_maele_ruanaid = {
 		first_name = { name = name_malachy }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 812.1.1 # unknown
 		death_date = 862.1.27
 		birth = dublin # unknown
@@ -3898,7 +3898,7 @@ character_db={
 	tyr_aed_findliath = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 826.1.1 # unknown
 		death_date = 876.1.1
 		birth = dublin # unknown
@@ -3909,7 +3909,7 @@ character_db={
 	mth_flann_sinna = {
 		first_name = { name = name_flynn }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 847.1.1
 		death_date = 916.5.25
 		birth = dublin # unknown
@@ -3920,7 +3920,7 @@ character_db={
 	tyr_niall_glundub = {
 		first_name = { name = name_nigel }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 879.1.1 # unknown
 		death_date = 919.9.14
 		birth = dublin # unknown
@@ -3931,7 +3931,7 @@ character_db={
 	mth_donnchad_donn = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 880.1.1 # unknown
 		death_date = 944.1.1
 		birth = dublin # unknown
@@ -3942,7 +3942,7 @@ character_db={
 	mth_congalach_cnogba = {
 		first_name = { name = name_connell }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 906.1.1 # unknown
 		death_date = 956.1.1
 		birth = dublin # unknown
@@ -3953,7 +3953,7 @@ character_db={
 	tyr_domnall_ua_neill = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 920.1.1 # unknown
 		death_date = 980.1.1
 		birth = dublin # unknown
@@ -3975,7 +3975,7 @@ character_db={
 	lei_diarmait_mac_mail_na_mbo = {
 		first_name = { name = name_dermot }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1009.1.1 
 		death_date = 1072.2.7
 		birth = dublin # unknown
@@ -3986,7 +3986,7 @@ character_db={
 	tyr_domnall_ua_lochlainn = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1048.1.1 # unknown
 		death_date = 1121.2.10
 		birth = dublin # unknown
@@ -3997,7 +3997,7 @@ character_db={
 	cnn_toirdelbach_ua_conchobair = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1088.1.1
 		death_date = 1156.1.1
 		birth = sligo # unknown
@@ -4008,7 +4008,7 @@ character_db={
 	tyr_muirchertach_mac_lochlainn = {
 		first_name = { name = name_murtagh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1100.1.1 # unknown
 		death_date = 1166.1.1
 		birth = dublin # unknown
@@ -4019,7 +4019,7 @@ character_db={
 	cnn_ruaidri_ua_conchobair = {
 		first_name = { name = name_roderick }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1116.1.1 # unknown
 		death_date = 1198.12.2
 		birth = tuam
@@ -4030,7 +4030,7 @@ character_db={
 	ard_domnall_ua_dochartaigh = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		estate = nobles_estate
 		birth_date = 1270.1.1 # unknown
 		birth = derry
@@ -4041,7 +4041,7 @@ character_db={
 	ard_sean_mor_o_dochartaigh = {
 		first_name = { name = name_john }
 		culture = irish
-		religion = catholic
+		religion = insular
 		estate = nobles_estate
 		father = ard_domnall_ua_dochartaigh
 		birth_date = 1300.1.1 # unknown
@@ -4053,7 +4053,7 @@ character_db={
 	kee_o_cahan = { 
 		first_name = { name = name_roderick } # unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1310.1.1 
 		birth = inishowen
 		dynasty = o_cahan_dynasty
@@ -4063,7 +4063,7 @@ character_db={
 	ivg_magennis = { 
 		first_name = { name = name_donald } # unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 
 		birth = iveagh
 		dynasty = magennis_dynasty
@@ -4073,7 +4073,7 @@ character_db={
 	gln_bisset = { 
 		first_name = { name = name_john } # unknown, all made up except the dynasty
 		culture = scottish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 
 		birth = ballycastle
 		dynasty = bisset_dynasty
@@ -4083,7 +4083,7 @@ character_db={
 	hym_o_kelly = { 
 		first_name = { name = name_john }# unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 
 		birth = athlone
 		dynasty = o_kelly_dynasty
@@ -4093,7 +4093,7 @@ character_db={
 	ely_o_carroll = { 
 		first_name = { name = name_gallagher } # unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1295.1.1 
 		birth = moycarn
 		dynasty = o_carroll_dynasty
@@ -4103,7 +4103,7 @@ character_db={
 	tgh_o_dowd = { 
 		first_name = { name = name_duncan }# unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 
 		birth = skreen
 		dynasty = o_dowd_dynasty
@@ -4113,7 +4113,7 @@ character_db={
 	fcl_o_molloy = { 
 		first_name = { name = name_john }# unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 
 		birth = tullamore
 		dynasty = o_molloy_dynasty
@@ -4123,7 +4123,7 @@ character_db={
 	ima_o_toole = { 
 		first_name = { name = name_turlough }# unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1290.1.1 
 		birth = glendalough
 		dynasty = o_toole_dynasty
@@ -4132,8 +4132,8 @@ character_db={
 
 	dci_le_poer = { 
 		first_name = { name = name_roger } # unknown, all made up except the dynasty
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		birth_date = 1290.1.1 
 		birth = carrickbeg
 		dynasty = le_poer_dynasty
@@ -4145,7 +4145,7 @@ character_db={
 	kid_maurice_fitzgerald_1105 = {
 		first_name = { name = name_maurice }
 		culture = norman
-		religion = catholic
+		religion = insular
 		birth_date = 1105.1.1 # unknown
 		death_date = 1176.9.1
 		birth = carmarthen
@@ -4156,7 +4156,7 @@ character_db={
 	kid_thomas_fitzgerald_1175 = {
 		first_name = { name = name_thomas }
 		culture = norman
-		religion = catholic
+		religion = insular
 		father = kid_maurice_fitzgerald_1105
 		birth_date = 1175.1.1 # unknown
 		death_date = 1213.1.15
@@ -4168,7 +4168,7 @@ character_db={
 	kid_gerald_fitzgerald_1150 = {
 		first_name = { name = name_gerald }
 		culture = norman
-		religion = catholic
+		religion = insular
 		father = kid_maurice_fitzgerald_1105
 		birth_date = 1150.1.1 # unknown
 		death_date = 1204.1.15
@@ -4179,8 +4179,8 @@ character_db={
 	
 	kid_maurice_fitzgerald_1184 = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = kid_gerald_fitzgerald_1150
 		birth_date = 1184.1.1 # unknown
 		death_date = 1257.5.20
@@ -4191,8 +4191,8 @@ character_db={
 	
 	kid_john_fitzgerald_1250 = {
 		first_name = { name = name_john }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = kid_maurice_fitzgerald_1184
 		birth_date = 1250.1.1 # unknown
 		death_date = 1316.8.1
@@ -4203,8 +4203,8 @@ character_db={
 	
 	kid_thomas_fitzgerald = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = kid_john_fitzgerald_1250
 		birth_date = 1285.1.1 # unknown
 		death_date = 1328.4.9
@@ -4215,8 +4215,8 @@ character_db={
 	}
 	kid_maurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = kid_thomas_fitzgerald
 		mother = uls_joan_de_burgh
 		birth_date = 1318.1.1 # unknown
@@ -4227,8 +4227,8 @@ character_db={
 	
 	ple_robert_le_poer = {
 		first_name = { name = name_robert }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		birth_date = 1290.1.1 # unknown
 		birth = kildare
 		dynasty = le_poer_dynasty
@@ -4257,8 +4257,8 @@ character_db={
 
 	ple_john_darcy_2nd_baron_darcy_of_knaith = {
 		first_name = { name = name_john }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		birth = drogheda # Platten Hall, Meath
 		birth_date = 1317.1.1
 		father = ple_john_darcy_baron_darcy_de_knayth
@@ -4269,8 +4269,8 @@ character_db={
 
 	ple_elizabeth_darcy_countess_of_ormond = {
 		first_name = { name = name_elizabeth }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		female = yes
 		birth = drogheda # Platten Hall, Meath
 		birth_date = 1332.4.3
@@ -4295,7 +4295,7 @@ character_db={
 	tyr_connor_beg_mac_lochlainn = {
 		first_name = { name = name_connor }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1170.1.1 # unknown
 		death_date = 1201.6.1 # unknown
 		birth = dungannon
@@ -4305,7 +4305,7 @@ character_db={
 	tyr_domhnall_mac_lochlainn = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_connor_beg_mac_lochlainn
 		birth_date = 1200.1.1 # unknown
 		death_date = 1241.6.1 # unknown
@@ -4317,7 +4317,7 @@ character_db={
 	ini_mac_lochlainn = { 
 		first_name = { name = name_gallagher } # unknown, all made up except the dynasty
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1310.1.1 
 		birth = inishowen
 		dynasty = lochlainn_dynasty
@@ -4327,7 +4327,7 @@ character_db={
 	tyr_aodh_an_macaoimh_toinleasg_o_neill = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1127.1.1 # unknown
 		death_date = 1177.1.1 # unknown
 		birth = dungannon
@@ -4337,7 +4337,7 @@ character_db={
 	tyr_aodh_meith_o_neill = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_an_macaoimh_toinleasg_o_neill
 		birth_date = 1170.1.1 # unknown
 		death_date = 1230.1.1 # unknown
@@ -4348,7 +4348,7 @@ character_db={
 	tyr_niall_ruad_o_neill = {
 		first_name = { name = name_nigel }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_an_macaoimh_toinleasg_o_neill
 		birth_date = 1175.1.1 # unknown
 		death_date = 1230.1.1 # unknown
@@ -4359,7 +4359,7 @@ character_db={
 	tyr_brian_chatha_an_duna_o_neill = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_niall_ruad_o_neill
 		birth_date = 1210.1.1 # unknown
 		death_date = 1260.5.14 # unknown
@@ -4370,7 +4370,7 @@ character_db={
 	tyr_donnell_mac_brian_o_neill = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_brian_chatha_an_duna_o_neill
 		birth_date = 1245.1.1 # unknown
 		death_date = 1325.1.1 # unknown
@@ -4381,7 +4381,7 @@ character_db={
 	tyr_aodh_the_stout_o_neill = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_donnell_mac_brian_o_neill
 		birth_date = 1310.1.1 # unknown
 		birth = dungannon
@@ -4392,7 +4392,7 @@ character_db={
 	tyr_aodh_the_stout_o_neill_wife = {
 		first_name = { name = name_bridget }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1310.1.1 # unknown
 		father = try_hugh_o_donnell
 		birth = dungannon
@@ -4403,7 +4403,7 @@ character_db={
 	tyr_brian_mac_aodh_o_neill = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_the_stout_o_neill
 		birth_date = 1328.1.1 # unknown
 		birth = dungannon
@@ -4413,7 +4413,7 @@ character_db={
 	tyr_niall_mac_aodh_o_neill = {
 		first_name = { name = name_nigel }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_the_stout_o_neill
 		birth_date = 1330.1.1 # unknown
 		birth = dungannon
@@ -4423,7 +4423,7 @@ character_db={
 	tyr_domnhall_mac_aodh_o_neill = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_the_stout_o_neill
 		birth_date = 1332.1.1 # unknown
 		birth = dungannon
@@ -4433,7 +4433,7 @@ character_db={
 	tyr_affric_mac_aodh_o_neill = {
 		first_name = { name = name_affric }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_the_stout_o_neill
 		female = yes
 		birth_date = 1334.1.1 # unknown
@@ -4444,7 +4444,7 @@ character_db={
 	tyr_donnell_og_o_neill = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_meith_o_neill
 		birth_date = 1200.1.1 # unknown
 		death_date = 1250.1.1 # unknown
@@ -4455,7 +4455,7 @@ character_db={
 	tyr_aodh_o_neill = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_donnell_og_o_neill
 		birth_date = 1230.1.1 # unknown
 		death_date = 1283.1.1 # unknown
@@ -4466,7 +4466,7 @@ character_db={
 	tyr_niall_culanch_o_neill = {
 		first_name = { name = name_nigel }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_donnell_og_o_neill
 		birth_date = 1231.1.1 # unknown
 		death_date = 1290.1.1 # unknown
@@ -4477,7 +4477,7 @@ character_db={
 	tyr_brian_o_neill = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_o_neill
 		birth_date = 1265.1.1 # unknown
 		death_date = 1296.1.1 # unknown
@@ -4488,7 +4488,7 @@ character_db={
 	tyr_cooley_o_neill = {
 		first_name = { name = name_cooley }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_aodh_o_neill
 		birth_date = 1275.1.1 # unknown
 		birth = dungannon
@@ -4498,7 +4498,7 @@ character_db={
 	cla_einri_o_neill = {
 		first_name = { name = name_henry }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_brian_o_neill
 		birth_date = 1292.1.1 # unknown
 		birth = dungannon
@@ -4508,7 +4508,7 @@ character_db={
 	cla_aodh_o_neill = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_brian_o_neill
 		birth_date = 1294.1.1 # unknown
 		birth = dungannon
@@ -4518,7 +4518,7 @@ character_db={
 	cla_domhnall_o_neill = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = tyr_brian_o_neill
 		birth_date = 1296.1.1 # unknown
 		birth = dungannon
@@ -4528,7 +4528,7 @@ character_db={
 	cla_brian_o_neill = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = cla_einri_o_neill
 		birth_date = 1325.1.1 # unknown
 		birth = dungannon
@@ -4539,7 +4539,7 @@ character_db={
 	try_hugh_o_donnell = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1283.1.1 # unknown
 		death_date = 1333.1.1
 		birth = donegal
@@ -4549,7 +4549,7 @@ character_db={
 	try_connor_o_donnell = {
 		first_name = { name = name_connor }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_hugh_o_donnell
 		birth_date = 1303.1.1 # unknown
 		birth = donegal
@@ -4559,7 +4559,7 @@ character_db={
 	try_connor_o_donnell_wife = {
 		first_name = { name = "random" } # unknown
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_hugh_o_donnell
 		birth_date = 1303.1.1 # unknown
 		female = yes
@@ -4570,7 +4570,7 @@ character_db={
 	try_angus_o_donnell = {
 		first_name = { name = name_angus }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_connor_o_donnell
 		mother = try_connor_o_donnell_wife
 		birth_date = 1328.1.1 # unknown
@@ -4581,7 +4581,7 @@ character_db={
 	try_sean_o_donnell = {
 		first_name = { name = name_john }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_connor_o_donnell
 		birth_date = 1328.1.1 # unknown
 		birth = donegal
@@ -4591,7 +4591,7 @@ character_db={
 	try_niall_o_donnell = {
 		first_name = { name = name_nigel }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_hugh_o_donnell
 		birth_date = 1308.1.1 # unknown
 		birth = donegal
@@ -4601,7 +4601,7 @@ character_db={
 	try_felim_o_donnell = {
 		first_name = { name = Felim }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = try_hugh_o_donnell
 		birth_date = 1315.1.1 # unknown
 		birth = donegal
@@ -4612,7 +4612,7 @@ character_db={
 	mcm_cormac_mac_carthaigh = {
 		first_name = { name = name_cormack }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1294.1.1 # unknown
 		birth = killarney
 		dynasty = mac_carthaigh_dynasty
@@ -4622,7 +4622,7 @@ character_db={
 	ann_giolla_na_naiomh_o_farrell = {
 		first_name = { name = name_gildernew }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1294.1.1 # unknown
 		birth = longford
 		dynasty = o_farrell_dynasty
@@ -4632,7 +4632,7 @@ character_db={
 	cnn_toirdelbach_o_conchobair = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1294.1.1 # unknown
 		birth = roscommon
 		dynasty = o_conchobair_dynasty
@@ -4641,7 +4641,7 @@ character_db={
 	cnn_toirdelbach_o_conchobair_wife = {
 		first_name = { name = "random" }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1297.1.1 # unknown
 		female = yes
 		birth = roscommon
@@ -4652,7 +4652,7 @@ character_db={
 	cnn_aedh_mac_tairdelbach_o_conchobair = {
 		first_name = { name = name_hugh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = cnn_toirdelbach_o_conchobair
 		mother = cnn_toirdelbach_o_conchobair_wife
 		birth_date = 1320.1.1 # unknown
@@ -4664,7 +4664,7 @@ character_db={
 	cnn_tomas_mac_tairdelbach_o_conchobair = {
 		first_name = { name = name_thomas }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = cnn_toirdelbach_o_conchobair
 		mother = cnn_toirdelbach_o_conchobair_wife
 		birth_date = 1325.1.1 # unknown
@@ -4676,7 +4676,7 @@ character_db={
 	cma_brian_o_flaherty = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1310.1.1 # unknown
 		birth = clifden
 		dynasty = o_flaherty_dynasty
@@ -4685,8 +4685,8 @@ character_db={
 	
 	cma_joyce_1 = {
 		first_name = { name = "random" }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		birth_date = 1300.1.1 # unknown
 		birth = clifden
 		dynasty = joyce_dynasty
@@ -4694,8 +4694,8 @@ character_db={
 	}
 	cma_joyce_2 = {
 		first_name = { name = "random" }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = cma_joyce_1
 		birth_date = 1330.1.1 # unknown
 		birth = clifden
@@ -4706,7 +4706,7 @@ character_db={
 	fma_ruaidhri_maguire = {
 		first_name = { name = name_roderick }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1294.1.1
 		birth = enniskillen
 		dynasty = maguire_dynasty
@@ -4716,7 +4716,7 @@ character_db={
 	lei_domhnall_mac_art_caomhanach = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 # unknown
 		birth = glendalough
 		dynasty = caomhanach_dynasty
@@ -4725,8 +4725,8 @@ character_db={
 	
 	dms_john_fitzthomas_fitzgerald = {
 		first_name = { name = name_john }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = kid_thomas_fitzgerald_1175
 		birth_date = 1208.1.1 # unknown
 		death_date = 1261.6.1 # unknown
@@ -4736,8 +4736,8 @@ character_db={
 	}	
 	dms_maurice_fitzjohn_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = dms_john_fitzthomas_fitzgerald
 		birth_date = 1235.1.1 # unknown
 		death_date = 1261.6.1 # unknown
@@ -4747,8 +4747,8 @@ character_db={
 	}
 	dms_thomas_fitzgerald = {
 		first_name = { name = name_thomas }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = dms_maurice_fitzjohn_fitzgerald
 		birth_date = 1261.1.1 # unknown
 		death_date = 1298.1.1 # unknown
@@ -4758,8 +4758,8 @@ character_db={
 	}
 	dms_maurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = dms_thomas_fitzgerald
 		birth_date = 1295.1.1 # unknown
 		birth = kinsale
@@ -4768,8 +4768,8 @@ character_db={
 	}
 	dms_maurice_fitzmaurice_fitzgerald = {
 		first_name = { name = name_maurice }
-		culture = anglo_irish
-		religion = catholic
+		culture = irish
+		religion = insular
 		father = dms_maurice_fitzgerald
 		birth_date = 1325.1.1 # unknown
 		birth = kinsale
@@ -4780,7 +4780,7 @@ character_db={
 	bea_diarmaid_o_sullivan = {
 		first_name = { name = name_dermot }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1320.1.1 # unknown
 		birth = carbery
 		dynasty = o_sullivan_dynasty
@@ -4790,7 +4790,7 @@ character_db={
 	sln_maghnus_o_conchobhair = {
 		first_name = { name = name_magnus }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 # unknown
 		birth = sligo
 		dynasty = o_conchobair_dynasty
@@ -4800,7 +4800,7 @@ character_db={
 	fly_muirchertach_og_mac_muircherartaig_o_conchobhair = {
 		first_name = { name = name_murtagh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1315.1.1 # unknown
 		birth = daingean
 		dynasty = o_faly_dynasty
@@ -4813,7 +4813,7 @@ character_db={
 		first_name = { name = name_brian }
 		nickname = { name = nick_boru }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 941.1.1
 		death_date = 1014.4.23
 		birth = dublin # unknown
@@ -4824,7 +4824,7 @@ character_db={
 	mcm_donnchad_mac_briain = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = mcm_brian_boruma
 		birth_date = 980.2.2
 		death_date = 1064.8.22
@@ -4836,7 +4836,7 @@ character_db={
 	mcm_tadc_mac_briain = {
 		first_name = { name = name_teague }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = mcm_brian_boruma
 		birth_date = 985.1.1
 		death_date = 1023.1.1
@@ -4848,7 +4848,7 @@ character_db={
 	mcm_toirdelbach_ua_briain = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = mcm_tadc_mac_briain
 		birth_date = 1009.1.1
 		death_date = 1086.6.14
@@ -4860,7 +4860,7 @@ character_db={
 	mcm_muirchertach_ua_briain = {
 		first_name = { name = name_murtagh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1050.1.1
 		death_date = 1119.3.10
 		father = mcm_toirdelbach_ua_briain
@@ -4872,7 +4872,7 @@ character_db={
 	mcm_diarmait_ua_briain = {
 		first_name = { name = name_dermot }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1060.1.1
 		death_date = 1118.1.1 
 		father = mcm_toirdelbach_ua_briain
@@ -4884,7 +4884,7 @@ character_db={
 	mcm_toirdhealbhach_mac_diarmada_ua_briain = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1100.1.1
 		death_date = 1167.1.1 
 		birth = ennis
@@ -4895,7 +4895,7 @@ character_db={
 	tho_domnall_mor_ua_briain = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = mcm_toirdhealbhach_mac_diarmada_ua_briain
 		birth_date = 1142.1.1
 		death_date = 1194.1.1 
@@ -4907,7 +4907,7 @@ character_db={
 	tho_donnchadh_cairbreach_o_briain = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1162.1.1
 		death_date = 1242.1.1 
 		birth = ennis
@@ -4918,7 +4918,7 @@ character_db={
 	tho_conor_o_brien = {
 		first_name = { name = name_connor }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1200.1.1
 		death_date = 1268.1.1 # unknown
 		birth = ennis
@@ -4930,7 +4930,7 @@ character_db={
 	tho_brian_mac_conor_o_brien = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1232.1.1
 		death_date = 1276.1.1
 		father = tho_conor_o_brien
@@ -4941,7 +4941,7 @@ character_db={
 	tho_duncan_mac_brian_o_brien = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1262.1.1 # unknown
 		death_date = 1320.1.1 # unknown
 		father = tho_brian_mac_conor_o_brien
@@ -4952,7 +4952,7 @@ character_db={
 	tho_donald_mac_brian_o_brien = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1264.1.1 # unknown
 		death_date = 1324.1.1 # unknown
 		father = tho_brian_mac_conor_o_brien
@@ -4963,7 +4963,7 @@ character_db={
 	tho_dermot_mac_duncan_o_brien = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1280.1.1
 		death_date = 1313.1.1 # unknown
 		father = tho_duncan_mac_brian_o_brien
@@ -4974,7 +4974,7 @@ character_db={
 	tho_duncan_mac_donald_o_brien = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1290.1.1 # unknown
 		death_date = 1319.1.1 # unknown
 		father = tho_donald_mac_brian_o_brien
@@ -4985,7 +4985,7 @@ character_db={
 	tho_brian_mac_donald_o_brien = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1324.1.1
 		father = tho_donald_mac_brian_o_brien
 		birth = ennis
@@ -4996,7 +4996,7 @@ character_db={
 	tho_teague_o_brien = {
 		first_name = { name = name_teague }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1230.1.1
 		death_date = 1259.1.1
 		birth = ennis
@@ -5007,7 +5007,7 @@ character_db={
 	tho_turlough_o_brien = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1250.1.1
 		death_date = 1306.1.1 # unknown
 		birth = ennis
@@ -5018,7 +5018,7 @@ character_db={
 	tho_duncan_mac_turlough_o_brien = {
 		first_name = { name = name_duncan }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1280.1.1 # unknown
 		death_date = 1311.1.1
 		father = tho_turlough_o_brien
@@ -5029,7 +5029,7 @@ character_db={
 	tho_murtagh_o_brien = {
 		first_name = { name = name_murtagh }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1285.1.1 # unknown
 		father = tho_turlough_o_brien
 		birth = ennis
@@ -5039,7 +5039,7 @@ character_db={
 	tho_murtagh_o_brien_wife = { # unknown O'Dea or Mac Conmara
 		first_name = { name = name_grace }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1290.1.1 # unknown
 		birth = ennis
 		female = yes
@@ -5049,7 +5049,7 @@ character_db={
 	tho_brian_o_brien = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1310.1.1 # unknown
 		father = tho_murtagh_o_brien
 		mother = tho_murtagh_o_brien_wife
@@ -5060,7 +5060,7 @@ character_db={
 	tho_turlough_mac_murtagh_o_brien = {
 		first_name = { name = name_turlough }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1315.1.1 # unknown
 		father = tho_murtagh_o_brien
 		mother = tho_murtagh_o_brien_wife
@@ -5071,7 +5071,7 @@ character_db={
 	tho_dermot_mac_turlough_o_brien = {
 		first_name = { name = name_dermot }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1290.1.1 # unknown
 		father = tho_turlough_o_brien
 		birth = ennis
@@ -5082,7 +5082,7 @@ character_db={
 	ple_slainy_o_brien = {
 		first_name = { name = name_slaney }
 		culture = irish
-		religion = catholic
+		religion = insular
 		female = yes
 		father = tho_turlough_o_brien
 		spouse = cwm_edmond_mac_an_iarla_de_burgh
@@ -5095,7 +5095,7 @@ character_db={
 	umh_owen_o_maille = {
 		first_name = { name = name_eugene }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1265.1.1 # unknown
 		death_date = 1325.1.1 # unknown
 		birth = burrishoole
@@ -5105,7 +5105,7 @@ character_db={
 	umh_domnall_raudh_o_maille = {
 		first_name = { name = name_donald }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_owen_o_maille
 		birth_date = 1290.1.1 # unknown
 		birth = burrishoole
@@ -5115,7 +5115,7 @@ character_db={
 	umh_diarmit_o_maille = {
 		first_name = { name = name_dermot }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_owen_o_maille
 		birth_date = 1292.1.1 # unknown
 		birth = burrishoole
@@ -5125,7 +5125,7 @@ character_db={
 	umh_cormac_o_maille = {
 		first_name = { name = name_cormack }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_domnall_raudh_o_maille
 		birth_date = 1315.1.1 # unknown
 		birth = burrishoole
@@ -5135,7 +5135,7 @@ character_db={
 	umh_brian_o_maille = {
 		first_name = { name = name_brian }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_domnall_raudh_o_maille
 		birth_date = 1317.1.1 # unknown
 		birth = burrishoole
@@ -5145,7 +5145,7 @@ character_db={
 	umh_tadg_o_maille = {
 		first_name = { name = name_teague }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_domnall_raudh_o_maille
 		birth_date = 1319.1.1 # unknown
 		birth = burrishoole
@@ -5155,7 +5155,7 @@ character_db={
 	umh_eoghan_o_maille = {
 		first_name = { name = name_john }
 		culture = irish
-		religion = catholic
+		religion = insular
 		father = umh_diarmit_o_maille
 		birth_date = 1319.1.1 # unknown
 		birth = burrishoole
@@ -5166,7 +5166,7 @@ character_db={
 	oil_seoan_macmahon = {
 		first_name = { name = name_john }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1319.1.1 # unknown
 		birth = armagh
 		dynasty = mac_mahon_dynasty
@@ -5177,7 +5177,7 @@ character_db={
 		first_name = { name = name_david }
 		last_name = { name = name_geraghty }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1300.1.1 # unknown
 		birth = armagh
 		tag = AMA			
@@ -5188,7 +5188,7 @@ character_db={
 	oss_carroll_mac_gilla_patraic = {
 		first_name = { name = name_carroll }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1319.1.1 # unknown
 		birth = cullahill
 		dynasty = fitzpatrick_dynasty
@@ -5198,7 +5198,7 @@ character_db={
 	bfn_ualgarg_mor_o_ruairc = {
 		first_name = { name = name_ulrick }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1296.1.1 # unknown
 		birth = dromahair
 		dynasty = o_rourke_dynasty
@@ -5208,7 +5208,7 @@ character_db={
 	cvn_risdeard = {
 		first_name = { name = name_richard }
 		culture = irish
-		religion = catholic
+		religion = insular
 		birth_date = 1307.1.1 # unknown
 		birth = cavan
 		dynasty = o_reilly_dynasty

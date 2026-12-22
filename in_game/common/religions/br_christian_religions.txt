@@ -1,0 +1,50 @@
+﻿insular = {
+	color = map_IRE
+	group = christian
+
+	language = church_dialect
+
+	has_religious_influence = yes
+
+	has_canonization = yes
+
+	has_patriarchs = yes	
+	has_autocephalous_patriarchates = yes
+	use_icons = yes
+	important_country = PAP
+
+	goods_demand_modifier = {
+		fish = 1.25
+	}
+	clergy_goods_demand_modifier = {
+		incense = 2
+		books = 1.25
+	}
+
+	definition_modifier = {
+		nobles_estate_max_tax = -0.2
+		global_nobles_estate_power = 1
+		monthly_religious_influence = 0.1
+		global_clergy_max_literacy = 10
+        skill_of_new_artists = 0.5
+		tolerance_heretic = 1
+        tolerance_heathen = 1
+		research_speed_modifier = 0.05
+		
+		can_have_monasteries = yes
+		maximum_religious_influence = 900
+
+		country_allow_canonization = yes
+	}
+	
+	opinions = {
+		catholic = kindred
+		orthodox = kindred
+		judaism = negative
+		sunni = enemy
+		shia = enemy
+		ibadi = enemy
+	}
+	
+	tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
+}
