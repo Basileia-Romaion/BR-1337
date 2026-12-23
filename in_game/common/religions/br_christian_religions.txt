@@ -1,4 +1,14 @@
-﻿insular = {
+﻿#BR added sub-faiths
+
+insular = {
+	doctrines = {
+		authority_doctrine = primacy_position
+		dominion_doctrine = concord_position
+		vocation_doctrine = vows_position
+		sacraments_doctrine = transubstantiation_position
+		grace_doctrine = treasury_of_merit_position
+	}
+	sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
 	color = map_IRE
 	group = christian
 
@@ -24,12 +34,9 @@
 	definition_modifier = {
 		nobles_estate_max_tax = -0.2
 		global_nobles_estate_power = 1
-		monthly_religious_influence = 0.1
 		global_clergy_max_literacy = 10
-        skill_of_new_artists = 0.5
 		tolerance_heretic = 1
         tolerance_heathen = 1
-		research_speed_modifier = 0.05
 		
 		can_have_monasteries = yes
 		maximum_religious_influence = 900
@@ -48,3 +55,89 @@
 	
 	tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
 }
+
+
+#br_slavic_orthodox = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	#color = religion_orthodox
+	#group = christian
+
+	#has_canonization = yes
+	#has_autocephalous_patriarchates = yes
+	#has_religious_influence = yes
+	#use_icons = yes
+	#religious_aspects = 1
+
+	#clergy_goods_demand_modifier = {
+		#incense = 2
+	#}
+
+	#definition_modifier = {
+		#global_monthly_art_start_chance = 0.1
+		#monthly_religious_influence = 0.1
+		#omens_offered = 3
+	#}
+
+	#opinions = {
+		#bogomilism = enemy
+		#bosnian_church = negative
+		#catholic = positive
+		#paulicianism = negative
+		#sunni = enemy
+		#shia = enemy
+		#judaism = positive
+	#}
+
+	#tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+#}
+
+#br_antiochian_orthodox = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	#color = religion_orthodox
+	#group = christian
+
+	#has_canonization = yes
+	#has_autocephalous_patriarchates = yes
+	#has_religious_influence = yes
+	#use_icons = yes
+	#religious_aspects = 1
+
+	#clergy_goods_demand_modifier = {
+		#incense = 2
+	#}
+
+	#definition_modifier = {
+		#global_monthly_art_start_chance = 0.1
+		#monthly_religious_influence = 0.1
+		#omens_offered = 3
+	#}
+
+	#opinions = {
+		#orthodox = kindred
+		#paulicianism = negative
+		#sunni = enemy
+		#shia = enemy
+		#judaism = positive
+	#}
+
+	#tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+#}
+
+
+

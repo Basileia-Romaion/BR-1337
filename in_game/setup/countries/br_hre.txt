@@ -45,6 +45,15 @@ REPLACE_OR_CREATE:HRE = {
 #Neustria
 #Austrasia
 
+#Picardy
+REPLACE_OR_CREATE:PIC = {
+	color = map_PIC
+	color2 = rgb { 184 184 122 }
+
+	culture_definition = picard
+	religion_definition = catholic
+}
+
 #Lyon
 REPLACE_OR_CREATE:LYN = {
     color = rgb { 16 66 165 }

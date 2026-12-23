@@ -23,22 +23,24 @@ building_manager = {
 	seat_of_cardinal = { tag = NAP level = 1 location = benevento } #Annibaldo di Ceccano (Tusculum) #Archbishop of Naples when elected
 	seat_of_cardinal = { tag = PRO level = 1 location = aix_en_provence } #Pierre des Près (Palestrina) #Archbishop of Aix-en-Provence when elected
 	seat_of_cardinal = { tag = CAS level = 1 location = leon } #Pedro Gómez Barroso (S. Prassede) #Bishop of Cartagena when elected   #BR edit
+
+	seat_of_cardinal = { tag = BYZ level = 1 location = thessaloniki }
+	seat_of_cardinal = { tag = BYZ level = 1 location = serres }
+	seat_of_cardinal = { tag = BYZ level = 1 location = edirne }
+	seat_of_cardinal = { tag = BYZ level = 1 location = monemvasia }
+	seat_of_cardinal = { tag = TRE level = 1 location = trebizond }
+	seat_of_cardinal = { tag = MOS level = 1 location = moscow }
+	seat_of_cardinal = { tag = KIE level = 1 location = kyiv }
+	seat_of_cardinal = { tag = VLR level = 1 location = vladimir }
+	seat_of_cardinal = { tag = HAL level = 1 location = halych }
+	seat_of_cardinal = { tag = NOV level = 1 location = novgorod }
+	seat_of_cardinal = { tag = SER level = 1 location = peja }
+	seat_of_cardinal = { tag = BUL level = 1 location = tarnovo }
+	seat_of_cardinal = { tag = GEO level = 1 location = mtskheta }
 }
 
 religion_manager = {
 	catholic = {
-		timed_modifier = {
-			modifier = "limited_indulgences_religion"
-			start_date = 1000.1.1
-			date = 9999.1.1
-			size = 1
-		}
-		timed_modifier = {
-			modifier = "tolerated_simony_religion"
-			start_date = 313.1.1
-			date = 9999.1.1
-			size = 1
-		}
 		#Saints
 		saint = { character = eng_edward_the_confessor				country = ENG	date = 1161.2.7 }
 		saint = { character = eng_edgar_the_peaceful				country = ENG	date = 1052.1.1 }

@@ -5,53 +5,11 @@ international_organization_manager = {
 		
 	#BR Added
 	#BR ADDED
-	add_international_organization = {
-		type = autocephalous_patriarchate
-		creation_date = 519.1.1
-		members = { }
-		variables = { 
-			religion = religion:orthodox
-			seat = location:antioch
-		}
-		laws = {
-			composite_nature
-			high_christology
-			local_traditions_and_rites
-			accept_essence_tenet
-			accept_person_tenet
-			accept_prosopon_tenet
-			allow_christological_debates_tenet
-			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
-		}
-	}
 
 	add_international_organization = {
 		type = autocephalous_patriarchate
-		creation_date = 451.1.1
-		members = { } #AGY
-		variables = { 
-			religion = religion:orthodox
-			seat = location:alexandria
-		}
-		laws = {
-			composite_nature
-			high_christology
-			local_traditions_and_rites
-			accept_essence_tenet
-			accept_person_tenet
-			accept_prosopon_tenet
-			allow_christological_debates_tenet
-			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
-		}
-	}
-	add_international_organization = {
-		type = autocephalous_patriarchate
 		creation_date = 431.1.1
-		members = {  }
+		members = { S2C S1C S3C S5C N3P DYR MTR MZK SAR }
 		variables = { 
 			religion = religion:orthodox
 			seat = location:rome
@@ -59,14 +17,11 @@ international_organization_manager = {
 		laws = {
 			dual_nature
 			high_christology
-			catholic_influenced_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -82,14 +37,11 @@ international_organization_manager = {
 		laws = {
 			dual_nature
 			high_christology
-			catholic_influenced_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 

@@ -1590,6 +1590,9 @@ building_manager = {
 	monastery 	= { tag = SCO level = 1 location = elgin }
 	monastery 	= { tag = SCO level = 1 location = st_andrews }
 	monastery 	= { tag = LOI level = 1 location = mull } # Iona
+	monastery 	= { tag = SCO level = 1 location = arbroath }
+	monastery 	= { tag = MOY level = 1 location = inverness }
+	monastery 	= { tag = SCO level = 1 location = oban }
 	
 	# Galley Lords
 	fishing_village 	= { tag = ICE level = 1 location = reikjavik }
@@ -1621,9 +1624,12 @@ building_manager = {
 	university	= { tag = GRA level = 1	location = valencia }   #BR edit
 	university	= { tag = ARA level = 1	location = lleida }
 	university	= { tag = PAP level = 1	location = rome }
+	university	= { tag = PAP level = 1	location = avignon }
 	university	= { tag = PEA level = 1	location = perugia }
 	university	= { tag = PLE level = 1	location = dublin }
 	university	= { tag = FLO level = 1	location = florence }
+	university	= { tag = FRA level = 1	location = cahors }
+	university	= { tag = ANJ level = 1	location = angers }
 	#university	= { tag = BYZ level = 1	location = constantinople } #https://en.wikipedia.org/wiki/University_of_Constantinople
 	university	= { tag = GRA level = 1	location = cordoba }
 	university	= { tag = TUR level = 1	location = baghdad }
@@ -1786,6 +1792,12 @@ building_manager = {
 	castle = { tag = POR level = 1 location = viana_do_castelo } #Castle of Valença do Minho
 
 	monument_torre_de_hercules = { tag = CAS level = 1 location = coruna } #Roman-era lighthouse, 2nd century AD
+	monument_edinburgh_castle = { tag = SBL level = 1 location = edinburgh }
+	monument_stirling_castle = { tag = SBL level = 1 location = stirling }
+	monument_st_andrews_cathedral = { tag = SCO level = 1 location = st_andrews }
+	monument_elgin_cathedral = { tag = MOY level = 1 location = elgin }
+	monument_rock_of_cashel = { tag = ORD level = 1 location = cashel }
+	monument_durham_cathedral = { tag = DHM level = 1 location = durham }
 
 	cathedral 	= { tag = CAS level = 1 location = astorga } #Saint Mary Cathedral, established in 1069
 	cathedral 	= { tag = CAS level = 1 location = avila } #Cathedral of the Saviour, established in 1091
@@ -2244,6 +2256,9 @@ building_manager = {
 	#castle = { tag = ALS level = 1 location = strasbourg }
 	royal_court = { tag = FRA level = 1 location = paris }
 	sergeantry	= { tag = FRA level = 1 location = paris } #Sergeants at arms
+	monument_notre_dame_de_paris = { tag = FRA level = 1 location = paris }
+	monument_cite_de_carcassonne = { tag = FRA level = 1 location = carcassonne }
+	monument_palais_des_papes = { tag = PAP level = 1 location = avignon }
 	
 	tar_kiln = { tag = FRA level = 5 location = mende } 
 	tar_kiln = { tag = VNT level = 5 location = ventadour } 
@@ -2267,6 +2282,7 @@ building_manager = {
 	cathedral	= { tag = CAM level = 1 location = cambrai } #Notre-Dame de Cambrai Cathedral, established in 1148
 	cathedral 	= { tag = FOI level = 1 location = foix } #Notre-Dame d'Alet Cathedral, established in 1317
 	cathedral 	= { tag = PRO level = 1 location = grasse } #Notre-Dame-de-l'Immaculée-Conception d'Antibes Cathedral, established in 450
+	cathedral 	= { tag = FOI level = 1 location = pamiers } #Saint-Antonin de Pamiers Cathedral, established in 1295
 	cathedral 	= { tag = FRA level = 1 location = paris } #Notre-Dame de Paris Cathedral, established in 1182
 	cathedral 	= { tag = BRI level = 1 location = saint_malo } #Saint-Pierre d'Aleth Cathedral and Saint-Vincent-de-Saragosse de Saint-Malo Cathedral, established 1146
 	cathedral	= { tag = ARS level = 1 location = saint_omer } #Notre-Dame de Thérouanne Cathedral, established in the 7th Century
@@ -3532,6 +3548,8 @@ building_manager = {
 	#China
 	royal_court = { tag = CHI level = 1 location = dadu }
 	chi_missionary_building = { tag = PAP level = 1 location = dadu } #Catholic mission in Khanbaliq
+	local_governor = { tag = CHI level = 1 location = kaifeng }
+	local_governor = { tag = CHI level = 1 location = hangzhou }
 	
 	#Old great wall of China
 	ruined_great_wall_of_china = { tag = CHI level = 1 location = yangguan }
@@ -3783,6 +3801,12 @@ building_manager = {
 	cathedral = { tag = NRM level = 1 location = rouen }
 	cathedral = { tag = FRA level = 1 location = tours }
 	cathedral = { tag = AQN level = 1 location = bordeaux }
+	cathedral = { tag = FRA level = 1 location = sens }
+	cathedral = { tag = AMG level = 1 location = auch }
+	cathedral = { tag = SAV level = 1 location = moutiers }
+	cathedral = { tag = AMA level = 1 location = armagh }
+	cathedral = { tag = ORD level = 1 location = cashel }
+	cathedral = { tag = CLR level = 1 location = tuam }
 	cathedral = { tag = PIS level = 1 location = pisa }
 	cathedral = { tag = PAP level = 1 location = benevento }
 	cathedral = { tag = NAP level = 1 location = salerno }
@@ -3826,6 +3850,7 @@ building_manager = {
 	city_walls = { tag = SWE level = 1 location = visby } # 3.5 km
 	city_walls = { tag = POL level = 1 location = krakow } # 3.4 km
 	city_walls = { tag = ENG level = 1 location = york } # 3.4 km
+	city_walls = { tag = ENG level = 1 location = london } # 3.2 km
 	city_walls = { tag = FRA level = 1 location = carcassonne } # 3.0 km
 	city_walls = { tag = BUL level = 1 location = tarnovo } # 3 km – Tsarevets + Trapezitsa
 	city_walls = { tag = ORM level = 1 location = hormuz } # 3 km
@@ -4410,6 +4435,28 @@ building_manager = {
 	itinerant_court_seat = { tag = MOY level = 1 location = elgin }
 	itinerant_court_seat = { tag = LOI level = 1 location = islay }
 	itinerant_court_seat = { tag = ROS level = 1 location = dingwall }
+	charcoal_maker = { tag = SER level = 1 location = rudnik }
+	charcoal_maker = { tag = BOS level = 1 location = srebrenica }
+	charcoal_maker = { tag = PAL level = 1 location = amberg }
+	charcoal_maker = { tag = HAB level = 1 location = leoben }
+	charcoal_maker = { tag = VER level = 1 location = breno }
+	charcoal_maker = { tag = SWE level = 1 location = avesta }
+	charcoal_maker = { tag = NOR level = 1 location = amot }
+	charcoal_maker = { tag = CHI level = 1 location = qiongzhou }
+	charcoal_maker = { tag = JAP level = 1 location = nita }
+	charcoal_maker = { tag = KOR level = 1 location = chungju }
+	charcoal_maker = { tag = KHM level = 1 location = preah_khan_kompong_svay }
+	charcoal_maker = { tag = SME level = 1 location = khikhani }
+	charcoal_maker = { tag = MEW level = 1 location = chavand }
+	charcoal_maker = { tag = MAM level = 1 location = beirut }
+	charcoal_maker = { tag = GEO level = 1 location = tsalenjikha }
+	charcoal_maker = { tag = BIJ level = 1 location = mansouria }
+	charcoal_maker = { tag = BLO level = 1 location = ustyuzhna_zheleznopolskaya }
+	charcoal_maker = { tag = KHM level = 1 location = muang_tam }
+	charcoal_maker = { tag = MZF level = 1 location = harat }
+	charcoal_maker = { tag = LUR level = 1 location = sohra }
+	charcoal_maker = { tag = TFL level = 1 location = tamdoult }
+	charcoal_maker = { tag = LUW level = 1 location = matano }
 	
 
 ###BR### ADDED Buildings ###BR###

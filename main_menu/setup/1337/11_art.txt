@@ -3,11 +3,23 @@ work_of_art_manager = {
 	painting = { location = bayeux origin = canterbury quality = 75 creation_date = 1077.1.1 key = bayeux_tapestry_key }
 	#Ireland
 	scripture = { location = kells origin = mull quality = 70 creation_date = 800.1.1 key = book_of_kells } # origin = iona
+	chronicle = { location = kildare origin = kildare quality = 65 creation_date = 1160.1.1 key = book_of_leinster }
+	statue = { location = tuam origin = tuam quality = 60 creation_date = 1123.1.1 key = cross_of_cong }
+	#Scotland
+	treatise = { location = arbroath origin = arbroath quality = 60 creation_date = 1320.4.6 key = declaration_of_arbroath }
+	regalia = { location = arbroath origin = mull quality = 50 creation_date = 750.1.1 key = monymusk_reliquary }
+	monument = { location = st_andrews origin = st_andrews quality = 65 creation_date = 1318.7.5 key = st_andrews_cathedral_work_of_art }
+	#Wales
+	poem = { location = cardigan origin = cardigan quality = 75 creation_date = 1100.1.1 key = mabinogion }
+	poem = { location = carmarthen origin = carmarthen quality = 55 creation_date = 1250.1.1 key = black_book_of_carmarthen }
 	#England - ENG
 	regalia = { location = london origin = perth quality = 45 creation_date = 498.1.1 key = stone_of_scone}
 	regalia = { location = london origin = anglesey quality = 25 creation_date = 1200.1.1 key = llywelyns_coronet}
 	regalia = { location = london origin = conwy quality = 37 creation_date = 928.1.1 key = cross_of_neith}
 	scripture = { location = canterbury origin = rome quality = 45 creation_date = 580.1.1 key = st_augustine_gospels}
+	painting = { location = hereford origin = hereford quality = 70 creation_date = 1300.1.1 key = hereford_mappa_mundi }
+	prayer_book = { location = lincoln origin = lincoln quality = 72 creation_date = 1330.1.1 key = luttrell_psalter }
+	painting = { location = london origin = london quality = 60 creation_date = 1270.1.1 key = westminster_retable }
 	#Naples - NAP
 	painting = { artist = pap_simone_martini location = naples origin = naples quality = 50 creation_date = 1317.1.1 key = st_louis_toulouse_crowning_robert_anjou }
 	#Milan - MLO
@@ -16,7 +28,7 @@ work_of_art_manager = {
 	#Ethiopia - ETH
 	statue = { location = lalibela origin = lalibela  quality = 50 creation_date = 1100.1.1  key = lalibela_cross } #https://en.wikipedia.org/wiki/Lalibela_Cross
 	poem = { location = axum origin = axum quality = 40 creation_date = 1314.1.1 key = kebra_nagast } #https://en.wikipedia.org/wiki/Kebra_Nagast
-	monument = { location = lalibela origin = lalibela quality = 75 creation_date = 1300.1.1 key = lalibela_church_st_george } #https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela
+	monument = { location = lalibela origin = lalibela quality = 75 creation_date = 1300.1.1 key = lalibela_church_st_george_work_of_art } #https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela
 	monument = { location = axum origin = axum quality = 77 creation_date = 400.1.1 key = king_ezana_stele } #https://en.wikipedia.org/wiki/King_Ezana%27s_Stele
 	#Genoa - GEN
 	monument = { location = genoa origin = genoa quality = 60 creation_date = 1128.1.1 key = lanterna_di_genoa }
@@ -33,9 +45,9 @@ work_of_art_manager = {
 	scripture = { location = perpignan origin = perpignan quality = 65 creation_date = 1299.1.1 key = perpignan_bible } #https://en.wikipedia.org/wiki/Perpignan_Bibles
 	#Aragon - ARA
 	monument = { location = vic origin = vic  quality = 49 creation_date = 888.1.1  key = ripoll_abbey }
-	monument = { location = barcelona origin = barcelona  quality = 74 creation_date = 1011.1.1  key = montserrat_abbey }
+	monument = { location = barcelona origin = barcelona  quality = 74 creation_date = 1011.1.1  key = montserrat_work_of_art }
 	monument = { location = tarragona origin = tarragona  quality = 65 creation_date = 1151.1.1  key = poblet_abbey }
-	monument = { location = zaragoza origin = zaragoza  quality = 65 creation_date = 1297.1.1  key = basilica_pilar }
+	monument = { location = zaragoza origin = zaragoza  quality = 65 creation_date = 1297.1.1  key = zaragoza_basilica_del_pilar_work_of_art }
 	palace = { location = zaragoza origin = zaragoza  quality = 72 creation_date = 1065.1.1  key = aljaferia_palace } #https://en.wikipedia.org/wiki/Aljafer%C3%ADa
 	statue = { location = barcelona origin = barcelona  quality = 60 creation_date = 1150.1.1  key = moreneta_key }
 	monument = { location = barcelona origin = barcelona  quality = 78 creation_date = 1329.1.1  key = santa_maria_del_mar } #https://en.wikipedia.org/wiki/Santa_Maria_del_Mar,_Barcelona
@@ -117,6 +129,12 @@ work_of_art_manager = {
 	monument = { location = avranches origin = avranches  quality = 70 creation_date = 1100.1.1  key = mont_saint_michel }
 	monument = { location = reims origin = reims  quality = 70 creation_date = 1275.1.1  key = reims_cathedral }
 	monument = { location = macon origin = macon  quality = 70 creation_date = 910.1.1  key = cluny_abbey }
+	monument = { location = chartres origin = chartres  quality = 80 creation_date = 1220.1.1  key = chartres_cathedral_work_of_art }
+	monument = { location = amiens origin = amiens  quality = 75 creation_date = 1270.1.1  key = amiens_cathedral_work_of_art }
+	monument = { location = bourges origin = bourges  quality = 70 creation_date = 1255.1.1  key = bourges_cathedral }
+	poem = { location = paris origin = paris  quality = 85 creation_date = 1100.1.1  key = chanson_de_roland }
+	poem = { location = paris origin = paris  quality = 80 creation_date = 1275.1.1  key = roman_de_la_rose }
+	chronicle = { location = paris origin = paris  quality = 55 creation_date = 1274.1.1  key = grandes_chroniques_de_france }
 	#Flanders - FLA
 	monument = { location = aachen origin = aachen quality = 70 creation_date = 805.1.1  key = aachen_cathedral }
 	#Flanders - FLA
@@ -134,7 +152,7 @@ work_of_art_manager = {
 	treatise = { location = toledo origin = toledo quality = 55 creation_date = 1272.1.1  key = tablas_alfonsies }
 	treatise = { location = toledo origin = toledo quality = 57 creation_date = 1279.1.1  key = libros_saber_astrologia }
 	treatise = { location = toledo origin = toledo quality = 60 creation_date = 1283.1.1  key = libro_de_los_juegos }
-	monument = { location = santiago_compostela origin = santiago_compostela quality = 85 creation_date = 1075.1.1 key = cathedral_santiago_compostela }
+	monument = { location = santiago_compostela origin = santiago_compostela quality = 85 creation_date = 1075.1.1 key = santiago_de_compostela_work_of_art }
 	palace = { location = segovia origin = segovia quality = 70 creation_date = 1122.1.1 key = alcazar_segovia }
 	scripture = { location = guadalajara origin = guadalajara quality = 85 creation_date = 1286.1.1 key = sefer_hazohar } #https://en.wikipedia.org/wiki/Zohar
 	treatise = { location = toledo origin = toledo quality = 82 creation_date = 1140.1.1 key = kuzari } #https://en.wikipedia.org/wiki/Kuzari
@@ -163,10 +181,10 @@ work_of_art_manager = {
 	#Morocco - MOR
 	chronicle = { artist = mor_ibn_abi_zar location = fez origin = fez quality = 51 creation_date = 1326.1.1 key = rawd_al_qirtas } #https://en.wikipedia.org/wiki/Rawd_al-Qirtas
 	monument = { location = ait_benhaddou origin = ait_benhaddou quality = 34 creation_date = 1000.1.1  key = ait_ben_haddou } #https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou
-	temple_tower = { location = marrakesh origin = marrakesh quality = 70 creation_date = 1158.1.1  key = kutubiyya_mosque } #https://en.wikipedia.org/wiki/Kutubiyya_Mosque
+	temple_tower = { location = marrakesh origin = marrakesh quality = 70 creation_date = 1158.1.1  key = koutoubia_marrakesh_work_of_art } #https://en.wikipedia.org/wiki/Kutubiyya_Mosque
 	monument = { location = marrakesh origin = marrakesh quality = 66 creation_date = 1130.5.3 key = ben_youssef_mosque }
 	monument = { location = gibraltar origin = gibraltar quality = 38 creation_date = 711.1.1 key = rock_of_gibraltar }
-	monument = { location = fez origin = fez quality = 76 creation_date = 859.1.1 key = al_qarawiyyin }
+	monument = { location = fez origin = fez quality = 76 creation_date = 859.1.1 key = qarawiyyin_fez_work_of_art }
 	#Lithuania - LIT
 	regalia = { location = vilnius origin = vilnius  quality = 61 creation_date = 1275.1.1  key = gediminas_cap } #https://en.wikipedia.org/wiki/Gediminas%27_Cap
 	#Dai Viet - DAI
@@ -184,11 +202,11 @@ work_of_art_manager = {
 	monument = { location = samarra origin = samarra  quality = 72 creation_date = 851.1.1  key = great_mosque_of_samarra  }
 	monument = { location = amesbury origin = amesbury  quality = 10 creation_date = -2500.1.1  key = stonehenge }
 	monument = { location = rome origin = rome  quality = 72 creation_date = 80.1.1  key = colosseum_of_rome }
-	monument = { location = athens origin = athens  quality = 65 creation_date = -432.1.1  key = parthenon_of_athens }
+	monument = { location = athens origin = athens  quality = 59 creation_date = -432.1.1  key = parthenon_of_athens_work_of_art }
 	monument = { location = giza origin = giza quality = 87 creation_date = -2560.1.1 key = pyramid_art_key }
 	monument = { location = bhopal origin = bhopal  quality = 72 creation_date = -250.1.1  key = sanchi_stupa }
 	monument = { location = longyou_jiading origin = longyou_jiading  quality = 59 creation_date = 803.1.1  key = leshan_giant_buddha }
-	monument = { location = tehotihuacan origin = tehotihuacan  quality = 34 creation_date = 200.1.1  key = teotihuacan_temple }
+	monument = { location = tehotihuacan origin = tehotihuacan  quality = 34 creation_date = 200.1.1  key = teotihuacan_temple_work_of_art }
 	#Austria - HAB
 	monument = { location = melk origin = melk quality = 72 creation_date = 1089.1.1 key = melk_abbey }
 	#Vladimir - VLR
@@ -196,7 +214,7 @@ work_of_art_manager = {
 	#Pskov - PSK
 	monument = { location = pskov origin = pskov quality = 72 creation_date = 1243.1.1 key = ivanovsky_monastery }
 	#Kyiv - KIE
-	monument = { location = kyiv origin = kyiv quality = 89 creation_date = 1051.1.1 key = kyiv_pechersk_lavra }
+	monument = { location = kyiv origin = kyiv quality = 89 creation_date = 1051.1.1 key = kyiv_pechersk_lavra_work_of_art }
 	#China - YUA
 	treatise = { location = dadu origin = dadu quality = 89 creation_date = -450.1.1 key = art_of_war }
 	monument = { location = dengfeng origin = dengfeng quality = 59 creation_date = 1276.1.1 key = gaocheng_astronomical_observatory }
@@ -204,7 +222,7 @@ work_of_art_manager = {
 	monument = { location = jincheng origin = jincheng quality = 72 creation_date = 1195.1.1 key = pagoda_of_fogong_temple }
 	monument = { location = jingzhao origin = jingzhao quality = 72 creation_date = 652.1.1 key = giant_wild_goose_pagoda }
 	#Orthodox WoAs added for 1.2
-	monument = { location = dupnitsa origin = dupnitsa quality = 85 creation_date = 927.1.1 key = rila_monastery_art }
+	monument = { location = dupnitsa origin = dupnitsa quality = 85 creation_date = 927.1.1 key = rila_monastery_work_of_art }
 	icon = { location = sredets origin = sredets quality = 80 creation_date = 1259.1.1 key = boyana_church_frescoes }
 	scripture = { location = dubrovnik origin = dubrovnik quality = 75 creation_date = 950.1.1 key = kiev_missal }
 	monument = { location = rovinj origin = rovinj quality = 80 creation_date = 553.1.1 key = euphrasian_basilica }

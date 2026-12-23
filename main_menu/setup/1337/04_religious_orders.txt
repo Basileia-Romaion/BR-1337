@@ -121,6 +121,59 @@ religious_order_manager = {
 		head_character = fra_guglielmo_cremona
 	}
 
+	cluny_order_religious_order = {
+		type = monastic_order_type
+		calling = cultivators_calling
+		religion = catholic
+		zeal = 75
+		locations = { macon semur_en_brionnais molins lewes nevers montauban }
+		head_character = fra_pierre_chastellux
+	}
+
+	grande_chartreuse_order_religious_order = {
+		type = monastic_order_type
+		calling = contemplatives_calling
+		religion = catholic
+		zeal = 85
+		locations = { grenoble belley gap toulon wells bath }
+		head_character = dau_clair_fontenay
+	}
+
+	premontre_order_religious_order = {
+		type = canonical_order_type
+		calling = builders_calling
+		religion = catholic
+		zeal = 75
+		locations = { coucy laon braine namur verdun schleiden }
+		head_character = fra_jean_chatillon_premontre
+	}
+
+	fontevraud_order_religious_order = {
+		type = monastic_order_type
+		calling = hospitallers_calling
+		religion = catholic
+		zeal = 75
+		locations = { saumur monfort_lamaury meaux amesbury coventry }
+		head_character = bri_eleanor_dreux
+	}		
+
+	tironensian_order_religious_order = {
+		type = monastic_order_type
+		calling = cultivators_calling
+		religion = catholic
+		zeal = 70
+		locations = { arbroath roxburgh }
+		head_character = prc_nicolas_tiron
+	}
+
+	valliscaulian_order_religious_order = {
+		type = monastic_order_type
+		calling = contemplatives_calling
+		religion = catholic
+		zeal = 80
+		locations = { elgin inverness oban }
+	}
+
 
  ##BR edited locations further north along the frontier 
 	br_order_holy_sepulchre = {
