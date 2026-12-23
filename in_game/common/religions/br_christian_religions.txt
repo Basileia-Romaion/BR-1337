@@ -2,20 +2,20 @@
 
 insular = {
 	doctrines = {
-		authority_doctrine = primacy_position
-		dominion_doctrine = concord_position
+		authority_doctrine = presbyterian_position
+		dominion_doctrine = royal_supremacy_position
 		vocation_doctrine = vows_position
-		sacraments_doctrine = transubstantiation_position
-		grace_doctrine = treasury_of_merit_position
+		sacraments_doctrine = holy_mystery_position
+		grace_doctrine = faith_and_works_position
 	}
-	sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
+	sacred_doctrines = { authority_doctrine vocation_doctrine }
 	color = map_IRE
 	group = christian
 
 	language = church_dialect
 
 	has_religious_influence = yes
-
+	religious_aspects = 2
 	has_canonization = yes
 
 	has_patriarchs = yes	
@@ -34,13 +34,12 @@ insular = {
 	definition_modifier = {
 		nobles_estate_max_tax = -0.2
 		global_nobles_estate_power = 1
-		global_clergy_max_literacy = 10
+		global_clergy_max_literacy = 5
 		tolerance_heretic = 1
         tolerance_heathen = 1
 		
 		can_have_monasteries = yes
 		maximum_religious_influence = 900
-
 		country_allow_canonization = yes
 	}
 	
@@ -52,17 +51,15 @@ insular = {
 		shia = enemy
 		ibadi = enemy
 	}
-	
-	tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
 }
 
 br_mozarabic_church = {
 	doctrines = {
-		authority_doctrine = primacy_position
-		dominion_doctrine = concord_position
+		authority_doctrine = conciliar_position
+		dominion_doctrine = free_church_position
 		vocation_doctrine = vows_position
 		sacraments_doctrine = transubstantiation_position
-		grace_doctrine = treasury_of_merit_position
+		grace_doctrine = faith_and_works_position
 	}
 	sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
 	color = map_ADU
@@ -131,13 +128,8 @@ br_slavic_orthodox = {
 
 	opinions = {
 		orthodox = kindred
-		bogomilism = enemy
-		bosnian_church = negative
-		catholic = positive
-		paulicianism = negative
 		sunni = enemy
 		shia = enemy
-		judaism = positive
 	}
 
 	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
@@ -187,7 +179,7 @@ br_antiochian_orthodox = {
 br_georgian_orthodox = {
 	doctrines = {
 		authority_doctrine = conciliar_position
-		dominion_doctrine = concord_position
+		dominion_doctrine = royal_supremacy_position
 		vocation_doctrine = vows_position
 		sacraments_doctrine = holy_mystery_position
 		grace_doctrine = synergism_position
@@ -214,10 +206,8 @@ br_georgian_orthodox = {
 
 	opinions = {
 		orthodox = kindred
-		paulicianism = negative
 		sunni = enemy
 		shia = enemy
-		judaism = positive
 	}
 
 	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
