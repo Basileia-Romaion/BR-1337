@@ -573,6 +573,7 @@ international_organization_manager = {
 	#################################################################
 	# 				Autocephalous Patriarchates						#
 	#################################################################
+	###Orthodox
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 330.1.1
@@ -620,7 +621,7 @@ international_organization_manager = {
 		members = { AOI }
 		variables = {
 			religion = religion:orthodox
-			seat = location:antioch
+			seat = location:br_antiochian_orthodox
 		}
 		laws = {
 			dual_nature

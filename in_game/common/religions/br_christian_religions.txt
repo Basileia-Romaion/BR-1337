@@ -144,6 +144,45 @@ br_slavic_orthodox = {
 
 }
 
+br_antiochian_orthodox = {
+	doctrines = {
+		authority_doctrine = conciliar_position
+		dominion_doctrine = concord_position
+		vocation_doctrine = vows_position
+		sacraments_doctrine = holy_mystery_position
+		grace_doctrine = synergism_position
+	}
+	sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	color = rgb { 195 44 65 }
+	group = christian
+
+	has_canonization = yes
+	has_autocephalous_patriarchates = yes
+	has_religious_influence = yes
+	use_icons = yes
+	religious_aspects = 1
+
+	clergy_goods_demand_modifier = {
+		incense = 2
+	}
+
+	definition_modifier = {
+		global_monthly_art_start_chance = 0.1
+		monthly_religious_influence = 0.1
+		omens_offered = 3
+	}
+
+	opinions = {
+		orthodox = kindred
+		paulicianism = negative
+		sunni = enemy
+		shia = enemy
+		judaism = positive
+	}
+
+	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+}
 
 br_georgian_orthodox = {
 	doctrines = {
