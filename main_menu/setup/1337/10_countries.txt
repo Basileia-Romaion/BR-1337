@@ -13978,6 +13978,7 @@ countries = {
 		}
 		liturgical_language = church_slavonic_language
 		capital = strumica
+		religion = br_slavic_orthodox
 		dynasty = ohmucevic_dynasty
 	}
 	BOS = {
@@ -14499,7 +14500,7 @@ countries = {
 		}
 		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
-
+		religion = br_slavic_orthodox
 		capital = tarnovo #sredets
 		dynasty = sratsimir_dynasty
 	}
@@ -52107,7 +52108,7 @@ countries = {
 			svan_culture
 			lezgin_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = tbilisi
 	}
 
@@ -52174,7 +52175,7 @@ countries = {
 		}
 
 		country_rank = rank_duchy
-
+		religion = br_georgian_orthodox
 		capital = akhalkalaki
 	}
 
@@ -52244,7 +52245,7 @@ countries = {
 		}
 
 		country_rank = rank_duchy
-
+		religion = br_georgian_orthodox
 		capital = akhaltsikhe
 	}
 
@@ -52270,7 +52271,7 @@ countries = {
 		}
 
 		country_rank = rank_kingdom
-
+		religion = br_georgian_orthodox
 		capital = kutaisi
 	}
 
@@ -52580,7 +52581,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = copa
 	}
 
@@ -52598,7 +52599,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = mapa
 	}
 
@@ -52634,7 +52635,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = kuzhyb
 	}
 
@@ -52652,7 +52653,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = susaco
 	}
 
@@ -52671,7 +52672,7 @@ countries = {
 		tolerated_cultures = {
 			abazin_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = maykop
 	}
 
@@ -52897,7 +52898,7 @@ countries = {
 			balkar_culture
 			karachay_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = arkhyz
 	}
 
@@ -52940,6 +52941,7 @@ countries = {
 		}
 
 		capital = simsir
+		religion = br_georgian_orthodox
 		tolerated_cultures = {
 			astrakhani
 		}
@@ -55485,6 +55487,7 @@ countries = {
 		}
 		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		dynasty = sratsimir_dynasty
 		capital = skopje
 	}
@@ -55515,6 +55518,7 @@ countries = {
 			boulgaroi
 			aromanian
 		}
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = melnik
 	}
@@ -55568,6 +55572,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = severin
 	}
@@ -55593,6 +55598,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = targoviste
 	}
@@ -55619,6 +55625,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = buzau
 	}
@@ -55646,6 +55653,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = branicevo
 	}
@@ -55671,6 +55679,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = belgrad
 	}
@@ -55699,6 +55708,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = nis
 	}
@@ -55843,6 +55853,7 @@ countries = {
 		}
 		liturgical_language = koine_dialect
 		country_rank = rank_duchy
+		religion = br_georgian_orthodox
 		capital = costa
 		timed_modifier = {
 			modifier = "br_levy_size_modifier"
@@ -57191,6 +57202,7 @@ countries = {
 		}
 		accepted_cultures = { gothic_culture }
 		liturgical_language = koine_dialect
+		religion = br_slavic_orthodox
 		country_rank = rank_duchy
 		capital = qirq_yer
 		timed_modifier = {
