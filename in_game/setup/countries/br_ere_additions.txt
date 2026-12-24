@@ -656,25 +656,25 @@ S0K = {
 AOI = {
 	color = rgb { 195 44 65 }
 	culture_definition = syrenikoi_greek_culture
-	religion_definition = br_antiochian_orthodox
+	religion_definition = orthodox #br_antiochian_orthodox
 }
 
 SY0 = {
 	color = rgb { 105 58 70 }
 	culture_definition = syrenikoi_greek_culture
-	religion_definition = br_antiochian_orthodox
+	religion_definition = orthodox #br_antiochian_orthodox
 }
 
 SY1 = {
 	color = rgb { 105 78 50 }
 	culture_definition = syrenikoi_greek_culture
-	religion_definition = br_antiochian_orthodox
+	religion_definition = orthodox #br_antiochian_orthodox
 }
 
 SY3 = {
 	color = rgb { 145 88 40 }
 	culture_definition = syrenikoi_greek_culture
-	religion_definition = br_antiochian_orthodox
+	religion_definition = orthodox #br_antiochian_orthodox
 }
 
 #Holy Orders
@@ -697,7 +697,7 @@ SGO = {
 RH0 = { 
 	color = rgb { 132 185 114 }
 	culture_definition = rhos_culture
-	religion_definition = br_slavic_orthodox
+	religion_definition = orthodox #br_slavic_orthodox
 	description_category = military
 	difficulty = 3
 }
