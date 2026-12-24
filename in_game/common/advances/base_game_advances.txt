@@ -734,20 +734,6 @@ REPLACE_OR_CREATE:legacy_of_ivan_asen_ii = {
 	requires = feudalism_advance
 	global_crown_estate_power = 0.1
 }
-REPLACE_OR_CREATE:bulgarian_orthodox_patriarchate = {
-	age = age_1_traditions
-	potential = {
-		OR = {
-			has_or_had_tag = BUL
-			culture = culture:bulgarian
-			culture = culture:boulgaroi
-		}
-		religion = religion:orthodox
-	}
-	icon = patriarchate_of_lithuania
-	tolerance_own = 1
-	requires = legalism_advance
-}
 REPLACE_OR_CREATE:revival_of_the_literary_schools = {
 	age = age_3_discovery
 	potential = {
