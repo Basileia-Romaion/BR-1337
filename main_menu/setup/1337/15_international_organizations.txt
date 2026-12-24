@@ -592,10 +592,7 @@ international_organization_manager = {
 			B7L WA6 WA4 WA5
 			#Athos
 			HC0
-
-			#Testing these in multiple
 			OHS
-			AOI
 
 			SER
 
@@ -621,7 +618,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 451.1.1
-		members = { AOI OHS }
+		members = { AOI }
 		variables = {
 			religion = religion:br_antiochian_orthodox
 			seat = location:antioch
