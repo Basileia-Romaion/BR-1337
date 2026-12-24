@@ -25,6 +25,32 @@ international_organization_manager = {
 		}
 	}
 
+	add_international_organization = {
+		type = autocephalous_patriarchate #Metropolitan of all Rus patriarchate for gameplay reasons
+		creation_date = 1299.1.1 
+		members = { 
+			MOS VBK NOV
+			PSK ORE SMO FMB VLR UGL YRV TPS BLO YAR RSO 
+			TVE KAS KLN ZUB DMI GLM RZH VYA TRB BRY CHR STS NVS 
+			RYL NSL KCH KZK TRS RYA PRK SKY NZH GRS SZL MRM KOS MOG
+			VOL HAL KIE POK TUV PNK SSK MSV NRK DRU
+			#ZAZ RH1 RH2 RH3
+		}
+		variables = { 
+			religion = religion:br_slavic_orthodox
+			seat = location:moscow
+		}
+		laws = {
+			dual_nature
+			high_christology
+			accept_essence_tenet
+			accept_person_tenet
+			accept_prosopon_tenet
+			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+		}
+	}
+
 	#BR Added Elysian Orthodox
 	add_international_organization = {
 		type = autocephalous_patriarchate

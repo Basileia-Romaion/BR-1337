@@ -578,26 +578,29 @@ international_organization_manager = {
 		type = autocephalous_patriarchate
 		creation_date = 330.1.1
 		members = { 
-			BYZ EPI TRE VBK NOV SER
-			PSK ORE SMO FMB MOS VLR UGL YRV TPS BLO YAR RSO 
-			TVE KAS KLN ZUB DMI GLM RZH VYA TRB BRY CHR STS NVS 
-			RYL NSL KCH KZK TRS RYA PRK SKY NZH GRS SZL MRM KOS MOG
+			BYZ EPI TRE FEO
 
-			BIA BLD HTN HSC IAS SRC SSI
-			VOL HAL KIE POK TUV PNK SSK MSV NRK DRU
-			FEO	
 			#BR ADDED
 			ICO AON S1Y B0R A1G K1B
 			MOE THS PAF HE1 ACH
 			#MKB #CHY #BNK
 			AN1 AN2 AN3 AN4 AN5
-			#ZAZ RH1 RH2 RH3
+
 			AN6 AN7 AN8 AN9 AN10 AN11 AN12 P2N P3N
 			AN14 AN15 AN16 AN27 AN28 AN29 AN30 AN31 AN32
 
 			B7L WA6 WA4 WA5
 			#Athos
 			HC0
+
+			#Testing these in multiple
+			OHS
+			AOI
+
+			SER
+
+			# Moldovia
+			BIA BLD HTN HSC IAS SRC SSI
 
 		}
 		variables = { 
@@ -618,10 +621,10 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 451.1.1
-		members = { AOI }
+		members = { AOI OHS }
 		variables = {
-			religion = religion:orthodox
-			seat = location:br_antiochian_orthodox
+			religion = religion:br_antiochian_orthodox
+			seat = location:antioch
 		}
 		laws = {
 			dual_nature
@@ -656,7 +659,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 451.1.1
-		members = { OHS }
+		members = { }
 		variables = {
 			religion = religion:orthodox
 			seat = location:jerusalem
@@ -675,7 +678,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 1235.1.1
-		members = { BUL RH0 B1L WA0 WA1 WA2 SE0 SE1 SE2 SMC B2L  }
+		members = { BUL RH0 B1L WA0 WA1 WA2 SE0 SE1 SE2 SMC B2L }
 		variables = { 
 			religion = religion:br_slavic_orthodox
 			seat = location:tarnovo
