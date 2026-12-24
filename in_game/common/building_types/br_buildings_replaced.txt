@@ -107,6 +107,8 @@ REPLACE_OR_CREATE:fortress_church = {
 			has_reform = government_reform:shield_of_the_faith_reform
 			religion ?= religion:orthodox
 			religion ?= religion:insular
+			religion ?= religion:br_georgian_orthodox
+			religion ?= religion:br_slavic_orthodox
 		}
 	}
 	
