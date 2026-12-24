@@ -12,191 +12,192 @@ REPLACE_OR_CREATE:CYP = {
 
 # REMOVED TAGS
 
-INJECT:AHI = {
+TRY_INJECT:AHI = {
 	is_historic = yes
 }
 
-INJECT:ALY = {
+TRY_INJECT:ALY = {
 	is_historic = yes
 }
 
-INJECT:AYD = {
+TRY_INJECT:AYD = {
 	is_historic = yes
 }
 
-INJECT:BFR = {
+TRY_INJECT:BFR = {
 	is_historic = yes
 }
 
-INJECT:CND = {
+TRY_INJECT:CND = {
 	is_historic = yes
 }
 
-INJECT:GRM = {
+TRY_INJECT:GRM = {
 	is_historic = yes
 }
 
-INJECT:HMD = {
+TRY_INJECT:HMD = {
 	is_historic = yes
 }
 
-INJECT:HCI = {
+TRY_INJECT:HCI = {
 	is_historic = yes
 }
 
-INJECT:INA = {
+TRY_INJECT:INA = {
 	is_historic = yes
 }
 
-INJECT:KBD = {
+TRY_INJECT:KBD = {
 	is_historic = yes
 }
 
-INJECT:KRD = {
+TRY_INJECT:KRD = {
 	is_historic = yes
 }
 
-INJECT:MEN = {
+TRY_INJECT:MEN = {
 	is_historic = yes
 }
 
-INJECT:SHP = {
+TRY_INJECT:SHP = {
 	is_historic = yes
 }
 
-INJECT:SRU = {
+TRY_INJECT:SRU = {
 	is_historic = yes
 }
 
-INJECT:SUT = {
+TRY_INJECT:SUT = {
 	culture_definition = turkoman_culture
 	is_historic = yes
 }
 
-INJECT:TDJ = {
+TRY_INJECT:TDJ = {
 	is_historic = yes
 }
 
-INJECT:TEK = {
+TRY_INJECT:TEK = {
 	is_historic = yes
 }
 
-INJECT:TVS = {
+TRY_INJECT:TVS = {
 	is_historic = yes
 }
 
-INJECT:BIN = {
+TRY_INJECT:BIN = {
 	is_historic = yes
 }
 
-INJECT:CEM = {
+TRY_INJECT:CEM = {
 	is_historic = yes
 }
 
-INJECT:JAL = {
+TRY_INJECT:JAL = {
 	culture_definition = turkoman_culture
 	is_historic = yes
 }
 
-INJECT:UGH = { #Ughanids
+TRY_INJECT:UGH = { #Ughanids
 	culture_definition = turkoman_culture
 	is_historic = yes
 }
 
-INJECT:JUR = { #Jurmanids
+TRY_INJECT:JUR = { #Jurmanids
 	is_historic = yes
 	culture_definition = turkoman_culture
 }
 
-INJECT:GRG = { #Gurgan  (Togha Temur)
+TRY_INJECT:GRG = { #Gurgan  (Togha Temur)
 	is_historic = yes
 	culture_definition = turkmen_culture
 }
 
-INJECT:HLG = { #Huleguids
+TRY_INJECT:HLG = { #Huleguids
 	is_historic = yes
 	culture_definition = turkoman_culture
 }
 
-INJECT:NGD = { #Neguderi
+TRY_INJECT:NGD = { #Neguderi
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:QUN = { #Qara'unas
+TRY_INJECT:QUN = { #Qara'unas
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:BSD = { #Besüd
+TRY_INJECT:BSD = { #Besüd
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:ART = { #Arlat
+TRY_INJECT:ART = { #Arlat
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:APD = { #Apardi
+TRY_INJECT:APD = { #Apardi
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:SLD = { #Suldus
+TRY_INJECT:SLD = { #Suldus
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:BRL = { #Barlas
+TRY_INJECT:BRL = { #Barlas
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:YSU = { #Yasa'uri
+TRY_INJECT:YSU = { #Yasa'uri
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:KTT = { #Khuttal
+TRY_INJECT:KTT = { #Khuttal
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:JLY = { #Jalayirs
+TRY_INJECT:JLY = { #Jalayirs
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
-INJECT:JKR = { #Jauni Kurban
+TRY_INJECT:JKR = { #Jauni Kurban
 	culture_definition = turkmen_culture
 	is_historic = yes
 }
 
 
 
-INJECT:IRO = { is_historic = yes }
-INJECT:BNV = { is_historic = yes }
-INJECT:SY3 = { is_historic = yes }
-INJECT:INN = { is_historic = yes }
-INJECT:DOR = { is_historic = yes }
-INJECT:DHM = { is_historic = yes }
-INJECT:LAN = { is_historic = yes }
-INJECT:GWR = { is_historic = yes }
-INJECT:GMG = { is_historic = yes }
-INJECT:MAC = { is_historic = yes }
-INJECT:BRO = { is_historic = yes }
-INJECT:EWY = { is_historic = yes }
-INJECT:CMS = { is_historic = yes }
-INJECT:DEN = { is_historic = yes }
-INJECT:PWS = { is_historic = yes }
-INJECT:STD = { is_historic = yes }
-INJECT:ODW = { is_historic = yes }
-INJECT:ATU = { is_historic = yes }
-INJECT:ARB = { is_historic = yes }
-INJECT:CRH = { is_historic = yes }
-INJECT:WBG = { is_historic = yes }
-INJECT:ADU = { is_historic = yes }
+TRY_INJECT:IRO = { is_historic = yes }
+TRY_INJECT:BNV = { is_historic = yes }
+TRY_INJECT:SY3 = { is_historic = yes }
+TRY_INJECT:INN = { is_historic = yes }
+TRY_INJECT:DOR = { is_historic = yes }
+TRY_INJECT:DHM = { is_historic = yes }
+TRY_INJECT:LAN = { is_historic = yes }
+TRY_INJECT:GWR = { is_historic = yes }
+TRY_INJECT:GMG = { is_historic = yes }
+TRY_INJECT:MAC = { is_historic = yes }
+TRY_INJECT:BRO = { is_historic = yes }
+TRY_INJECT:EWY = { is_historic = yes }
+TRY_INJECT:CMS = { is_historic = yes }
+TRY_INJECT:DEN = { is_historic = yes }
+TRY_INJECT:PWS = { is_historic = yes }
+TRY_INJECT:STD = { is_historic = yes }
+TRY_INJECT:ODW = { is_historic = yes }
+TRY_INJECT:ATU = { is_historic = yes }
+TRY_INJECT:ARB = { is_historic = yes }
+TRY_INJECT:CRH = { is_historic = yes }
+TRY_INJECT:WBG = { is_historic = yes }
+TRY_INJECT:ADU = { is_historic = yes }
+
 #Rus
 TRY_INJECT:ZAZ = {
 	religion_definition = br_slavic_orthodox
