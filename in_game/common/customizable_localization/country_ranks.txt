@@ -786,7 +786,7 @@
 		localization_key = rank_empire_slovene
 		trigger = {
 			country_rank_is_empire = yes
-			court_dialect ?= dialect:slovene_dialect
+			court_language ?= language:slovene_language
 		}
 	}
 
@@ -2660,7 +2660,7 @@
 		localization_key = rank_county_slovene
 		trigger = {
 			country_rank_is_county = yes
-			court_dialect ?= dialect:slovene_dialect
+			court_language ?= language:slovene_language
 		}
 	}
 
