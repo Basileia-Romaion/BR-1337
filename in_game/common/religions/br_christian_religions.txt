@@ -1,14 +1,14 @@
 ﻿#BR added sub-faiths
 
 insular = {
-	doctrines = {
-		authority_doctrine = presbyterian_position
-		dominion_doctrine = royal_supremacy_position
-		vocation_doctrine = vows_position
-		sacraments_doctrine = holy_mystery_position
-		grace_doctrine = faith_and_works_position
-	}
-	sacred_doctrines = { authority_doctrine vocation_doctrine }
+	#doctrines = {
+		#authority_doctrine = presbyterian_position
+		#dominion_doctrine = royal_supremacy_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = faith_and_works_position
+	#}
+	#sacred_doctrines = { authority_doctrine vocation_doctrine }
 	color = map_IRE
 	group = christian
 
@@ -54,14 +54,14 @@ insular = {
 }
 
 br_mozarabic_church = {
-	doctrines = {
-		authority_doctrine = conciliar_position
-		dominion_doctrine = free_church_position
-		vocation_doctrine = vows_position
-		sacraments_doctrine = transubstantiation_position
-		grace_doctrine = faith_and_works_position
-	}
-	sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = free_church_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = transubstantiation_position
+		#grace_doctrine = faith_and_works_position
+	#}
+	#sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
 	color = map_ADU
 	group = christian
 
@@ -99,14 +99,14 @@ br_mozarabic_church = {
 }
 
 br_slavic_orthodox = {
-	doctrines = {
-		authority_doctrine = conciliar_position
-		dominion_doctrine = concord_position
-		vocation_doctrine = vows_position
-		sacraments_doctrine = holy_mystery_position
-		grace_doctrine = synergism_position
-	}
-	sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
 	color = rgb { 66  113  69 }
 	group = christian
 
@@ -137,14 +137,14 @@ br_slavic_orthodox = {
 }
 
 br_antiochian_orthodox = {
-	doctrines = {
-		authority_doctrine = conciliar_position
-		dominion_doctrine = concord_position
-		vocation_doctrine = vows_position
-		sacraments_doctrine = holy_mystery_position
-		grace_doctrine = synergism_position
-	}
-	sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
 	color = rgb { 195 44 65 }
 	group = christian
 
@@ -177,14 +177,14 @@ br_antiochian_orthodox = {
 }
 
 br_georgian_orthodox = {
-	doctrines = {
-		authority_doctrine = conciliar_position
-		dominion_doctrine = royal_supremacy_position
-		vocation_doctrine = vows_position
-		sacraments_doctrine = holy_mystery_position
-		grace_doctrine = synergism_position
-	}
-	sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = royal_supremacy_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
 	color = map_GEO
 	group = christian
 

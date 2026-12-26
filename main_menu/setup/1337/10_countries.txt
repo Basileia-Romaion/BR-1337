@@ -130,7 +130,7 @@ countries = {
 			laws = {
 				marriage_law = monogamous_marriage
 				heir_religion_law = heir_same_religion
-				patron_saint_law = patron_saint_eric
+				#patron_saint_law = patron_saint_eric
 			}
 
 			reforms = {
@@ -245,7 +245,7 @@ countries = {
 			}
 			laws = {
 				legal_code_law = dan_regional_law
-				patron_saint_law = patron_saint_canute
+				#patron_saint_law = patron_saint_canute
 			}
 
 			#Societal Values
@@ -307,7 +307,7 @@ countries = {
 		
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_canute
+				#patron_saint_law = patron_saint_canute
 			}
 			ruler = random #swe_magnus_eriksson
 			#ruler_term = { character = swe_magnus_eriksson start_date = 1332.6.19 regnal_number = 1 }
@@ -367,7 +367,7 @@ countries = {
 		include = "expl_scandinavia"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_olaf
+				#patron_saint_law = patron_saint_olaf
 			}
 			centralization_vs_decentralization = 40
 			aristocracy_vs_plutocracy = -25
@@ -1779,7 +1779,7 @@ countries = {
 
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_wenceslaus
+				#patron_saint_law = patron_saint_wenceslaus
 			}
 
 			ruler = opv_mikolaj_ii_premyslid #boh_john_luxembourg
@@ -3159,7 +3159,7 @@ countries = {
 
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_boris_and_gleb
+				#patron_saint_law = patron_saint_boris_and_gleb
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -4708,24 +4708,24 @@ countries = {
 				tribes_manrent
 				tribes_scotland_gaelic_heritage
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				sco_heritable_jurisdictions
-				sco_filia_specialis
-				sco_kindly_tenants
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_heritable_jurisdictions
+				#sco_filia_specialis
+				#sco_kindly_tenants
+			#}
 			laws = {
 				language_of_pleading = language_of_pleading_court
 				legal_code_law = common_law_policy
 				royal_court_customs_law = itinerant_court_policy
 				sco_clan_holdings = inherited_clan_holdings
-				patron_saint_law = patron_saint_andrew
+				#patron_saint_law = patron_saint_andrew
 			}
-			laws = {
-				has_dlc = "d010_the_auld_alliance"
-				sco_tenure_law = sco_ward_holding_policy
-				scots_law_tradition_law = sco_customary_law_policy
-			}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_tenure_law = sco_ward_holding_policy
+				#scots_law_tradition_law = sco_customary_law_policy
+			#}
 			#Societal Values
 			centralization_vs_decentralization = 60
 			traditionalist_vs_innovative = -50
@@ -4827,19 +4827,19 @@ countries = {
 				language_of_pleading = language_of_pleading_court
 				legal_code_law = common_law_policy
 				sco_clan_holdings = inherited_clan_holdings
-				patron_saint_law = patron_saint_andrew
+				#patron_saint_law = patron_saint_andrew
 			}
-			laws = {
-				has_dlc = "d010_the_auld_alliance"
-				sco_tenure_law = sco_ward_holding_policy
-				scots_law_tradition_law = sco_customary_law_policy
-			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				sco_filia_specialis
-				sco_heritable_jurisdictions
-				sco_kindly_tenants
-			}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_tenure_law = sco_ward_holding_policy
+				#scots_law_tradition_law = sco_customary_law_policy
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_filia_specialis
+				#sco_heritable_jurisdictions
+				#sco_kindly_tenants
+			#}
 			#Societal Values
 			centralization_vs_decentralization = 60
 			traditionalist_vs_innovative = -50
@@ -4913,20 +4913,20 @@ countries = {
 				#burghers
 				#peasants
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 
 			reforms = {
 				celtic_traditions_reform
 				galley_lords_reform
 			}
 
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				lordship_of_the_isles_reform
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#lordship_of_the_isles_reform
+			#}
 
 			laws = {
 				piracy_law = state_piracy_policy
@@ -4950,10 +4950,10 @@ countries = {
 			reforms = {
 				celtic_traditions_reform
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 		}
 		include = "catholic_monarchy_scottish_earldom"
 		capital = dingwall
@@ -5230,10 +5230,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cla_einri_o_neill
 			ruler_term = { character = tyr_brian_o_neill start_date = 1283.1.1 end_date = 1295.1.1 regnal_number = 1 }
 			ruler_term = { character = cla_einri_o_neill start_date = 1295.1.1 regnal_number = 1 }
@@ -5253,10 +5253,10 @@ countries = {
 		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = mcm_cormac_mac_carthaigh
 			ruler_term = {
 				character = mcm_cormac_mac_carthaigh
@@ -5274,10 +5274,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = bea_diarmaid_o_sullivan
 			ruler_term = {
 				character = bea_diarmaid_o_sullivan
@@ -5298,10 +5298,10 @@ countries = {
 		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = { character = tyr_muirchertach_mac_lochlainn start_date = 1125.1.1 end_date = 1166.1.1 }
 
 			ruler_term = { character = tyr_aodh_meith_o_neill start_date = 1196.1.1 end_date = 1201.1.1 regnal_number = 1 }
@@ -5345,10 +5345,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ini_mac_lochlainn
 
 		}
@@ -5362,10 +5362,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ard_domnall_ua_dochartaigh
 
 		}
@@ -5379,10 +5379,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = kee_o_cahan
 		}
 		capital = derry
@@ -5395,10 +5395,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ivg_magennis
 		}
 		capital = iveagh
@@ -5411,10 +5411,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = tgh_o_dowd
 		}
 		capital = skreen
@@ -5432,10 +5432,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ima_o_toole
 		}
 		capital = glendalough
@@ -5469,10 +5469,10 @@ countries = {
 		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = lei_domhnall_mac_art_caomhanach
 			ruler_term = {	 character = lei_domhnall_mac_art_caomhanach start_date = 1323.1.1	}
 		}
@@ -5487,10 +5487,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = try_connor_o_donnell
 			ruler_term = {	 character = try_connor_o_donnell start_date = 1333.1.1	}
 		}
@@ -5504,10 +5504,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = oil_seoan_macmahon start_date = 1331.1.1	}
 			ruler = oil_seoan_macmahon
 		}
@@ -5525,10 +5525,10 @@ countries = {
 		country_rank = rank_duchy
 
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			type = theocracy
 			ruler = ama_david_mageraghty
 			ruler_term = {	character = ama_david_mageraghty start_date = 1334.7.4 regnal_number = 1	}
@@ -5550,10 +5550,10 @@ countries = {
 		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cnn_toirdelbach_o_conchobair
 			ruler_term = {	character = cnn_toirdelbach_o_conchobair start_date = 1324.1.1	}
 		}
@@ -5568,10 +5568,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = ann_giolla_na_naiomh_o_farrell start_date = 1323.1.1	}
 			ruler = ann_giolla_na_naiomh_o_farrell
 		}
@@ -5599,10 +5599,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cma_brian_o_flaherty
 			ruler_term = {	 character = cma_brian_o_flaherty start_date = 1328.1.1	}
 		}
@@ -5616,10 +5616,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = oss_carroll_mac_gilla_patraic start_date = 1333.1.1 }
 			ruler = oss_carroll_mac_gilla_patraic
 		}
@@ -5633,10 +5633,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = fma_ruaidhri_maguire start_date = 1327.1.1 }
 			ruler = fma_ruaidhri_maguire
 		}
@@ -5654,10 +5654,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = bfn_ualgarg_mor_o_ruairc start_date = 1316.1.1 }
 			ruler = bfn_ualgarg_mor_o_ruairc
 		}
@@ -5675,10 +5675,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = cvn_risdeard start_date = 1328.1.1 }
 			ruler = cvn_risdeard
 		}
@@ -5692,10 +5692,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = hym_o_kelly
 		}
 		capital = athlone
@@ -5712,10 +5712,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ely_o_carroll
 		}
 		capital = moycarn # Birr
@@ -5886,10 +5886,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = umh_domnall_raudh_o_maille
 			ruler_term = {	 character = umh_domnall_raudh_o_maille start_date = 1325.1.1	}
 		}
@@ -5903,10 +5903,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = tho_conor_o_brien 				start_date = 1242.1.1 end_date = 1268.1.1 }
 			ruler_term = {	 character = tho_brian_mac_conor_o_brien		start_date = 1268.1.1 end_date = 1276.1.1 }
 			ruler_term = {	 character = tho_turlough_o_brien 			start_date = 1276.1.1 end_date = 1306.1.1 }
@@ -5926,10 +5926,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = sln_maghnus_o_conchobhair start_date = 1329.1.1	}
 			ruler = sln_maghnus_o_conchobhair
 		}
@@ -5943,10 +5943,10 @@ countries = {
 		include = "gaelic_tribe_no_coast_no_censor"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = fly_muirchertach_og_mac_muircherartaig_o_conchobhair start_date = 1329.1.1	}
 			ruler = fly_muirchertach_og_mac_muircherartaig_o_conchobhair
 		}
@@ -5960,10 +5960,10 @@ countries = {
 		include = "gaelic_tribe_no_coast_no_censor"
 		include = "expl_western_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				coarbs_and_erenaghs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = fcl_o_molloy
 		}
 		capital = tullamore
@@ -11028,14 +11028,14 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				pro_states_of_provence_reform
-			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#pro_states_of_provence_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = nap_robert_i_anjou
@@ -11223,7 +11223,7 @@ countries = {
 			laws = {
 				theocratic_leadership = the_papacy
 				heir_religion_law = heir_special_succession
-				patron_saint_law = patron_saint_peter
+				#patron_saint_law = patron_saint_peter
 			}
 			heir_selection = papal_election
 
@@ -11729,10 +11729,10 @@ countries = {
 			reforms = {
 				margraviate
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 		}
 
 		tolerated_cultures = {
@@ -11760,18 +11760,18 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				sav_savoyard_state_reform
-			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				sav_franchises_de_savoie
-			}
-			laws = {
-				has_dlc = "d010_the_auld_alliance"
-				sav_feudal_dues_law = sav_seigneurial_dues_policy
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_savoyard_state_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_franchises_de_savoie
+			#}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_feudal_dues_law = sav_seigneurial_dues_policy
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = sav_aymon_savoy
@@ -11951,7 +11951,7 @@ countries = {
 		include = "catholic_monarchy_not_present"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_agatha
+				#patron_saint_law = patron_saint_agatha
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -13928,7 +13928,7 @@ countries = {
 				royal_court_customs_law = aristocratic_court_policy
 				administrative_system = feudal_administration
 				distribution_of_power_law = dop_traditional_distribution_of_power
-				patron_saint_law = patron_saint_simeon_and_sava
+				#patron_saint_law = patron_saint_simeon_and_sava
 			}
 
 			bureaucracies = {
@@ -14262,7 +14262,7 @@ countries = {
 		include = "feudal_europe"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_ladislaus
+				#patron_saint_law = patron_saint_ladislaus
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -14384,7 +14384,7 @@ countries = {
 		country_rank = rank_empire
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_john_of_rila
+				#patron_saint_law = patron_saint_john_of_rila
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -14849,7 +14849,7 @@ countries = {
 			}
 			laws = {
 				royal_court_customs_law = itinerant_court_policy
-				patron_saint_law = patron_saint_george
+				#patron_saint_law = patron_saint_george
 			}
 
 		}
@@ -15044,7 +15044,7 @@ countries = {
 				medieval_levy_law = alarde
 				mesta_council_law = quadrillas_organization
 				royal_court_customs_law = itinerant_court_policy
-				patron_saint_law = patron_saint_james_the_great
+				#patron_saint_law = patron_saint_james_the_great
 			}
 
 			aristocracy_vs_plutocracy = -75
@@ -15142,7 +15142,7 @@ countries = {
 				medieval_levy_law = noble_levies
 				piracy_law = anti_piracy_policy
 				royal_court_customs_law = itinerant_court_policy
-				patron_saint_law = patron_saint_vincent_of_saragossa
+				#patron_saint_law = patron_saint_vincent_of_saragossa
 			}
 
 			centralization_vs_decentralization = 15
@@ -15573,7 +15573,7 @@ countries = {
 				administrative_system = merindad_policy
 				legal_code_law = pyrenean_law_policy
 				distribution_of_power_law = dop_law_navarrese_courts
-				patron_saint_law = patron_saint_fermin
+				#patron_saint_law = patron_saint_fermin
 			}
 
 			centralization_vs_decentralization = 40
@@ -15778,23 +15778,23 @@ countries = {
 				cultural_traditions_law = civil_society	#Taxing the peasants
 				mining_law = nobles_mining_law	#Noble Controlled
 				precious_metal_distribution_law = unlimited_gold_export
-				patron_saint_law = patron_saint_denis
+				#patron_saint_law = patron_saint_denis
 			}
 
-			laws = {
-				has_dlc = "d010_the_auld_alliance"
-				distribution_of_power_law = dop_law_estates_general
-				fra_droit_daubaine_law = fra_enforce_droit_daubaine_policy
-				fra_derogeance_law = fra_derogeance_policy
-				fra_internal_customs_law = fra_provinces_reputees_etrangeres_policy
-				fra_provincial_administration_law = fra_pays_detats_policy
-				fra_royal_domain_law = fra_inalienable_domain_policy
-			}
-
-			parliament = {
-				has_dlc = "d010_the_auld_alliance"
-				parliament_type = etats_generaux_parliament_type
-			}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#distribution_of_power_law = dop_law_estates_general
+				#fra_droit_daubaine_law = fra_enforce_droit_daubaine_policy
+				#fra_derogeance_law = fra_derogeance_policy
+				#fra_internal_customs_law = fra_provinces_reputees_etrangeres_policy
+				#fra_provincial_administration_law = fra_pays_detats_policy
+				#fra_royal_domain_law = fra_inalienable_domain_policy
+			#}
+#
+			#parliament = {
+				#has_dlc = "d010_the_auld_alliance"
+				#parliament_type = etats_generaux_parliament_type
+			#}
 
 			privilege = {
 				formal_guilds
@@ -15810,14 +15810,14 @@ countries = {
 				great_offices_of_the_crown_of_france
 			}
 
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				ban_et_arriere_ban
-				banalites
-				droit_de_franc_fief
-				fra_hanse_parisienne
-				fra_affranchissement_des_serfs
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#ban_et_arriere_ban
+				#banalites
+				#droit_de_franc_fief
+				#fra_hanse_parisienne
+				#fra_affranchissement_des_serfs
+			#}
 		}
 		country_rank = rank_kingdom
 		capital = paris
@@ -15837,14 +15837,14 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				bri_duchy_of_brittany_reform
-			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				bri_quevaise_tenure
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bri_duchy_of_brittany_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bri_quevaise_tenure
+			#}
 			ruler = bri_yann_iii_dreux
 
 			ruler_term = { character = bri_guy_thouars start_date = 1199.9.1 end_date = 1201.9.1 regnal_number = 1 } # As Marital Co-Ruler
@@ -15902,12 +15902,12 @@ countries = {
 			reforms = {
 				#french_ducal_vassal_reform
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				breton_noble_privilege
-				coutume_de_bretagne
-				bri_letters_of_marque
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#breton_noble_privilege
+				#coutume_de_bretagne
+				#bri_letters_of_marque
+			#}
 
 		}
 		court_language = angevin_dialect
@@ -15987,10 +15987,10 @@ countries = {
 				#french_appanage_reform
 			}
 
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				bur_jours_generaux_de_beaune_reform
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bur_jours_generaux_de_beaune_reform
+			#}
 		}
 
 		tolerated_cultures = {
@@ -16014,10 +16014,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				fcb_franchises_comtoises
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#fcb_franchises_comtoises
+			#}
 			ruler = bur_jeanne_iii_capet
 
 			ruler_term = { character = fcb_othon_guillaume_burgundy start_date = 982.1.1 end_date = 1027.9.21 regnal_number = 1 }
@@ -16153,10 +16153,10 @@ countries = {
 		include = "catholic_monarchy_no_coast_no_censor"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			regency = consort_regency
@@ -16212,10 +16212,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = vnt_bernard_de_ventadour
@@ -16316,10 +16316,10 @@ countries = {
 			reforms = {
 				french_ducal_vassal_reform
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 		}
 
 		capital = segur
@@ -16343,10 +16343,10 @@ countries = {
 			reforms = {
 				french_ducal_vassal_reform
 			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 		}
 
 		capital = turenne
@@ -16381,10 +16381,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = rcc_jean_de_rochechouart
@@ -16410,10 +16410,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = clt_renaud_iv_pons
@@ -16733,10 +16733,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = foi_gaston_ii_foix
@@ -16820,10 +16820,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = foi_gaston_ii_foix
@@ -16874,10 +16874,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = amg_jean_i_armagnac
@@ -17262,10 +17262,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			regency = consort_regency
@@ -17319,10 +17319,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-              			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+            #privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = semi_salic_law
 			regency = consort_regency
@@ -17386,10 +17386,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = ijo_bernard_iv_lisle_jourdain
@@ -17434,10 +17434,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = vln_aymar_v_poitiers
@@ -17485,10 +17485,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				estives_pasture_rights
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = per_roger_bernard_perigord
@@ -17778,11 +17778,11 @@ countries = {
 			#	has_dlc = "d010_the_auld_alliance"
 			#	aqn_english_aquitaine_reform
 			#}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				aqn_jurade_de_bordeaux
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#aqn_jurade_de_bordeaux
+				#consulats_du_midi
+			#}
 			type = monarchy
 			laws = {
 				feudal_de_jure_law = by_tradition
@@ -18503,15 +18503,15 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
-			reforms = {
-				has_dlc = "d010_the_auld_alliance"
-				nrm_echiquier_de_normandie_reform
-			}
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				nrm_charter_to_the_normans
-				nrm_bourgeoisie_de_rouen
-			}
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#nrm_echiquier_de_normandie_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#nrm_charter_to_the_normans
+				#nrm_bourgeoisie_de_rouen
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
@@ -18551,10 +18551,10 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = nrb_amalric_iii_lara
@@ -18810,10 +18810,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
-			privilege = {
-				has_dlc = "d010_the_auld_alliance"
-				consulats_du_midi
-			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = ora_raymond_ii_orange
@@ -19347,7 +19347,7 @@ countries = {
 				marriage_law = monogamous_marriage
 				heir_religion_law = heir_same_religion
 				precious_metal_distribution_law = gold_export_ban
-				patron_saint_law = patron_saint_stephen_of_hungary
+				#patron_saint_law = patron_saint_stephen_of_hungary
 			}
 			reforms = {
 				autocracy
@@ -22916,7 +22916,7 @@ countries = {
 				education_masses_law = basic_religious_education
 				patriarchate_law = separated_patriarchate_policy
 				royal_court_customs_law = itinerant_court_policy
-				patron_saint_law = patron_saint_tekle_haymanot
+				#patron_saint_law = patron_saint_tekle_haymanot
 			}
 
 			centralization_vs_decentralization = 80
@@ -23569,7 +23569,7 @@ countries = {
 			ruler = random
 			laws = {
 				censorship = no_censorship
-				patron_saint_law = patron_saint_menas
+				#patron_saint_law = patron_saint_menas
 			}
 		}
 
@@ -34016,7 +34016,7 @@ countries = {
 		include = "br_armenian_monarchy"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_gregory_the_illuminator
+				#patron_saint_law = patron_saint_gregory_the_illuminator
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -34072,7 +34072,7 @@ countries = {
 		include = "br_pronoia_template"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_barnabas
+				#patron_saint_law = patron_saint_barnabas
 			}
 			ruler = br_ere_rdm_character_102
 			ruler_term = { character = br_ere_rdm_character_102 start_date = 1335.1.1 }
@@ -34690,7 +34690,7 @@ countries = {
 		include = "br_thema_template"
 		government = {
 			laws = {
-				patron_saint_law = patron_saint_eugenios
+				#patron_saint_law = patron_saint_eugenios
 			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture

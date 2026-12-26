@@ -125,6 +125,59 @@ REPLACE_OR_CREATE:SSN = {
     religion_definition = catholic
 }
 
+REPLACE_OR_CREATE:BIE = {
+	color = rgb { 60 120 180 }
+	culture_definition = champenais
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:THR = {
+	color = rgb { 215 180 30 }
+	culture_definition = poitevin
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:LMS = {
+	color = rgb { 120 170 90 }
+	culture_definition = limousin
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:TUE = {
+	color = rgb { 200 90 50 }
+	culture_definition = limousin
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:CEE = {
+	color = rgb { 150 40 60 }
+	culture_definition = poitevin
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:GRP = {
+	color = rgb { 110 90 160 }
+	culture_definition = champenais
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:LGV = {
+	color = rgb { 70 140 110 }
+	culture_definition = norman
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:BIG = {
+	color = rgb { 200 160 90 }
+	culture_definition = gascon
+	religion_definition = catholic
+}
+
+REPLACE_OR_CREATE:CLB = {
+	color = rgb { 140 70 120 }
+	culture_definition = picard
+	religion_definition = catholic
+}
 
 #Germany
 REPLACE_OR_CREATE:SWA = {
