@@ -164,9 +164,10 @@ tribal_hunting_lodge = {
 		is_overseas_for_owner = no
 		OR = {
 			raw_material = goods:wild_game
-			vegetation = woods
-			vegetation = forest
-			vegetation = jungle
+			vegetation ?= vegetation:woods
+			vegetation ?= vegetation:forest
+			vegetation ?= vegetation:jungle
+			
 		}
 		any_pop = { 
 			pop_type = pop_type:tribesmen 
