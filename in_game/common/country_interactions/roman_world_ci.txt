@@ -78,7 +78,7 @@ br_restore_roman_status = {
 			limit = { scope:actor.culture.language = scope:recipient.culture.language }
 			add = {
 				desc = "UPKEEP_SAME_LANGUAGE"
-				value = 25
+				value = 5
 			}
 		}
 		if = {
