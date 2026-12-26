@@ -504,6 +504,23 @@
 		}
 	}
 	
+	text = {
+		localization_key = rank_empire_timurid_timur
+		trigger = {
+			country_rank_is_empire = yes
+			tag = TIM
+			ruler ?= character:chg_timur_lame_borjigin
+		}
+	}
+
+	text = {
+		localization_key = rank_empire_timurid_successor
+		trigger = {
+			country_rank_is_empire = yes
+			tag = TIM
+		}
+	}
+
 	# Horde
 	text = {
 		localization_key = rank_empire_horde
@@ -1103,6 +1120,23 @@
 
 			country_rank_is_kingdom = yes
 			government_type = government_type:theocracy
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_timurid_timur
+		trigger = {
+			country_rank_is_kingdom = yes
+			tag = TIM
+			ruler ?= character:chg_timur_lame_borjigin
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_timurid_successor
+		trigger = {
+			country_rank_is_kingdom = yes
+			tag = TIM
 		}
 	}
 
