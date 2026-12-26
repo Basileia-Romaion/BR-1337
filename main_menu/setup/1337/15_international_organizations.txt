@@ -471,44 +471,45 @@ international_organization_manager = {
 	#################################################################
 	# 				Seljuks										#
 	#################################################################
-	add_international_organization = {
-		type = ilkhanate #do a proper rework into something more interesting
-		creation_date = 1066.1.1 #somewhere around there
-		map_color = rgb { 60 150 230 }
-		members = { 
-			#Borjigid Faction
+	#Pulled for now will be reworked later.
+	#add_international_organization = {
+		#type = ilkhanate #do a proper rework into something more interesting
+		#creation_date = 1066.1.1 #somewhere around there
+		#map_color = rgb { 60 150 230 }
+		#members = { 
+			##Borjigid Faction
 
-			ERE MZN HDN QOM KSA ASR SFR SBZ KHT
-			BDS #Baduspanids
-			KRT MRV KHF #Kartids
-			KAR #Huleguids
+			#ERE MZN HDN QOM KSA ASR SFR SBZ KHT
+			#BDS #Baduspanids
+			#KRT MRV KHF #Kartids
+			#KAR #Huleguids
 
-			#Jalayirid Faction
+			##Jalayirid Faction
 
-			TUR ARD ATZ DML HDR HLL HNY IHB KEL KKL KLR KRI KTW MKW RKL SLI SRV SYY ZBR
-			BHT BIT DIL DMB DSN EGL HKK HZN HZR MZJ SOH ZRQ ZZR #Sutayids
-			SYU KCN GAN
-			AQQ QAR
+			#TUR ARD ATZ DML HDR HLL HNY IHB KEL KKL KLR KRI KTW MKW RKL SLI SRV SYY ZBR
+			#BHT BIT DIL DMB DSN EGL HKK HZN HZR MZJ SOH ZRQ ZZR #Sutayids
+			#SYU KCN GAN
+			#AQQ QAR
 
-			#Unaligned
+			##Unaligned
 
-			#ARM KCN SYU VDZ #Armenia
-			#GEO AAI SKI SME #Georgia
-			KHU #Injuids
-			MKR BMP BLA KLW #Makran
-			ORM FAL JSK #Ormus
-			ATQ FMN HSN HZP KHN KHZ KLA KRM LCK LHJ LST MIH MZF RNK RSH SHB SRB TLM
-		}
+			##ARM KCN SYU VDZ #Armenia
+			##GEO AAI SKI SME #Georgia
+			#KHU #Injuids
+			#MKR BMP BLA KLW #Makran
+			#ORM FAL JSK #Ormus
+			#ATQ FMN HSN HZP KHN KHZ KLA KRM LCK LHJ LST MIH MZF RNK RSH SHB SRB TLM
+		#}
 		
-		laws = {
-		}
+		#laws = {
+		#}
 
-		ilkhan_claimant = {
-			TUR ERE KAR ATQ
-		}
-		#ruler_term = {	 character = tur_orhan start_date = 1324.1.1 regnal_number = 1	}
+		#ilkhan_claimant = {
+			#TUR ERE KAR ATQ
+		#}
+		##ruler_term = {	 character = tur_orhan start_date = 1324.1.1 regnal_number = 1	}
 
-	}
+	#}
 
 	 #################################################################
 	# 				Tatar Yoke										#
