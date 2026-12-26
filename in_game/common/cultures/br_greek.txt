@@ -18,7 +18,7 @@ REPLACE_OR_CREATE:cappadocian_greek_culture = {
 		anatolian_greek_culture = positive #BR EDIT
 		armenikon_greek_culture = positive
 		kilikioi_greek_culture = positive
-		syrenikoi_greek_culture = positive
+		syriakos_culture = positive
 		armenian_culture = positive
 
 		turkish_culture = negative
@@ -50,7 +50,7 @@ REPLACE_OR_CREATE:greek_culture = {
 		anatolian_greek_culture = positive
 		cappadocian_greek_culture = positive
 		kilikioi_greek_culture = positive
-		syrenikoi_greek_culture = positive
+		syriakos_culture = positive
 		armenikon_greek_culture = positive
 
 		varangian = positive
@@ -169,7 +169,7 @@ REPLACE_OR_CREATE:cypriot_greek_culture = {
 	opinions = {
 		greek_culture = kindred
 		kilikioi_greek_culture = positive
-		syrenikoi_greek_culture = positive
+		syriakos_culture = positive
 	}
 
 	country_modifier = {
@@ -299,7 +299,7 @@ REPLACE_OR_CREATE:anatolian_greek_culture = {
 		armenikon_greek_culture = kindred
 		pontic_greek_culture = positive
 		kilikioi_greek_culture = positive
-		syrenikoi_greek_culture = positive
+		syriakos_culture = positive
 		armenian_culture = positive
 
 		turkish_culture = negative
@@ -396,7 +396,7 @@ REPLACE_OR_CREATE:aegyptian_greek_culture = {
 	}
 }
 
-REPLACE_OR_CREATE:syrenikoi_greek_culture = {
+REPLACE_OR_CREATE:syriakos_culture = {
 	language = syrenikoi_dialect
 	color = rgb { 160 68 95 }
 	
@@ -485,7 +485,7 @@ REPLACE_OR_CREATE:kilikioi_greek_culture = {
 
 	opinions = {
 		greek_culture = positive
-		syrenikoi_greek_culture = kindred
+		syriakos_culture = kindred
 		armenikon_greek_culture = positive
 		cappadocian_greek_culture = positive
 		anatolian_greek_culture = positive

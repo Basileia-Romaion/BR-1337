@@ -31949,14 +31949,14 @@ adana = {
 }
 ayas = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 1.513	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = peasants	size = 1.513	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
 	define_pop = {	type = peasants	size = 10.150	culture = kilikioi_greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 3.650	culture = armenian_culture	religion = miaphysite }
 	define_pop = {	type = slaves	size = 5.285	culture = levantine_culture	religion = sunni }
 }
 iskenderun = {
 	define_pop = {	type = clergy	size = 0.009	culture = greek_culture	religion = orthodox }
-	define_pop = {	type = peasants	size = 5.130	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = peasants	size = 5.130	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
 	define_pop = {	type = peasants	size = 2.250	culture = kilikioi_greek_culture	religion = orthodox }
 	define_pop = {	type = peasants	size = 1.874	culture = armenian_culture	religion = miaphysite }
 	define_pop = {	type = slaves	size = 3.685	culture = levantine_culture	religion = sunni }
@@ -34055,13 +34055,14 @@ makisin = {
 	define_pop = {	type = slaves	size = 0.761	culture = assyrian_culture	religion = nestorianism }
 	define_pop = {	type = tribesmen	size = 1.649	culture = turkoman_culture	religion = sunni }
 }
+
 antioch = {
-	define_pop = {	type = nobles	size = 0.058	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.164	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = burghers	size = 2.879	culture = romanyoti religion = judaism }
-	define_pop = {	type = burghers	size = 3.379	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = burghers	size = 2.375	culture = latinoi	religion = catholic }
-	define_pop = {	type = peasants	size = 20.639	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = nobles	size = 0.058	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
+	define_pop = {	type = clergy	size = 0.164	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
+	define_pop = {	type = burghers	size = 3.379	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
+	define_pop = {	type = burghers	size = 1.879	culture = romanyoti religion = judaism }
+	define_pop = {	type = burghers	size = 1.375	culture = latinoi	religion = catholic }
+	define_pop = {	type = peasants	size = 20.639	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
 	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = br_antiochian_orthodox }
 	define_pop = {	type = peasants	size = 1.916	culture = romanyoti religion = judaism }
 	define_pop = {	type = peasants	size = 10.362	culture = armenian_culture	religion = miaphysite }
@@ -34069,143 +34070,132 @@ antioch = {
 	define_pop = {	type = slaves	size = 9.685	culture = levantine_culture	religion = sunni }
 }
 afrin = {
+	define_pop = {	type = peasants	size = 4.639	culture = syriakos_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = peasants	size = 5.685	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 6.829	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 16.829	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = tribesmen	size = 8.649	culture = turkoman_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 17.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 5.685	culture = syriac_culture	religion = miaphysite }
 }
 arsuz = {
-	define_pop = {	type = clergy	size = 0.009	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 8.639	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 3.639	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.009	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
+	define_pop = {	type = peasants	size = 8.639	culture = syriakos_culture	religion = orthodox } #melkite br_antiochian_orthodox
 	define_pop = {	type = peasants	size = 2.405	culture = armenian_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 2.685	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = slaves	size = 3.685	culture = levantine_culture	religion = sunni }
 }
 artah = {
-	define_pop = {	type = clergy	size = 0.009	culture = armenian_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 15.528	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 10.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.705	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.009	culture = syriakos_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = peasants	size = 7.183	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 10.366	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 11.528	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = tribesmen	size = 5.751	culture = turkoman_culture	religion = shia }
 }
 idlib = {
-	define_pop = {	type = clergy	size = 0.004	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 10.447	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 6.939	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 1.270	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = tribesmen	size = 5.751	culture = turkoman_culture	religion = shia }
+	define_pop = {	type = clergy	size = 0.003	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.684	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.016	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.447	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = tribesmen	size = 3.751	culture = turkoman_culture	religion = shia }
 }
 lake_amik = {
 }
 ayntab = {
-	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.139	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 2.008	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.079	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = tribesmen	size = 9.649	culture = turkoman_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.008	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 14.774	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.008	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = tribesmen	size = 3.649	culture = turkoman_culture	religion = sunni }
 }
 dluk = {
-	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.239	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 2.008	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.298	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = tribesmen	size = 9.649	culture = turkoman_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 15.249	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.008	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = tribesmen	size = 3.649	culture = turkoman_culture	religion = sunni }
 }
 kilis = {
-	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 10.700	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 11.008	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = tribesmen	size = 16.649	culture = turkoman_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 5.569	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.008	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 16.102	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 8.008	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = tribesmen	size = 6.649	culture = turkoman_culture	religion = sunni }
 }
 trapessac = {
-	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 7.278	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 4.046	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = tribesmen	size = 8.522	culture = turkoman_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.569	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 15.278	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.046	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = tribesmen	size = 4.522	culture = turkoman_culture	religion = sunni }
 }
 deir_ez_zor = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 9.165	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 1.459	culture = turkish_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.540	culture = assyrian_culture	religion = nestorianism }
+	define_pop = {	type = peasants	size = 2.540	culture = assyrian_culture	religion = nestorianism }
 	define_pop = {	type = tribesmen	size = 1.649	culture = turkoman_culture	religion = sunni }
 }
 ithriya = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 21.722	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.654	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 2.654	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 2.649	culture = turkoman_culture	religion = sunni }
 }
 sukhnah = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 5.344	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 1.166	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.166	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 2.649	culture = turkoman_culture	religion = sunni }
 }
 tabqah = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 18.678	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 0.459	culture = turkish_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 3.386	culture = assyrian_culture	religion = nestorianism }
+	define_pop = {	type = peasants	size = 3.386	culture = assyrian_culture	religion = nestorianism }
 	define_pop = {	type = tribesmen	size = 4.649	culture = turkoman_culture	religion = sunni }
 }
 taybah = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 5.595	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 1.545	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.545	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 2.649	culture = turkoman_culture	religion = sunni }
 }
 jerusalem = {
-	define_pop = {	type = nobles	size = 0.012	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = clergy	size = 0.085	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = nobles	size = 0.012	culture = levantine_culture	religion = shia }
+	define_pop = {	type = clergy	size = 0.085	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 10.856	culture = levantine_culture	religion = shia }
 	define_pop = {	type = burghers	size = 2.102	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 14.764	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 10.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = clergy	size = 0.089	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.305	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 2.684	culture = circassian_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 4.555	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.089	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 12.305	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.639	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = peasants	size = 5.706	culture = mizrahi	religion = judaism }
 	define_pop = {	type = peasants	size = 1.510	culture = samaritan_culture	religion = samaritanism }
+	define_pop = {	type = peasants	size = 3.684	culture = circassian_culture	religion = br_antiochian_orthodox }
 }
 acre = {
-	define_pop = {	type = nobles	size = 0.011	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = clergy	size = 0.081	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = burghers	size = 1.514	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = burghers	size = 1.514	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = burghers	size = 0.375	culture = latinoi	religion = catholic }
-	define_pop = {	type = peasants	size = 18.853	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = nobles	size = 0.011	culture = levantine_culture	religion = shia }
+	define_pop = {	type = clergy	size = 0.081	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 6.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = peasants	size = 11.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 4.426	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = burghers	size = 1.514	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 18.853	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = burghers	size = 1.514	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = clergy	size = 0.029	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 9.305	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = burghers	size = 0.375	culture = latinoi	religion = catholic }
 	define_pop = {	type = peasants	size = 3.770	culture = mizrahi	religion = judaism }
-	define_pop = {	type = slaves	size = 6.655	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = clergy	size = 0.029	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.305	culture = syrenikoi_greek_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.018	culture = latinoi	religion = catholic }
-	define_pop = {	type = peasants	size = 0.839	culture = latinoi	religion = catholic }
+	define_pop = {	type = peasants	size = 4.426	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.655	culture = levantine_culture	religion = druzism }
 }
 beersheba = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 3.308	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = tribesmen	size = 18.751	culture = bedouin_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 }
 gaza = {
-	define_pop = {	type = clergy	size = 0.010	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.010	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 17.862	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 4.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 }
 hebron = {
-	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 19.457	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 4.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 }
 jaffa = {
 	define_pop = {	type = peasants	size = 22.113	culture = levantine_culture	religion = sunni }
@@ -34213,92 +34203,92 @@ jaffa = {
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
 }
 majdal = {
-	define_pop = {	type = clergy	size = 0.004	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.004	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 3.856	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 29.602	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 5.550	culture = mizrahi	religion = judaism }
 	define_pop = {	type = peasants	size = 1.849	culture = samaritan_culture	religion = samaritanism }
-	define_pop = {	type = peasants	size = 3.856	culture = levantine_culture	religion = shia }
 }
 nablus = {
-	define_pop = {	type = clergy	size = 0.011	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 23.365	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 9.840	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.011	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 23.365	culture = levantine_culture	religion = sunni }
+	define_pop = { 	type = peasants	size = 6.449	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 3.840	culture = syriac_culture	religion = miaphysite }
 }
 safed = {
-	define_pop = {	type = clergy	size = 0.005	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 20.335	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 12.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 4.167	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 4.066	culture = mizrahi	religion = judaism }
-	define_pop = {	type = slaves	size = 7.100	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = clergy	size = 0.005	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 18.335	culture = levantine_culture	religion = sunni }
+	define_pop = { 	type = peasants	size = 9.486	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.167	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 4.066	culture = mizrahi	religion = judaism }
+	define_pop = {	type = peasants	size = 7.100	culture = levantine_culture	religion = druzism }
 }
 dead_sea = {
 }
 sea_galilee = {
 }
+#br pop here
 aleppo = {
 	define_pop = {	type = nobles	size = 0.022	culture = turkish_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 15.941	culture = turkish_culture	religion = sunni }
-	define_pop = {	type = clergy	size = 0.075	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = burghers	size = 2.977	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.075	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = burghers	size = 1.176	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = burghers	size = 1.172	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = burghers	size = 2.390	culture = mizrahi	religion = judaism }
 	define_pop = {	type = peasants	size = 22.772	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 36.705	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.031	culture = mizrahi	religion = judaism }
-	define_pop = {	type = peasants	size = 22.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 8.900	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 12.639	culture = syriakos_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = peasants	size = 8.900	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 5.649	culture = turkoman_culture	religion = sunni }
 }
 al_bab = {
 	define_pop = {	type = clergy	size = 0.039	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 19.866	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.359	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.146	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.609	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.649	culture = turkoman_culture	religion = sunni }
 }
 dabiq = {
-	define_pop = {	type = clergy	size = 0.002	culture = syriac_culture	religion = br_antiochian_orthodox }
 	define_pop = {	type = peasants	size = 20.889	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 5.048	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 11.085	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 5.048	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 3.649	culture = turkoman_culture	religion = sunni }
 }
 jabbul = {
 	define_pop = {	type = clergy	size = 0.008	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 21.624	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 11.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.709	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 9.451	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.709	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.649	culture = turkoman_culture	religion = sunni }
 }
 manbij = {
 	define_pop = {	type = clergy	size = 0.008	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 25.235	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 16.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.823	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 10.468	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 4.823	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 2.649	culture = turkoman_culture	religion = sunni }
 }
 marrat = {
 	define_pop = {	type = clergy	size = 0.020	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 16.980	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 10.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 2.446	culture = syriac_culture	religion = miaphysite }
+	define_pop = { 	type = peasants	size = 5.855	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = { 	type = peasants	size = 4.684	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 3.649	culture = turkoman_culture	religion = sunni }
 }
 maskanah = {
 	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 23.540	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 16.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 3.196	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 8.811	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 7.049	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 3.649	culture = turkoman_culture	religion = sunni }
 }
 zardana = {
-	define_pop = {	type = clergy	size = 0.006	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 11.686	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 8.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 1.730	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 9.686	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 5.750	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.928	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 5.649	culture = turkoman_culture	religion = sunni }
 }
 lake_jabbul = {
@@ -34307,7 +34297,7 @@ bosra = {
 	define_pop = {	type = clergy	size = 0.005	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.021	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 8.661	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = slaves	size = 0.932	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.932	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 azraq = {
@@ -34318,7 +34308,7 @@ dara = {
 	define_pop = {	type = clergy	size = 0.006	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 9.011	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.119	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.119	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 irbid = {
@@ -34326,51 +34316,49 @@ irbid = {
 	define_pop = {	type = clergy	size = 0.007	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 10.945	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.460	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.460	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 nawa = {
 	define_pop = {	type = clergy	size = 0.005	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 10.244	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 5.648	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = slaves	size = 1.531	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.531	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 5.751	culture = bedouin_culture	religion = sunni }
 }
 salkhad = {
 	define_pop = {	type = clergy	size = 0.004	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.931	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 6.524	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = slaves	size = 1.863	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.863	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 6.751	culture = bedouin_culture	religion = sunni }
 }
 suwayda = {
 	define_pop = {	type = clergy	size = 0.006	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 1.746	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 6.604	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = slaves	size = 1.120	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.120	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 mountain_druze = {
 }
 homs = {
-	define_pop = {	type = clergy	size = 0.013	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 16.615	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 9.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.977	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 12.658	culture = levantine_culture	religion = shia } #alawite_culture
+	define_pop = {	type = peasants	size = 12.615	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 10.270	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 6.977	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 9.658	culture = levantine_culture	religion = shia } #alawite_culture
 }
 hama = {
 	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 12.255	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 18.658	culture = levantine_culture	religion = shia } #alawite_culture
-	define_pop = {	type = peasants	size = 9.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.595	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 14.270	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.595	culture = syriac_culture	religion = miaphysite }
 }
 kafartab = {
-	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox }
 	define_pop = {	type = peasants	size = 12.921	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 6.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 2.219	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 4.232	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 2.219	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = turkoman_culture	religion = shia }
 }
 khanaser = {
@@ -34380,108 +34368,97 @@ khanaser = {
 masyaf = {
 	define_pop = {	type = clergy	size = 0.007	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 19.440	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 10.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 4.146	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 5.286	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 4.146	culture = syriac_culture	religion = miaphysite }
 }
 qastal = {
 	define_pop = {	type = clergy	size = 0.005	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 12.734	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 6.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 1.097	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 2.706	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 1.097	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 6.751	culture = turkoman_culture	religion = shia }
 }
 qusayr = {
 	define_pop = {	type = clergy	size = 0.029	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 10.674	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 6.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 2.737	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 4.933	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 6.654	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 2.737	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 4.933	culture = levantine_culture	religion = druzism }
 	define_pop = {	type = tribesmen	size = 5.751	culture = turkoman_culture	religion = shia }
 }
 salamiyya = {
 	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 4.378	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 11.567	culture = levantine_culture	religion = shia }
-	define_pop = {	type = peasants	size = 6.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 2.459	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.882	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 2.459	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 5.751	culture = turkoman_culture	religion = shia }
 }
 latakia = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.016	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.015	culture = syriakos_culture  religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 20.985	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = peasants	size = 34.668	culture = levantine_culture	religion = shia } #alawite_culture
 	define_pop = {	type = peasants	size = 12.267	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 32.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.401	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 9.401	culture = syriac_culture	religion = miaphysite }
 }
 baniyas = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 2.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.006	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.015	culture = syriakos_culture  	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 9.844	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = peasants	size = 20.987	culture = levantine_culture	religion = shia } #alawite_culture
-	define_pop = {	type = peasants	size = 6.723	culture = levantine_culture	religion = shia }
-	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.447	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.447	culture = syriac_culture	religion = miaphysite }
 }
 jableh = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 3.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.016	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.015	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 9.953	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = peasants	size = 34.724	culture = levantine_culture	religion = shia } #alawite_culture
-	define_pop = {	type = peasants	size = 14.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.573	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.573	culture = syriac_culture	religion = miaphysite }
 }
 tartus = {
-	define_pop = {	type = clergy	size = 0.008	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.007	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 20.855	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = peasants	size = 48.501	culture = levantine_culture	religion = shia } #alawite_culture
 	define_pop = {	type = peasants	size = 8.083	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 31.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.250	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.250	culture = syriac_culture	religion = miaphysite }
 }
 beirut = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 5.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = burghers	size = 0.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = clergy	size = 0.008	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.007	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 39.770	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
 	define_pop = {	type = peasants	size = 9.248	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 7.165	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = peasants	size = 51.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.244	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 7.165	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 6.244	culture = syriac_culture	religion = miaphysite }
 }
 baalbek = {
-	define_pop = {	type = clergy	size = 0.014	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 32.821	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = clergy	size = 0.014	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 28.226	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = tribesmen	size = 8.639	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 22.821	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 10.377	culture = levantine_culture	religion = shia }
-	define_pop = {	type = tribesmen	size = 28.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 29.821	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 4.755	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 9.821	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 16.755	culture = levantine_culture	religion = druzism }
 }
 deir_qamar = {
-	define_pop = {	type = clergy	size = 0.003	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = peasants	size = 5.924	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 7.736	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = peasants	size = 10.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = tribesmen	size = 10.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 5.586	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.003	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 6.104	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = tribesmen	size = 5.639	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 3.924	culture = levantine_culture	religion = shia }
+	define_pop = {	type = peasants	size = 7.736	culture = levantine_culture	religion = druzism }
 }
 sidon = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 2.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
+	define_pop = {	type = clergy	size = 0.015	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 24.494	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = tribesmen	size = 5.639	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
 	define_pop = {	type = clergy	size = 0.010	culture = levantine_culture	religion = shia }
 	define_pop = {	type = peasants	size = 37.274	culture = levantine_culture	religion = shia }
-	define_pop = {	type = peasants	size = 20.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = tribesmen	size = 15.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 5.132	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 14.424	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 5.132	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 14.424	culture = levantine_culture	religion = druzism }
 }
 tripoli_syria = {
-	define_pop = {	type = clergy	size = 0.015	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 2.750	culture = syrenikoi_greek_culture  	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 14.057	culture = levantine_culture	religion = shia } #alawite_culture
-	define_pop = {	type = peasants	size = 27.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = tribesmen	size = 25.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 5.196	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = clergy	size = 0.009	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 20.969	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = tribesmen	size = 5.639	culture = syriac_culture	religion = br_antiochian_orthodox } #maronite
+	define_pop = {	type = peasants	size = 18.177	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 11.057	culture = levantine_culture	religion = shia } #alawite_culture
+	define_pop = {	type = peasants	size = 5.196	culture = syriac_culture	religion = miaphysite }
 }
 lebanon_mountains = {
 }
@@ -34489,40 +34466,43 @@ damascus = {
 	define_pop = {	type = nobles	size = 0.020	culture = levantine_culture	religion = shia }
 	define_pop = {	type = clergy	size = 0.150	culture = levantine_culture	religion = shia }
 	define_pop = {	type = burghers	size = 2.347	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = burghers	size = 2.782	culture = syriac_culture	religion = br_antiochian_orthodox }
+	define_pop = {	type = burghers	size = 1.673	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 10.215	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = burghers	size = 0.335	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 8.969	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = burghers	size = 2.390	culture = mizrahi	religion = judaism }
-	define_pop = {	type = burghers	size = 2.390	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = peasants	size = 38.856	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 18.639	culture = syriac_culture	religion = br_antiochian_orthodox }
-	define_pop = {	type = slaves	size = 6.969	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = peasants	size = 5.781	culture = mizrahi	religion = judaism }
-	define_pop = {	type = slaves	size = 9.908	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 38.856	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 9.908	culture = levantine_culture	religion = druzism }
 	define_pop = {	type = peasants	size = 22.856	culture = levantine_culture	religion = shia }
 }
 burraq = {
 	define_pop = {	type = clergy	size = 0.014	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 24.079	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 7.010	culture = levantine_culture	religion = druzism }
-	define_pop = {	type = slaves	size = 2.822	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 18.079	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 5.010	culture = levantine_culture	religion = druzism }
+	define_pop = {	type = peasants	size = 5.179	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 2.822	culture = syriac_culture	religion = miaphysite }
 }
 jayrud = {
 	define_pop = {	type = clergy	size = 0.015	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 16.641	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 4.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.225	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 3.165	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 1.054	culture = syriac_culture	religion = miaphysite }
 }
 nabek = {
 	define_pop = {	type = peasants	size = 9.323	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = tribesmen	size = 5.639	culture = syriac_culture	religion = miaphysite }
-	define_pop = {	type = slaves	size = 1.852	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 5.311	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 1.593	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 3.751	culture = turkoman_culture	religion = shia }
 }
 qutayfah = {
 	define_pop = {	type = nobles	size = 0.009	culture = bedouin_culture	religion = sunni }
 	define_pop = {	type = clergy	size = 0.009	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = peasants	size = 22.001	culture = levantine_culture	religion = sunni }
+	define_pop = {	type = peasants	size = 18.001	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 4.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 2.374	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 3.547	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 1.182	culture = syriac_culture	religion = miaphysite }
 }
 antilebanon_mountains1 = {
 }
@@ -34533,7 +34513,7 @@ antilebanon_mountains3 = {
 karak = {
 	define_pop = {	type = clergy	size = 0.013	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 19.475	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 2.868	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 5.475	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = tribesmen	size = 5.751	culture = bedouin_culture	religion = sunni }
 }
 al_quwayrah = {
@@ -34543,7 +34523,7 @@ al_quwayrah = {
 amman = {
 	define_pop = {	type = clergy	size = 0.006	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 24.390	culture = levantine_culture	religion = sunni }
-	define_pop = {	type = slaves	size = 3.097	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 6.622	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = tribesmen	size = 5.751	culture = bedouin_culture	religion = sunni }
 }
 aqaba = {
@@ -34569,34 +34549,37 @@ sughar = {
 	define_pop = {	type = peasants	size = 6.773	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = tribesmen	size = 4.084	culture = bedouin_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.562	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 1.457	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 }
 tadmur = {
 	define_pop = {	type = nobles	size = 0.007	culture = bedouin_culture	religion = sunni }
 	define_pop = {	type = clergy	size = 0.007	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 7.261	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 2.089	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.937	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.468	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 arak = {
 	define_pop = {	type = clergy	size = 0.014	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 5.227	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.098	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.944	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 huwwarin = {
 	define_pop = {	type = clergy	size = 0.008	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 5.560	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 2.580	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.998	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 0.499	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 3.751	culture = bedouin_culture	religion = sunni }
 }
 qaryatayn = {
 	define_pop = {	type = peasants	size = 6.044	culture = levantine_culture	religion = sunni }
 	define_pop = {	type = peasants	size = 2.856	culture = levantine_culture	religion = shia }
-	define_pop = {	type = slaves	size = 1.266	culture = syriac_culture	religion = miaphysite }
+	define_pop = {	type = peasants	size = 0.458	culture = syriakos_culture	religion = br_antiochian_orthodox } #melkite
+	define_pop = {	type = peasants	size = 0.229	culture = syriac_culture	religion = miaphysite }
 	define_pop = {	type = tribesmen	size = 4.751	culture = bedouin_culture	religion = sunni }
 }
 cape_al_hikmah = {

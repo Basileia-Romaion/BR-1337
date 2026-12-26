@@ -221,10 +221,10 @@ REPLACE_OR_CREATE:SY3_f = {
 		if = {
 			limit = { 
 				NOT = { 
-					culture = culture:syrenikoi_greek_culture
+					culture = culture:syriakos_culture
 				} 
 			}
-			change_culture = culture:syrenikoi_greek_culture
+			change_culture = culture:syriakos_culture
 		}
 		if = {
 			limit = { 
