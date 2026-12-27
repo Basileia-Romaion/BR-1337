@@ -10709,8 +10709,8 @@ countries = {
 		include = "catholic_republic_no_coast"
 
 		government = {
-			type = republic
-			heir_selection = signoria_selection
+			type = monarchy #republic
+			heir_selection = cognatic_primogeniture #signoria_selection
 
 			ruler = mlo_azzone_i_visconti
 			consort = mlo_caterina_savoiavaud
@@ -10757,20 +10757,20 @@ countries = {
 				name_obizzo = 1
 			}
 
-			reforms = { dynastic_signoria_reform }
+			reforms = { autocracy } #dynastic_signoria_reform
 
 			centralization_vs_decentralization = 80
-			aristocracy_vs_plutocracy = -50
-			serfdom_vs_free_subjects = -40
-			traditionalist_vs_innovative = 20
-			spiritualist_vs_humanist = -25
-			mercantilism_vs_free_trade = -60
+			aristocracy_vs_plutocracy = 25
+			serfdom_vs_free_subjects = -0
+			traditionalist_vs_innovative = 25
+			spiritualist_vs_humanist = 25
+			mercantilism_vs_free_trade = 25
 			offensive_vs_defensive = 30
-			land_vs_naval = -10
-			quality_vs_quantity = -10
+			land_vs_naval = -75
+			quality_vs_quantity = -50
 			belligerent_vs_conciliatory = -30
-			capital_economy_vs_traditional_economy = -20
-			individualism_vs_communalism = -20
+			capital_economy_vs_traditional_economy = -25
+			individualism_vs_communalism = -25
 			outward_vs_inward = -20
 
 			privilege = {
@@ -10785,6 +10785,7 @@ countries = {
 
 				#Burgher Privileges
 				trade_monopolies
+				milanese_cloth_guilds_privileges
 
 				#Commoner Privileges
 			}
