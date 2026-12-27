@@ -240,6 +240,7 @@ diplomacy_manager = {
     dependency = { first = AQN second = VNT subject_type = vassal }
     dependency = { first = AQN second = RCC subject_type = vassal }
     dependency = { first = AQN second = ANG subject_type = vassal }
+    dependency = { first = AQN second = MRC subject_type = fiefdom }
     scripted_oneway = { first = AQN second = CAS type = guarantee }
 
     #Toulose
@@ -279,7 +280,6 @@ diplomacy_manager = {
 	dependency = { first = FLA second = NAM subject_type = vassal }
 	dependency = { first = ARS second = STP subject_type = vassal }
 	dependency = { first = ALE second = PRC subject_type = fiefdom }
-	dependency = { first = BOU second = MRC subject_type = fiefdom }
     dependency = { first = FCB second = FRT subject_type = vassal }
     dependency = { first = FCB second = MTB subject_type = vassal }
 	
