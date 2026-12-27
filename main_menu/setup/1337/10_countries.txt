@@ -11754,6 +11754,8 @@ countries = {
 			bage thoire
 			vienne
 			faucigny sallanches #Barony of 	Faucigny
+			villars
+			la_tour_du_pin
 		}
 
 		starting_technology_level = 3
@@ -15893,7 +15895,7 @@ countries = {
 			avallon
 			montcenis
 			aignay arnay beaune auxonne louhans
-			
+			gray dole poligny orgelet
 			langres grancey #D. de Langres
 		}
 
@@ -15967,8 +15969,8 @@ countries = {
 	#Franche-Comté (Vassal)
 	FCB = {
 		own_control_core = {
-			gray vesoul dole
-			pontarlier poligny orgelet ornans baume montbozon
+			vesoul
+			pontarlier ornans baume montbozon
 			# own_control_integrated, but culture accepted
 			luxeuil salins_les_bains
 		}
@@ -18707,8 +18709,7 @@ countries = {
 		own_control_core = {
 			grenoble gap briancon pragelato
 			romans la_mure saint_marceilin
-			mevouillon villars
-			la_tour_du_pin
+			mevouillon
 		}
 
 		starting_technology_level = 3
