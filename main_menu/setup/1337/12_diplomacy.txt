@@ -240,6 +240,7 @@ diplomacy_manager = {
     dependency = { first = AQN second = VNT subject_type = vassal }
     dependency = { first = AQN second = RCC subject_type = vassal }
     dependency = { first = AQN second = ANG subject_type = vassal }
+    dependency = { first = AQN second = MRC subject_type = fiefdom }
     scripted_oneway = { first = AQN second = CAS type = guarantee }
 
     #Toulose
@@ -279,7 +280,6 @@ diplomacy_manager = {
 	dependency = { first = FLA second = NAM subject_type = vassal }
 	dependency = { first = ARS second = STP subject_type = vassal }
 	dependency = { first = ALE second = PRC subject_type = fiefdom }
-	dependency = { first = BOU second = MRC subject_type = fiefdom }
     dependency = { first = FCB second = FRT subject_type = vassal }
     dependency = { first = FCB second = MTB subject_type = vassal }
 	
@@ -347,7 +347,9 @@ diplomacy_manager = {
 
 	#-------Iberia-------
     dependency = { first = GRA second = AD2 subject_type = taifa }
-    #dependency = { first = GRA second = MOR subject_type = tributary }
+    dependency = { first = GRA second = AD1 subject_type = taifa }
+    dependency = { first = GRA second = CAS subject_type = tributary }
+    dependency = { first = GRA second = POR subject_type = tributary }
 	
 	scripted_oneway = { first = ARA second = ANR type = guarantee }
     scripted_oneway = { first = ARA second = NAV type = guarantee }
@@ -360,14 +362,13 @@ diplomacy_manager = {
 	
     #dependency = { first = CAS second = LON subject_type = dominion }
 	dependency = { first = LON second = AD0 subject_type = tributary }
-    dependency = { first = ARA second = AD1 subject_type = tributary }
 	
 	#-------Maghreb-------
 	dependency = { first = KBO second = FZA subject_type = vassal }
 	dependency = { first = MOR second = TFL subject_type = vassal }
 	dependency = { first = TFL second = TAT subject_type = vassal }
 	dependency = { first = TUN second = GBS subject_type = vassal }
-	dependency = { first = TUN second = GFS subject_type = vassal }
+	dependency = { first = TUN second = GFS subject_type = familial_governor }
 	dependency = { first = TUN second = TGT subject_type = vassal }
 	dependency = { first = TUN second = TRP subject_type = vassal }
     dependency = { first = TUN second = S4C subject_type = march }
@@ -376,7 +377,7 @@ diplomacy_manager = {
     dependency = { first = TUN second = MZB subject_type = vassal }
     dependency = { first = TUN second = ZAB subject_type = vassal }
     dependency = { first = ZAB second = OGL subject_type = vassal }
-    dependency = { first = TUN second = BIJ subject_type = vassal }
+    dependency = { first = TUN second = BIJ subject_type = familial_governor }
     scripted_mutual = { first = GRA second = TUN type = alliance }
 
     #-------Germany-------
@@ -384,10 +385,14 @@ diplomacy_manager = {
     dependency = { first = LOT second = ERB subject_type = vassal }
     dependency = { first = AUG second = AGC subject_type = vassal }
     dependency = { first = BRE second = DIT subject_type = vassal }
-    dependency = { first = LAU second = RTB subject_type = vassal }
     dependency = { first = KMM second = NWG subject_type = fiefdom }
 
-    dependency = { first = SAX second = MAG subject_type = vassal }
+    dependency = { first = SAX second = RTB subject_type = vassal }
+    dependency = { first = SAX second = LAU subject_type = vassal }
+    dependency = { first = SAX second = HOY subject_type = vassal }
+    dependency = { first = SAX second = HSP subject_type = vassal }
+    dependency = { first = SAX second = OLD subject_type = vassal }
+    #dependency = { first = SAX second = MAG subject_type = vassal }
     dependency = { first = SAX second = HDH subject_type = vassal }
     dependency = { first = SAX second = GBH subject_type = vassal }
     dependency = { first = SAX second = NIE subject_type = vassal }
@@ -397,7 +402,7 @@ diplomacy_manager = {
     dependency = { first = SAX second = WGO subject_type = vassal }
     dependency = { first = SAX second = HBS subject_type = vassal }
 
-    scripted_mutual = { first = MEI second = HES type = alliance }
+    scripted_mutual = { first = MEI second = FKN type = alliance }
     scripted_oneway = { first = FLA second = HOL type = trade_access }
 
     #Swabia
@@ -421,21 +426,28 @@ diplomacy_manager = {
     dependency = { first = PAL second = WLD subject_type = vassal }
 
     dependency = { first = UBV second = GRF subject_type = vassal }
+    dependency = { first = UBV second = CRH subject_type = vassal }
+    dependency = { first = UBV second = TIR subject_type = vassal }
+    #dependency = { first = UBV second = FRE subject_type = vassal }
+    #dependency = { first = UBV second = PSS subject_type = vassal }
+    dependency = { first = UBV second = HAB subject_type = vassal }
+    dependency = { first = UBV second = STY subject_type = vassal }
 
-    dependency = { first = HAB second = CLI subject_type = vassal }
-    dependency = { first = HAB second = GOR subject_type = vassal }
-    dependency = { first = HAB second = ORT subject_type = vassal }
-    dependency = { first = HAB second = GRK subject_type = vassal }
+    dependency = { first = CRH second = CLI subject_type = vassal }
+    dependency = { first = CRH second = GOR subject_type = vassal }
+    dependency = { first = CRH second = ORT subject_type = vassal }
+    dependency = { first = CRH second = GRK subject_type = vassal }
 
     #Rhine
-    dependency = { first = HES second = ZIG subject_type = vassal }
-    dependency = { first = HES second = WDE subject_type = vassal }
-    dependency = { first = HES second = RDL subject_type = vassal }
-    dependency = { first = HES second = NID subject_type = vassal }
-    dependency = { first = HES second = WTG subject_type = vassal }
-    dependency = { first = HES second = FLK subject_type = vassal }
-    dependency = { first = HES second = BUD subject_type = vassal }
-    dependency = { first = HES second = HNA subject_type = vassal }
+    dependency = { first = FKN second = ZIG subject_type = vassal }
+    dependency = { first = FKN second = WDE subject_type = vassal }
+    dependency = { first = FKN second = RDL subject_type = vassal }
+    dependency = { first = FKN second = NID subject_type = vassal }
+    dependency = { first = FKN second = WTG subject_type = vassal }
+    dependency = { first = FKN second = FLK subject_type = vassal }
+    dependency = { first = FKN second = BUD subject_type = vassal }
+    dependency = { first = FKN second = HNA subject_type = vassal }
+    dependency = { first = FKN second = PAL subject_type = vassal }
 
     dependency = { first = NSA second = DIE subject_type = vassal }
     dependency = { first = NSA second = KTZ subject_type = vassal }
@@ -481,29 +493,19 @@ diplomacy_manager = {
     #------ERE/"Byzantium"-------- ###
     dependency = { first = BYZ second = HC0 subject_type = br_stavropegion_subject } # Mount Athos
 
-    dependency = { first = BYZ second = FEO subject_type = vassal } # Pronoïakon Ktéma
-    #dependency = { first = BYZ second = THE subject_type = vassal } # Pronoïakon Ktéma
-    #dependency = { first = BYZ second = HE1 subject_type = vassal } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = FEO subject_type = br_thema_subject } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = HE1 subject_type = br_thema_subject } # Pronoïakon Ktéma
     dependency = { first = BYZ second = S1Y subject_type = br_thema_subject } # Pronoïakon Ktéma
 
-    #dependency = { first = BYZ second = AN4 subject_type = vassal } # Pronoïakon Ktéma
     dependency = { first = BYZ second = A1G subject_type = br_naval_thema_subject } # Pronoïakon Ktéma
     dependency = { first = BYZ second = K1B subject_type = br_naval_thema_subject } # Pronoïakon Ktéma
-    #dependency = { first = BYZ second = ICO subject_type = vassal } # Thema
-    #dependency = { first = BYZ second = AON subject_type = vassal } # Thema
-    #dependency = { first = BYZ second = PAF subject_type = vassal } # Thema
-    #dependency = { first = BYZ second = AN10 subject_type = march } # Thema
-
-    #dependency = { first = BYZ second = AOI subject_type = march } # Thema
-    #dependency = { first = BYZ second = AN12 subject_type = vassal } # Kleisoura
-    #dependency = { first = BYZ second = TRE subject_type = march } # Thema
-    #dependency = { first = BYZ second = AN10 subject_type = march } # Kleisoura
-    #dependency = { first = BYZ second = AN3 subject_type = march } # Kleisoura
-    #dependency = { first = BYZ second = AN2 subject_type = march } # Kleisoura
-    #dependency = { first = BYZ second = AN8 subject_type = vassal } # Thema
-    #dependency = { first = BYZ second = AN9 subject_type = vassal } # Thema
-   
-    #dependency = { first = BYZ second = EPI subject_type = br_phorophoros_subject } # Autonomia
+    dependency = { first = BYZ second = AON subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = PAF subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AOI subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = TRE subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN10 subject_type = br_thema_subject } # Kleisoura
+    dependency = { first = BYZ second = AN8 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = EPI subject_type = br_thema_subject } # Autonomia
 
     dependency = { first = BYZ second = AN29 subject_type = br_thema_subject }
     dependency = { first = BYZ second = AN31 subject_type = br_thema_subject }
@@ -524,8 +526,7 @@ diplomacy_manager = {
     dependency = { first = HE1 second = MOE subject_type = vassal } # Pronoïakon Ktéma
     dependency = { first = HE1 second = ACH subject_type = vassal } # Pronoïakon Ktéma
     dependency = { first = BYZ second = B0R subject_type = vassal } # Pronoïakon Ktéma
-    dependency = { first = BYZ second = THS subject_type = vassal } # Pronoïakon Ktéma
-    #dependency = { first = EPI second = DYR subject_type = march } # Thema
+    dependency = { first = HE1 second = THS subject_type = vassal } # Pronoïakon Ktéma
 
     dependency = { first = TRE second = AN6 subject_type = vassal } # Thema
     dependency = { first = TRE second = P2N subject_type = vassal } # Thema
@@ -594,7 +595,7 @@ diplomacy_manager = {
 
     dependency = { first = ARM second = DER subject_type = vassal } #BR ADDED
 
-    dependency = { first = ARM second = MES subject_type = vassal } #BR ADDED
+    dependency = { first = DGE second = MES subject_type = tributary } #BR ADDED
     dependency = { first = MES second = AN17 subject_type = vassal }
     dependency = { first = MES second = AN20 subject_type = vassal }
     dependency = { first = MES second = AN21 subject_type = vassal }

@@ -34,6 +34,8 @@ REPLACE_OR_CREATE:venetian_quarter = {
 		local_marketplace_building_levels = 5
 		#Italian merchants settle in the new location
 		local_migration_attraction = 0.05
+		local_merchant_capacity = 5
+		local_merchant_power = 5
 	}
 	possible_production_methods = {
 		venetian_quarter_maintenance
@@ -78,6 +80,8 @@ REPLACE_OR_CREATE:galata = {
 		local_marketplace_building_levels = 5
 		#Italian merchants settle in the new location
 		local_migration_attraction = 0.05
+		local_merchant_capacity = 5
+		local_merchant_power = 5
 	}
 	possible_production_methods = {
 		galata_maintenance

@@ -1143,27 +1143,36 @@ br_country_startup.7 = {
 	#West HRE
 		c:FRA ?= {
 			every_owned_location = {
-                if = {
-                    limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 1
-                }
-            }
+				limit = {
+					OR = {
+                		raw_material = goods:millet
+						raw_material = goods:wheat
+					}
+				}
+				change_max_raw_material_workers = 1
+			}
 		}
 		c:AQN ?= {
 			every_owned_location = {
-                if = {
-                    limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 1
-                }
-            }
+				limit = {
+					OR = {
+                		raw_material = goods:fruit
+						raw_material = goods:wheat
+					}
+				}
+				change_max_raw_material_workers = 1
+			}
 		}
 		c:FLA ?= {
 			every_owned_location = {
-                if = {
-                    limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 1
-                }
-            }
+				limit = {
+					OR = {
+                		raw_material = goods:wool
+						raw_material = goods:wheat
+					}
+				}
+				change_max_raw_material_workers = 1
+			}
 		}
 		c:LOT ?= {
 			every_owned_location = {
@@ -1171,16 +1180,11 @@ br_country_startup.7 = {
 					OR = {
                 		raw_material = goods:iron
 						raw_material = goods:wheat
+						raw_material = goods:millet
 					}
 				}
-				change_max_raw_material_workers = 2
+				change_max_raw_material_workers = 1
 			}
-			every_owned_location = {
-                if = {
-                    limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 1
-                }
-            }
 		}
 
 	#North Europe
@@ -1193,10 +1197,12 @@ br_country_startup.7 = {
 				change_max_raw_material_workers = 3
 			}
 			every_owned_location = {
-				OR = {
-					raw_material = goods:lumber
-                	raw_material = goods:iron
-					raw_material = goods:wheat
+				limit = {
+					OR = {
+						raw_material = goods:lumber
+						raw_material = goods:iron
+						raw_material = goods:wheat
+					}
 				}
 				change_max_raw_material_workers = 1
 			}
@@ -1212,9 +1218,11 @@ br_country_startup.7 = {
 		}
 		c:SWE ?= {
 			every_owned_location = {
-				OR = {
-					raw_material = goods:lumber
-                	raw_material = goods:iron
+				limit = {
+					OR = {
+						raw_material = goods:lumber
+						raw_material = goods:iron
+					}
 				}
 				change_max_raw_material_workers = 1
 			}
@@ -1226,12 +1234,12 @@ br_country_startup.7 = {
 				limit = {
 					raw_material = goods:wheat
 				}
-				change_max_raw_material_workers = 3
+				change_max_raw_material_workers = 2
 			}
 			every_owned_location = {
                 if = {
                     limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 2
+                    change_max_raw_material_workers = 1
                 }
             }
 			location:milano = {
@@ -1248,12 +1256,6 @@ br_country_startup.7 = {
 			}
 		}
 		c:VEN ?= {
-			every_owned_location = {
-				limit = {
-					raw_material = goods:fruit
-				}
-				change_max_raw_material_workers = 1
-			}
 			every_owned_location = {
                 if = {
                     limit = { is_full_expanded_rgo = no }
@@ -1277,7 +1279,7 @@ br_country_startup.7 = {
 			every_owned_location = {
                 if = {
                     limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 2
+                    change_max_raw_material_workers = 1
                 }
             }
 			location:florence = {
@@ -1319,12 +1321,6 @@ br_country_startup.7 = {
 				}
 				change_max_raw_material_workers = 2
 			}
-			every_owned_location = {
-                if = {
-                    limit = { is_full_expanded_rgo = no }
-                    change_max_raw_material_workers = 1
-                }
-            }
 		}
 		c:NAP ?= {
 			every_owned_location = {
@@ -1334,7 +1330,7 @@ br_country_startup.7 = {
 						raw_material = goods:wheat
 					}
 				}
-				change_max_raw_material_workers = 2
+				change_max_raw_material_workers = 1
 			}
 		}
 		c:S4C ?= {
@@ -1345,7 +1341,7 @@ br_country_startup.7 = {
 						raw_material = goods:wheat
 					}
 				}
-				change_max_raw_material_workers = 2
+				change_max_raw_material_workers = 1
 			}
 			every_owned_location = {
 				limit = {
@@ -1403,7 +1399,7 @@ br_country_startup.7 = {
 				limit = {
 					raw_material = goods:wheat
 				}
-				change_max_raw_material_workers = 2
+				change_max_raw_material_workers = 1
 			}
 		}
 		c:LIT ?= {
@@ -1414,21 +1410,15 @@ br_country_startup.7 = {
 				change_max_raw_material_workers = 1
 			}
 		}
-		c:LBV ?= {
+		c:UBV ?= {
+			change_tag_cosmetic = { tag = BAV }
+			#change_country_color = map_austrian
 			every_owned_location = {
 				limit = {
 					OR = {
-                		raw_material = goods:iron
-						raw_material = goods:lumber
+                		raw_material = goods:wheat
+						raw_material = goods:millet
 					}
-				}
-				change_max_raw_material_workers = 3
-			}
-		}
-		c:UBV ?= {
-			every_owned_location = {
-				limit = {
-					raw_material = goods:wheat
 				}
 				change_max_raw_material_workers = 1
 			}
@@ -1453,14 +1443,11 @@ br_country_startup.7 = {
 			}
 		}
 		c:HAB ?= {
-			change_tag_cosmetic = { tag = CRH }
-			change_country_color = map_austrian
+			#change_tag_cosmetic = { tag = CRH }
+			#change_country_color = map_austrian
 			every_owned_location = {
 				limit = {
-					OR = {
-                		raw_material = goods:lead
-						raw_material = goods:lumber
-					}
+					raw_material = goods:wheat
 				}
 				change_max_raw_material_workers = 2
 			}
@@ -1516,9 +1503,12 @@ br_country_startup.7 = {
 		c:BYZ ?= {
 			every_owned_location = {
 				limit = {
-					raw_material = goods:wheat
+					OR = {
+						raw_material = goods:wheat
+						raw_material = goods:fruit
+					}
 				}
-				change_max_raw_material_workers = 1
+				change_max_raw_material_workers = 2
 			}
 			every_owned_location = {
 				limit = {
@@ -1565,13 +1555,8 @@ br_country_startup.7 = {
 			#add_discriminated_culture = culture:arvanite
 			every_owned_location = {
 				limit = {
-					raw_material = goods:gems
-				}
-				change_max_raw_material_workers = 4
-			}
-			every_owned_location = {
-				limit = {
 					OR = {
+						raw_material = goods:gems
                 		raw_material = goods:fruit
 						raw_material = goods:lumber
 					}
@@ -1592,7 +1577,7 @@ br_country_startup.7 = {
 				limit = {
 					raw_material = goods:iron
 				}
-				change_max_raw_material_workers = 4
+				change_max_raw_material_workers = 2
 			}
 			every_owned_location = {
 				change_prosperity = prosperity_mild_penalty
