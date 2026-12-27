@@ -347,7 +347,9 @@ diplomacy_manager = {
 
 	#-------Iberia-------
     dependency = { first = GRA second = AD2 subject_type = taifa }
-    #dependency = { first = GRA second = MOR subject_type = tributary }
+    dependency = { first = GRA second = AD1 subject_type = taifa }
+    dependency = { first = GRA second = CAS subject_type = tributary }
+    dependency = { first = GRA second = POR subject_type = tributary }
 	
 	scripted_oneway = { first = ARA second = ANR type = guarantee }
     scripted_oneway = { first = ARA second = NAV type = guarantee }
@@ -360,14 +362,13 @@ diplomacy_manager = {
 	
     #dependency = { first = CAS second = LON subject_type = dominion }
 	dependency = { first = LON second = AD0 subject_type = tributary }
-    dependency = { first = ARA second = AD1 subject_type = tributary }
 	
 	#-------Maghreb-------
 	dependency = { first = KBO second = FZA subject_type = vassal }
 	dependency = { first = MOR second = TFL subject_type = vassal }
 	dependency = { first = TFL second = TAT subject_type = vassal }
 	dependency = { first = TUN second = GBS subject_type = vassal }
-	dependency = { first = TUN second = GFS subject_type = vassal }
+	dependency = { first = TUN second = GFS subject_type = familial_governor }
 	dependency = { first = TUN second = TGT subject_type = vassal }
 	dependency = { first = TUN second = TRP subject_type = vassal }
     dependency = { first = TUN second = S4C subject_type = march }

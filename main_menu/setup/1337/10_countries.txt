@@ -14735,15 +14735,15 @@ countries = {
 			cervera balaguer flix lleida montblanc tarragona tarrega tortosa villafranca_del_penedes
 			seu_durgell agramunt cardona talarn
 			huesca ainsa almudevar anso barbastro benabarre ejea_de_los_caballeros fraga jaca monzon sarinena sos
+			tudela
+		}
+		our_cores_conquered_by_others = {
+			pina_de_ebro
 			zuera
 			caspe
-			tudela
-			pina_de_ebro
 			peniscola
 			alcaniz valderrobres
 			belchite carinena calatayud tarazona
-		}
-		our_cores_conquered_by_others = {
 			puigcerda prades montpellier perpignan
 			vielha
 			zaragoza ariza daroca
@@ -15295,7 +15295,7 @@ countries = {
 			malaga antequera velez_malaga
 			#BR edit
 			adrada oropesa #Avila las_navas
-			cuenca alarcon belmonte beteta canete huete iniesta jorquera molina_de_aragon moya pareja san_clemente requena torralba
+			cuenca alarcon belmonte beteta canete huete iniesta jorquera moya pareja san_clemente requena torralba
 			madrid alcala_de_henares brihuega buitrago_de_lozoya cobeta colmenar el_escorial guadalajara maqueda siguenza zorita
 			ciudad_real alcaraz almaden almodovar_del_campo calatrava lezuza malagon manzanares puertollano alhambra_location montiel villapalacios villarobledo
 			toledo alcazar_de_san_juan chinchon consuegra guadalupe illescas los_yebenes navalucillos ocana puebla_de_montalban puente_arzobispo talavera_de_la_reina tomelloso ucles
@@ -15318,8 +15318,6 @@ countries = {
 			coimbra besteiros castelo_branco covilha esgueira idanha proenca_nova sabugal #guarda seia
 			alcacer_do_sal alcobaca chao_de_couce figueira leiria santarem setubal tomar torres_novas
 			lisbon torres_vedras
-			daroca
-			teruel alfambra mora_de_rubielos castellon_de_la_plana
 			
 			#Africa
 			tangier ceuta
@@ -58199,8 +58197,6 @@ countries = {
 	AD1 = { #BR addition
 		own_control_core = {
 			zaragoza
-		}
-		our_cores_conquered_by_others = {
 			belchite carinena calatayud tarazona
 			peniscola
 			alcaniz valderrobres
@@ -58210,6 +58206,8 @@ countries = {
 			zuera
 			caspe
 			pina_de_ebro
+			medinaceli almazan berlanga 
+			molina_de_aragon
 		}
 		
 		starting_technology_level = 3
@@ -58225,7 +58223,7 @@ countries = {
 			heir_selection = oligarchic_elective
 			ruler = random
 			privilege = {
-				br_protected_subject_faith_privilege
+				#br_protected_subject_faith_privilege
 			}
 			laws = {
 				sharia_law = maliki_policy
@@ -58235,7 +58233,7 @@ countries = {
 		court_language = maghrebi_dialect
 		religious_school = maliki_school
 		
-		country_rank = rank_county
+		country_rank = rank_duchy
 		capital = zaragoza
 		
 		accepted_cultures = {
