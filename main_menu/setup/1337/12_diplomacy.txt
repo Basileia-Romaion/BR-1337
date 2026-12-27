@@ -377,7 +377,7 @@ diplomacy_manager = {
     dependency = { first = TUN second = MZB subject_type = vassal }
     dependency = { first = TUN second = ZAB subject_type = vassal }
     dependency = { first = ZAB second = OGL subject_type = vassal }
-    dependency = { first = TUN second = BIJ subject_type = vassal }
+    dependency = { first = TUN second = BIJ subject_type = familial_governor }
     scripted_mutual = { first = GRA second = TUN type = alliance }
 
     #-------Germany-------
