@@ -1,4 +1,4 @@
-namespace = br_adu_events
+﻿namespace = br_adu_events
 
 br_adu_events.1 = {
 	type = country_event
@@ -25,10 +25,10 @@ br_adu_events.1 = {
 		name = br_adu_events.1.a
 
 		add_country_modifier = {
-				modifier = br_levy_size_adu
-				years = 15
-				mode = add_and_extend
-			}
+			modifier = br_levy_size_adu
+			years = 15
+			mode = add_and_extend
+		}
 
 	}
 }

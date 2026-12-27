@@ -1,0 +1,436 @@
+﻿
+
+##############################-Edited Base Game Religion Advances-##############################
+
+###BUL
+REPLACE_OR_CREATE:bulgarian_orthodox_patriarchate = {
+	age = age_1_traditions
+	icon = patriarchate_of_lithuania
+	potential = {
+		OR = {
+			culture = culture:bulgarian
+			culture = culture:boulgaroi
+			culture = { merged_culture_group_contains_culture = culture:bulgarian }
+		}
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	tolerance_own = 1
+	requires = legalism_advance
+}
+
+REPLACE_OR_CREATE:reformation_of_the_bulgarian_patriarchate = {
+	age = age_2_renaissance
+	icon = the_rebirth_of_the_patriarchate
+	potential = {
+		OR = {
+			culture = culture:bulgarian
+			culture = culture:boulgaroi
+			culture = { merged_culture_group_contains_culture = culture:bulgarian }
+		}
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	maximum_religious_influence = 20
+	monthly_religious_influence = 0.15
+	requires = renaissance_thought
+}
+###LIT
+REPLACE_OR_CREATE:patriarchate_of_lithuania = {
+	age = age_4_reformation
+	icon = patriarchate_of_lithuania
+	potential = {
+		has_or_had_tag = LIT
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	allow = {
+		modifier:country_has_patriarchs = yes
+	}
+	requires = reformation_subject_opinions_advance
+	create_autocephalous_patriarchate_cost_modifier = -0.33
+	tolerance_own = 1
+	allow_children = no
+}
+###ZTA
+REPLACE_OR_CREATE:zta_the_vladika_sovereignty = {
+	age = age_4_reformation
+	icon = crown_power_advance_renaissance
+
+	potential = {
+		has_or_had_tag = ZTA
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+    clergy_estate_satisfaction_recovery = 0.001
+	monthly_devotion = 0.1
+	monthly_legitimacy = 0.1
+	monthly_republican_tradition = 0.1
+	requires = confessionalism_advance
+}
+#GEO
+REPLACE_OR_CREATE:geo_legacy_of_saint_nino = {
+	age = age_3_discovery
+	icon = geo_legacy_of_saint_nino
+	potential = {
+		OR = {
+			culture = culture:georgian_culture
+			culture = { merged_culture_group_contains_culture = culture:georgian_culture }
+		}
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_georgian_orthodox
+		}
+	}
+	requires = government_size_discovery
+	tolerance_own = 1
+}
+#RMN
+REPLACE_OR_CREATE:rmn_cartea_romaneasca_de_invetatura = {
+	age = age_4_reformation
+	icon = legalism_advance
+
+	potential = {
+		has_or_had_tag = RMN
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	global_crown_estate_power = 0.1
+	legislative_efficiency = 0.10
+	requires = crown_power_advance_reformation
+}
+
+############################
+# Orthodoxy
+############################
+REPLACE_OR_CREATE:the_pentarchy = {
+	age = age_1_traditions
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			#religion = religion:br_georgian_orthodox
+			#religion = religion:br_slavic_orthodox
+		}
+	}
+	allow = {
+		country_doctrine_position = { doctrine = authority_doctrine position = conciliar_position }
+	}
+	monthly_prestige = 0.1
+	requires = scriptorium_advance
+}
+
+#REPLACE_OR_CREATE:imperial_creed = {
+	#age = age_1_traditions
+	#potential = {
+		#OR = {
+			#religion = religion:orthodox
+			#religion = religion:br_antiochian_orthodox
+			#religion = religion:br_georgian_orthodox
+			#religion = religion:br_slavic_orthodox
+		#}
+	#}
+	#monthly_legitimacy = 0.1
+	#monthly_republican_tradition = 0.1
+	#monthly_devotion = 0.1
+	#monthly_horde_unity = 0.1
+	#monthly_tribal_cohesion = 0.1
+	#requires = the_pentarchy
+#}
+
+#REPLACE_OR_CREATE:filioque_issue = {
+	#age = age_1_traditions
+	#potential = {
+		#OR = {
+			#religion = religion:orthodox
+			#religion = religion:br_antiochian_orthodox
+			#religion = religion:br_georgian_orthodox
+			#religion = religion:br_slavic_orthodox
+		#}
+	#}
+	#tolerance_own = 1
+	#requires = the_pentarchy
+#}
+
+#REPLACE_OR_CREATE:septuagint = {
+	#age = age_1_traditions
+	#potential = {
+		#OR = {
+			#religion = religion:orthodox
+			#religion = religion:br_antiochian_orthodox
+			#religion = religion:br_georgian_orthodox
+			#religion = religion:br_slavic_orthodox
+		#}
+	#}
+	#cultural_influence_modifier = 0.1
+	#requires = imperial_creed
+#}
+
+#REPLACE_OR_CREATE:anagignoskomena = {
+	#age = age_1_traditions
+	#potential = {
+		#OR = {
+			#religion = religion:orthodox
+			#religion = religion:br_antiochian_orthodox
+			#religion = religion:br_georgian_orthodox
+			#religion = religion:br_slavic_orthodox
+		#}
+	#}
+	#global_clergy_max_literacy = 10
+	#requires = septuagint
+#}
+
+REPLACE_OR_CREATE:religious_icon_power_advance = {
+	age = age_2_renaissance
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	religious_icon_power_modifier = 0.10
+	requires = renaissance_urbanisation
+}
+
+REPLACE_OR_CREATE:church_guidance = {
+	age = age_2_renaissance
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	clergy_estate_target_satisfaction = medium_permanent_target_satisfaction
+	requires = global_clergy_max_literacy_advance
+}
+
+REPLACE_OR_CREATE:unchanging_tradition = {
+	age = age_2_renaissance
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	stability_investment = tiny_stability_investment
+	requires = church_guidance
+}
+
+REPLACE_OR_CREATE:physical_body_of_christ = {
+	age = age_3_discovery
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	monthly_rebel_growth = -0.0005
+	requires = spy_construction_discovery
+}
+
+REPLACE_OR_CREATE:sight_veneration = {
+	age = age_3_discovery
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	pop_join_rebel_threshold = -0.05
+	requires = print_culture
+}
+
+REPLACE_OR_CREATE:theotokos = {
+	age = age_3_discovery
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+			religion = religion:miaphysite
+		}
+	}
+	global_population_births = 0.0002
+	requires = artists_advance_discovery
+}
+
+REPLACE_OR_CREATE:heavenly_architecture = {
+	age = age_3_discovery
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	global_build_buildings_efficiency = 0.1
+	requires = sight_veneration
+}
+
+REPLACE_OR_CREATE:iconostasis = {
+	age = age_3_discovery
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	hire_artist_cost_modifier = -0.025
+	requires = heavenly_architecture
+}
+
+REPLACE_OR_CREATE:paschal_cycle = {
+	age = age_4_reformation
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	global_devastation_recovery = 0.0025
+	requires = julian_calendar
+}
+
+REPLACE_OR_CREATE:oktoechos = {
+	age = age_4_reformation
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	artist_salary_modifier = -0.05
+	requires = leader_recruit_cost_advance
+}
+
+REPLACE_OR_CREATE:prestigious_monasticism = {
+	age = age_4_reformation
+	
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	allow = {
+		modifier:can_have_monasteries = yes
+	}
+	orthodox_monastery_building_cost_modifier = -0.1
+	requires = reformation_subject_opinions_advance
+	allow_children = no
+}
+
+REPLACE_OR_CREATE:christianization_of_the_slavs = {
+	age = age_5_absolutism
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	global_pop_conversion_speed_modifier = 0.1
+	requires = legacy_of_saint_andrew
+}
+
+REPLACE_OR_CREATE:cyril_and_methodius = {
+	age = age_5_absolutism
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	cultural_influence_modifier = 0.1
+	requires = christianization_of_the_slavs
+}
+
+REPLACE_OR_CREATE:interaction_between_church_and_state = {
+	age = age_5_absolutism
+	icon = byz_reaffirm_synod_powers
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	monthly_legitimacy = 0.1
+	monthly_republican_tradition = 0.1
+	monthly_devotion = 0.1
+	monthly_horde_unity = 0.1
+	monthly_tribal_cohesion = 0.1
+	requires = national_sovereignty
+}
+
+REPLACE_OR_CREATE:outwards_expansion = {
+	age = age_6_revolutions
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	monthly_war_exhaustion = -0.05
+	requires = supply_depot_advance_age_6_revolutions
+}
+
+REPLACE_OR_CREATE:justified_holy_wars = {
+	age = age_6_revolutions
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	casus_belli_creation_speed_modifier = 0.25
+	requires = public_punishments
+}
+
+REPLACE_OR_CREATE:resistance_to_the_infidels = {
+	age = age_6_revolutions
+	potential = {
+		OR = {
+			religion = religion:orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+			religion = religion:br_slavic_orthodox
+		}
+	}
+	tolerance_heathen = 1
+	requires = crown_power_advance_revolutions
+}

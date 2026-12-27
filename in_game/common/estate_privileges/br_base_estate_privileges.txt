@@ -378,3 +378,10 @@ REPLACE_OR_CREATE:vlastele_krayishnik = {
 		global_defensive = 0.15
 	}
 }
+
+#Irish
+TRY_INJECT:coign_and_livery_privilege = {
+	country_modifier = {
+		allow_dun_fort = yes
+	}
+}

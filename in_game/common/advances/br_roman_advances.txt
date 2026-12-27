@@ -782,7 +782,7 @@ br_syrenikoi_eastern_gateway = {
 	age = age_1_traditions
 	icon = byz_crossroads_of_continents
 	potential = {
-		culture = culture:syrenikoi_greek_culture
+		culture = culture:syriakos_culture
 	}
 	requires = trade_advance_age_of_trad
 	trade_land_efficiency = 0.1
@@ -795,7 +795,7 @@ br_syria_eastern_shield_advance = {
 	potential = {
 		OR = {
 			owns = location:antioch
-			culture = culture:syrenikoi_greek_culture
+			culture = culture:syriakos_culture
 		}
 	}
 	requires = feudalism_advance

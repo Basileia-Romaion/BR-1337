@@ -118,11 +118,9 @@ br_siderokausia_rights = {
     }
 	location_modifier = {
 		local_goods_gold_output_modifier = 0.1
-        local_market_access = 0.05
-		local_max_rgo_size_modifier = 0.25
-
+        local_market_access = 0.1
+		local_max_rgo_size_modifier = 0.5
 		local_peasant_enfranchisment = -0.1
-		local_production_efficiency = town_right_efficiency_penalty
 		#goods_gold_impacts_inflation
 	}
 	color = hsv { 0.38 0.30 0.46 }

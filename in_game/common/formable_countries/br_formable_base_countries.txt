@@ -1,4 +1,5 @@
 ﻿REPLACE_OR_CREATE:HRE_f = {
+	content_age = age_1_traditions
 	level = 4
 	required_locations_fraction = 0.75
 	rule = plausible
@@ -65,7 +66,8 @@
 	}
 }
 
-REPLACE_OR_CREATE:HRE_f_french = { #relaxed requirements for these tags does not force complete consolidation 
+REPLACE_OR_CREATE:HRE_f_french = { #relaxed requirements for these tags does not force complete consolidation
+	content_age = age_1_traditions
 	level = 4
 	required_locations_fraction = 0.35
 	rule = historical
@@ -146,6 +148,7 @@ REPLACE_OR_CREATE:HRE_f_french = { #relaxed requirements for these tags does not
 }
 
 REPLACE_OR_CREATE:ADU_f_GRA = { #relaxed requirement so I can tag switch during startup
+content_age = age_1_traditions
 	level = 3
 	required_locations_fraction = 0.3
 	rule = historical
@@ -172,6 +175,7 @@ REPLACE_OR_CREATE:ADU_f_GRA = { #relaxed requirement so I can tag switch during 
 
 
 REPLACE_OR_CREATE:NSE_f = {
+	content_age = age_1_traditions
 	level = 4
 	required_locations_fraction = 0.5
 	rule = historical
@@ -222,6 +226,7 @@ REPLACE_OR_CREATE:NSE_f = {
 }
 
 REPLACE_OR_CREATE:GBR_f = {
+	content_age = age_1_traditions
 	level = 3
 	required_locations_fraction = 0.75
 
@@ -307,50 +312,51 @@ REPLACE_OR_CREATE:GBR_f = {
 	}
 }
 
-REPLACE_OR_CREATE:BAV_f = { 
-	level = 2
-	required_locations_fraction = 0.75
-	rule = historical
+#REPLACE_OR_CREATE:BAV_f = {
+	#content_age = age_1_traditions
+	#level = 2
+	#required_locations_fraction = 0.75
+	#rule = historical
 
-	potential = {
-		culture = culture:danube_bavarian
-	}
+	#potential = {
+		#culture = culture:danube_bavarian
+	#}
 
-	allow = {
-		NOT = {
-			has_estate_privilege = estate_privilege:bavarian_share_of_land
-		}
-		owns = location:munich
-		OR = {
-			has_or_had_tag = UBV
-			NOT = { country_exists = c:UBV }
-		}
-		OR = {
-			has_or_had_tag = LBV
-			NOT = { country_exists = c:LBV }
-		}
-	}
-	
-	name = BAV
-	flag = BAV
-	adjective = BAV_ADJ
-	tag = BAV
-	color = map_BAV
-	
-	areas = {
-		bavaria_area
-	}
-	locations = {
-		braunau
-		ried
-		scharding
-	}
-	form_effect = {
-	}
-}
+	#allow = {
+		#NOT = {
+			#has_estate_privilege = estate_privilege:bavarian_share_of_land
+		#}
+		#owns = location:munich
+		#OR = {
+			#has_or_had_tag = UBV
+			#NOT = { country_exists = c:UBV }
+		#}
+		#OR = {
+			#has_or_had_tag = LBV
+			#NOT = { country_exists = c:LBV }
+		#}
+	#}
+
+	#name = BAV
+	#flag = BAV
+	#adjective = BAV_ADJ
+	#tag = BAV
+	#color = map_BAV
+
+	#areas = {
+		#bavaria_area
+	#}
+	#locations = {
+		#braunau
+		#ried
+		#scharding
+	#}
+	#form_effect = {
+	#}
+#}
 
 REPLACE_OR_CREATE:HAB_f = { 
-
+	content_age = age_1_traditions
 	level = 2
 	required_locations_fraction = 0.85 #0.6
 	rule = historical
@@ -389,6 +395,7 @@ REPLACE_OR_CREATE:HAB_f = {
 }
 
 REPLACE_OR_CREATE:WAL_f = {
+	content_age = age_1_traditions
 	level = 2
 	required_locations_fraction = 0.75
 	rule = historical
@@ -417,6 +424,7 @@ REPLACE_OR_CREATE:WAL_f = {
 }
 
 REPLACE_OR_CREATE:TUR_f = {
+	content_age = age_1_traditions
 	level = 3 #was 4, moved to 3 so they can form persia
 	rule = historical
 

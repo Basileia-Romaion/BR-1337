@@ -306,22 +306,20 @@ br_soldier_farmers = { #thema estates
 			has_building = building_type:br_foederati_grant
 		}
 		OR = {
-			vegetation = grasslands
-			vegetation = farmland
-			vegetation = sparse
-		}
-		#OR = {
-			#raw_material = goods:wheat
-			#raw_material = goods:maize
-			#raw_material = goods:rice
-			#raw_material = goods:millet
+			vegetation ?= vegetation:grasslands
+			vegetation ?= vegetation:farmland
+			vegetation ?= vegetation:sparse
+			raw_material = goods:wheat
+			raw_material = goods:maize
+			raw_material = goods:rice
+			raw_material = goods:millet
 			#raw_material = goods:legumes
 			#raw_material = goods:potato
 			#raw_material = goods:livestock
-			#raw_material = goods:olives
-			#raw_material = goods:fruit
+			raw_material = goods:olives
+			raw_material = goods:fruit
 			#raw_material = goods:wool
-		#}
+		}
 	}
 
 	allow_wrong_startup = yes
@@ -390,9 +388,19 @@ br_pronoia_estate = { #pronoia estates
 			has_building = building_type:br_stratiotikon_thema_estate
 		}
 		OR = {
-			vegetation = grasslands
-			vegetation = farmland
-			vegetation = sparse
+			vegetation ?= vegetation:grasslands
+			vegetation ?= vegetation:farmland
+			vegetation ?= vegetation:sparse
+			raw_material = goods:wheat
+			raw_material = goods:maize
+			raw_material = goods:rice
+			raw_material = goods:millet
+			#raw_material = goods:legumes
+			#raw_material = goods:potato
+			#raw_material = goods:livestock
+			raw_material = goods:olives
+			raw_material = goods:fruit
+			#raw_material = goods:wool
 		}
 	}
 
@@ -939,9 +947,19 @@ br_kekhrismene_pronoia = { #pronoia estates
 			has_building = building_type:br_stratiotikon_thema_estate
 		}
 		OR = {
-			vegetation = grasslands
-			vegetation = farmland
-			vegetation = sparse
+			vegetation ?= vegetation:grasslands
+			vegetation ?= vegetation:farmland
+			vegetation ?= vegetation:sparse
+			raw_material = goods:wheat
+			raw_material = goods:maize
+			raw_material = goods:rice
+			raw_material = goods:millet
+			#raw_material = goods:legumes
+			#raw_material = goods:potato
+			#raw_material = goods:livestock
+			raw_material = goods:olives
+			raw_material = goods:fruit
+			#raw_material = goods:wool
 		}
 	}
 

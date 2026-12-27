@@ -71,10 +71,14 @@ br_hre_events.2 = { #Initiale event
 			factor = 90
 		}
 		declare_war_with_cb = {
-			target = c:GRA
+			target ?= c:GRA
 			type = casus_belli:cb_iberian_crusade
     	}
-		c:GRA = {
+		declare_war_with_cb = {
+			target ?= c:ADU
+			type = casus_belli:cb_iberian_crusade
+    	}
+		c:GRA ?= {
 			random_current_war = {
 				limit = {
 					attacker_leader = root
@@ -83,42 +87,51 @@ br_hre_events.2 = { #Initiale event
 				save_scope_as = iberian_crusade_war
 			}
 		}
-		c:POR = {
+		c:ADU ?= {
+			random_current_war = {
+				limit = {
+					attacker_leader = root
+					defender_leader = c:ADU
+				}
+				save_scope_as = iberian_crusade_war
+			}
+		}
+		c:POR ?= {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:LON = {
+		c:LON ?= {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:CAS = {
+		c:CAS ?= {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:NAV = {
+		c:NAV ?= {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:ARA = {
+		c:ARA ?= {
 			join_war_as_attacker = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:AD0 = {
+		c:AD0 ?= {
 			join_war_as_defender = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:AD1 = {
+		c:AD1 ?= {
 			join_war_as_defender = {
 				war = scope:iberian_crusade_war
 			}
 		}
-		c:AD2 = {
+		c:AD2 ?= {
 			join_war_as_defender = {
 				war = scope:iberian_crusade_war
 			}
@@ -147,7 +160,7 @@ br_hre_events.2 = { #Initiale event
 			target = c:FRA
 			type = casus_belli:cb_war_against_electors
 		}
-		c:FRA = {
+		c:FRA ?= {
 			random_current_war = {
 				limit = {
 					attacker_leader = root
@@ -156,32 +169,32 @@ br_hre_events.2 = { #Initiale event
 				save_scope_as = war_against_electors
 			}
 		}
-		c:AQN = {
+		c:AQN ?= {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-		c:BUR = {
+		c:BUR ?= {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-		c:PRO = {
+		c:PRO ?= {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-		c:MLO = {
+		c:MLO ?= {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-		c:UBV = {
+		c:UBV ?= {
 			join_war_as_defender = {
 				war = scope:war_against_electors
 			}
 		}
-		c:LOT = {
+		c:LOT ?= {
 			add_country_modifier = {
 				modifier = br_disloyal_army_hre
 				years = 5

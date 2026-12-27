@@ -1,0 +1,55 @@
+﻿br_switch_to_orthodox_decision = {
+	content_age = age_1_traditions
+	decision_category = government_decisions
+	hide_repeatable_tag = yes
+
+	potential = {
+		OR = {
+			religion = religion:br_slavic_orthodox
+			religion = religion:br_antiochian_orthodox
+			religion = religion:br_georgian_orthodox
+		}
+	}
+
+	allow = {
+		is_ai = no
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	illustration_scope = {
+		event_illustration_poptype_effect = { foreground = pop_type:peasants background = pop_type:burghers }
+	}
+
+	option = {
+		name = br_switch_to_orthodox_decision.a
+		effect = {
+			change_religion = religion:orthodox
+			every_owned_location = {
+				every_pop = {
+					limit = {
+						OR = {
+							religion = religion:br_slavic_orthodox
+							religion = religion:br_antiochian_orthodox
+							religion = religion:br_georgian_orthodox
+						}
+					}
+					change_pop_religion = religion:orthodox
+				}
+			}
+		}
+	}
+
+	option = {
+		name = br_switch_to_orthodox_decision.b
+		effect = {
+
+		}
+	}
+}

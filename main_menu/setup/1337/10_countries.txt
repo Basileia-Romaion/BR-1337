@@ -130,6 +130,7 @@ countries = {
 			laws = {
 				marriage_law = monogamous_marriage
 				heir_religion_law = heir_same_religion
+				#patron_saint_law = patron_saint_eric
 			}
 
 			reforms = {
@@ -182,7 +183,7 @@ countries = {
 			modifier = "br_levy_size_modifier"
 			start_date = 1333.1.1
 			date = 1525.1.1
-			size = 0.33
+			size = 0.35
 		}
 		currency_data = {
 			stability = 100
@@ -218,6 +219,20 @@ countries = {
 		
 		government = {
 			
+		regnal_numbers = {
+				name_guthrum = 1
+				name_harold = 3
+				name_sven = 3
+				name_canute = 6
+				name_magnus = 1
+				name_olaf = 1
+				name_eric = 6
+				name_nicholas = 1
+				name_waldemar = 3
+				name_abel = 1
+				name_christopher = 2
+			}
+
 			privilege = {
 				#Nobles
 				primacy_of_nobility
@@ -230,6 +245,7 @@ countries = {
 			}
 			laws = {
 				legal_code_law = dan_regional_law
+				#patron_saint_law = patron_saint_canute
 			}
 
 			#Societal Values
@@ -290,6 +306,9 @@ countries = {
 		
 		
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_canute
+			}
 			ruler = random #swe_magnus_eriksson
 			#ruler_term = { character = swe_magnus_eriksson start_date = 1332.6.19 regnal_number = 1 }
 			
@@ -347,9 +366,12 @@ countries = {
 		include = "catholic_monarchy_not_present"
 		include = "expl_scandinavia"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_olaf
+			}
 			centralization_vs_decentralization = 40
 			aristocracy_vs_plutocracy = -25
-			serfdom_vs_free_subjects = 25
+			serfdom_vs_free_subjects = 50
 			traditionalist_vs_innovative = -10
 			spiritualist_vs_humanist = -50
 			mercantilism_vs_free_trade = -50
@@ -368,6 +390,7 @@ countries = {
 			privilege = {
 				sponsor_maritime_contracts
 				formal_guilds
+				peasants_free_peasantry
 			}
 
 
@@ -1355,7 +1378,7 @@ countries = {
 
 
 		}
-		
+
 		country_rank = rank_duchy
 		capital = meissen
 		dynasty = wettin_dynasty
@@ -1366,8 +1389,8 @@ countries = {
 
 	MAG = {	#Magdeburg
 		own_control_core = {
-			magdeburg juterbog jerichow burg wolmirstedt
-			haldensleben calbe halle_an_der_saale
+			magdeburg juterbog jerichow burg
+			calbe halle_an_der_saale
 		}
 
 		starting_technology_level = 3
@@ -1443,7 +1466,46 @@ countries = {
 			ruler = random
 		}
 	}
-	
+
+	NSA = {  # Nassau Weilburg (North Germany)
+		own_control_core = {
+			usingen 
+			wiesbaden 
+			hadamar
+			dillenburg #Nassau Dillenburg
+			siegen #Nassau Siegen
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		include = "feudal_europe"
+		include = "expl_northern_europe"
+		include = "german_principality"
+
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = nsi_gerlach_i_nassau
+			ruler_term = {	character = nsa_henry_ii_nassau start_date = 1198.2.1 end_date = 1250.4.26 regnal_number = 2  }
+			ruler_term = {	character = nsa_otto_i_nassau start_date = 1250.4.26 end_date = 1289.1.1 regnal_number = 1	}
+			ruler_term = {	character = nsi_walram_ii_nassau start_date = 1255.12.16 end_date = 1276.1.24 regnal_number = 2	}
+			ruler_term = {	character = ogk_adolf_von_nassau start_date = 1276.1.24 end_date = 1298.7.2 regnal_number = 1	}
+			ruler_term = {	character = nsi_gerlach_i_nassau start_date = 1298.7.2 regnal_number = 1	}
+
+			regnal_numbers = {
+				name_henry = 2
+				name_otto = 1
+				name_adolph = 1
+				name_gerlach = 1
+				name_waleram = 2
+			}
+		}
+
+		country_rank = rank_duchy
+		capital = usingen #dillenburg
+		dynasty = nassau_dynasty
+	}
+
 	BRG = { #Berg
 		own_control_core = {
 			dusseldorf remscheid siegburg solingen
@@ -1691,9 +1753,9 @@ countries = {
 
 		}
 
-		tolerated_cultures = {
-			danish
-		}
+		#tolerated_cultures = {
+		#	danish
+		#}
 
 		country_rank = rank_duchy
 		capital = flensburg
@@ -1716,6 +1778,20 @@ countries = {
 		include = "expl_northern_europe"
 
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_wenceslaus
+			}
+
+			ruler = opv_mikolaj_ii_premyslid #boh_john_luxembourg
+
+			ruler_term = { character = boh_otakar_ii_premyslid start_date = 1253.12.23 end_date = 1278.8.26 regnal_number = 2 }
+			ruler_term = { character = boh_wenceslaus_ii_premyslid start_date = 1278.8.26 end_date = 1305.6.21 regnal_number = 2 }
+			ruler_term = { character = boh_wenceslaus_iii_premyslid start_date = 1305.6.21 end_date = 1306.8.4 regnal_number = 3 }
+			ruler_term = { character = boh_rudolf_habsburg start_date = 1306.8.4 end_date = 1307.7.3 regnal_number = 1 }
+			ruler_term = { character = tir_henry_gorizia start_date = 1307.7.3 end_date = 1310.8.31 regnal_number = 1 }
+			#ruler_term = { character = boh_john_luxembourg start_date = 1310.8.31 regnal_number = 1 }
+			ruler_term = {	character = opv_mikolaj_ii_premyslid start_date = 1318.2.22 regnal_number = 2	}
+
 			regnal_numbers = {
 				name_odoacer = 2
 				name_wenceslas = 3
@@ -1726,19 +1802,6 @@ countries = {
 				name_vladislav = 1
 			}
 
-			#ruler = boh_john_luxembourg
-
-			ruler_term = { character = boh_otakar_ii_premyslid start_date = 1253.12.23 end_date = 1278.8.26 regnal_number = 2 }
-			ruler_term = { character = boh_wenceslaus_ii_premyslid start_date = 1278.8.26 end_date = 1305.6.21 regnal_number = 2 }
-			ruler_term = { character = boh_wenceslaus_iii_premyslid start_date = 1305.6.21 end_date = 1306.8.4 regnal_number = 3 }
-			ruler_term = { character = boh_rudolf_habsburg start_date = 1306.8.4 end_date = 1307.7.3 regnal_number = 1 }
-			ruler_term = { character = tir_henry_gorizia start_date = 1307.7.3 end_date = 1310.8.31 regnal_number = 1 }
-
-			#ruler_term = { character = boh_john_luxembourg start_date = 1310.8.31 regnal_number = 1 }
-
-			ruler = opv_mikolaj_ii_premyslid
-			ruler_term = {	character = opv_mikolaj_ii_premyslid start_date = 1318.2.22 regnal_number = 2	}
-			
 			centralization_vs_decentralization = 80
 			aristocracy_vs_plutocracy = -70
 			serfdom_vs_free_subjects = -80
@@ -3095,6 +3158,9 @@ countries = {
 		starting_technology_level = 3
 
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_boris_and_gleb
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = mos_ivan_i_danilovich_kalita_rurikovich
@@ -3990,7 +4056,7 @@ countries = {
 				dhimmi_legal_autonomy
 				dhimmi_mazalim_court
 			}
-			
+
 			laws = {
 				sharia_law = hanafi_policy
 			}
@@ -4000,7 +4066,7 @@ countries = {
 		government = { mysticism_vs_jurisprudence = -15 }
 		
 		court_language = kipchak_language
-		
+
 		currency_data = {
 			gold = 1500
 			stability = 100
@@ -4064,7 +4130,10 @@ countries = {
 
 			mysticism_vs_jurisprudence = -15 
 			laws = {
+				legal_code_law = sharia_law_policy
 				sharia_law = hanafi_policy
+				marriage_law = muslim_marriage
+				heir_religion_law = heir_same_religion
 			}
 			reforms = {
 				legacy_of_genghis
@@ -4149,7 +4218,10 @@ countries = {
 
 			mysticism_vs_jurisprudence = -15 
 			laws = {
+				legal_code_law = sharia_law_policy
 				sharia_law = hanafi_policy
+				marriage_law = muslim_marriage
+				heir_religion_law = heir_same_religion
 			}
 			reforms = {
 				legacy_of_genghis
@@ -4636,12 +4708,24 @@ countries = {
 				tribes_manrent
 				tribes_scotland_gaelic_heritage
 			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_heritable_jurisdictions
+				#sco_filia_specialis
+				#sco_kindly_tenants
+			#}
 			laws = {
 				language_of_pleading = language_of_pleading_court
 				legal_code_law = common_law_policy
 				royal_court_customs_law = itinerant_court_policy
 				sco_clan_holdings = inherited_clan_holdings
+				#patron_saint_law = patron_saint_andrew
 			}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_tenure_law = sco_ward_holding_policy
+				#scots_law_tradition_law = sco_customary_law_policy
+			#}
 			#Societal Values
 			centralization_vs_decentralization = 60
 			traditionalist_vs_innovative = -50
@@ -4743,7 +4827,19 @@ countries = {
 				language_of_pleading = language_of_pleading_court
 				legal_code_law = common_law_policy
 				sco_clan_holdings = inherited_clan_holdings
+				#patron_saint_law = patron_saint_andrew
 			}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_tenure_law = sco_ward_holding_policy
+				#scots_law_tradition_law = sco_customary_law_policy
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sco_filia_specialis
+				#sco_heritable_jurisdictions
+				#sco_kindly_tenants
+			#}
 			#Societal Values
 			centralization_vs_decentralization = 60
 			traditionalist_vs_innovative = -50
@@ -4817,11 +4913,20 @@ countries = {
 				#burghers
 				#peasants
 			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 
 			reforms = {
 				celtic_traditions_reform
 				galley_lords_reform
 			}
+
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#lordship_of_the_isles_reform
+			#}
 
 			laws = {
 				piracy_law = state_piracy_policy
@@ -4845,6 +4950,10 @@ countries = {
 			reforms = {
 				celtic_traditions_reform
 			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 		}
 		include = "catholic_monarchy_scottish_earldom"
 		capital = dingwall
@@ -5085,45 +5194,25 @@ countries = {
 	HBA = { # The Pale
 		own_control_core = {
 			# the pale proper
-			dublin navan fingal drogheda dundalk
+			dublin  fingal 
 			
-			waterford wexford new_ross
+			waterford wexford 
 		}
 		own_control_integrated = {
 			limerick cork
 		}
 		own_control_conquered = {
-			# lordship of meath
-			trim kells ballymore
 			# kilkenny frontier
-			carlow kilkenny
-			mullingar
-			wicklow
+			
 		}
+		include = "peasant_republic"
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
 			ruler = random
 
 			quality_vs_quantity = 25
 			offensive_vs_defensive = 75
 
-			parliament = {
-				parliament_type = estate_parliament
-			}
-
-			privilege = {
-				noble_fortification_licenses
-			}
-			laws = {
-				distribution_of_power_law = dop_law_english_parliament
-				language_of_pleading = language_of_pleading_court
-				medieval_levy_law = longbow_competitions
-				feudal_de_jure_law = by_tradition
-			}
 		}
-		include = "catholic_monarchy"
-		include = "feudal_europe"
 		include = "expl_western_europe"
 		capital = dublin
 		country_rank = rank_duchy
@@ -5137,14 +5226,18 @@ countries = {
 			# TYR Tyrone
 			dungannon magherafelt strabane clogher
 		}
-		
+
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cla_einri_o_neill
 			ruler_term = { character = tyr_brian_o_neill start_date = 1283.1.1 end_date = 1295.1.1 regnal_number = 1 }
 			ruler_term = { character = cla_einri_o_neill start_date = 1295.1.1 regnal_number = 1 }
-			
+
 			regnal_numbers = {
 				name_brian = 1
 				name_henry = 1
@@ -5156,10 +5249,14 @@ countries = {
 		own_control_core = {
 			killarney muskerry dunhallow kilbrittain
 		}
-		
-		include = "gaelic_tribe"
+
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = mcm_cormac_mac_carthaigh
 			ruler_term = {
 				character = mcm_cormac_mac_carthaigh
@@ -5173,10 +5270,14 @@ countries = {
 		own_control_core = {
 			carbery
 		}
-		
+
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = bea_diarmaid_o_sullivan
 			ruler_term = {
 				character = bea_diarmaid_o_sullivan
@@ -5194,9 +5295,13 @@ countries = {
 			ballymena belfast iveagh newtownards
 		}
 
-		include = "gaelic_tribe_no_coast"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = { character = tyr_muirchertach_mac_lochlainn start_date = 1125.1.1 end_date = 1166.1.1 }
 
 			ruler_term = { character = tyr_aodh_meith_o_neill start_date = 1196.1.1 end_date = 1201.1.1 regnal_number = 1 }
@@ -5240,6 +5345,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ini_mac_lochlainn
 
 		}
@@ -5253,6 +5362,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ard_domnall_ua_dochartaigh
 
 		}
@@ -5266,6 +5379,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = kee_o_cahan
 		}
 		capital = derry
@@ -5278,6 +5395,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ivg_magennis
 		}
 		capital = iveagh
@@ -5290,6 +5411,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = tgh_o_dowd
 		}
 		capital = skreen
@@ -5297,6 +5422,7 @@ countries = {
 	IMA = {
 		own_control_core = {
 			glendalough
+			wicklow
 		}
 
 		our_cores_conquered_by_others = {
@@ -5306,6 +5432,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ima_o_toole
 		}
 		capital = glendalough
@@ -5315,7 +5445,7 @@ countries = {
 			ballycastle
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		include = "expl_western_europe"
 
 		government = {
@@ -5327,17 +5457,22 @@ countries = {
 	LEI = { # Leinster
 		own_control_core = {
 			ferns
+			carlow kilkenny new_ross
 		}
 
 		our_cores_conquered_by_others = {
-			wexford new_ross carlow athy kildare naas glendalough dublin wicklow # the fifth of leinster
+			wexford carlow athy kildare naas glendalough dublin wicklow # the fifth of leinster
 		}
 
 		tolerated_cultures = { anglo_irish }
 
-		include = "gaelic_tribe"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = lei_domhnall_mac_art_caomhanach
 			ruler_term = {	 character = lei_domhnall_mac_art_caomhanach start_date = 1323.1.1	}
 		}
@@ -5352,6 +5487,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = try_connor_o_donnell
 			ruler_term = {	 character = try_connor_o_donnell start_date = 1333.1.1	}
 		}
@@ -5365,6 +5504,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = oil_seoan_macmahon start_date = 1331.1.1	}
 			ruler = oil_seoan_macmahon
 		}
@@ -5382,6 +5525,10 @@ countries = {
 		country_rank = rank_duchy
 
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			type = theocracy
 			ruler = ama_david_mageraghty
 			ruler_term = {	character = ama_david_mageraghty start_date = 1334.7.4 regnal_number = 1	}
@@ -5400,9 +5547,13 @@ countries = {
 			roscommon castlereagh
 		}
 
-		include = "gaelic_tribe_no_coast"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cnn_toirdelbach_o_conchobair
 			ruler_term = {	character = cnn_toirdelbach_o_conchobair start_date = 1324.1.1	}
 		}
@@ -5417,6 +5568,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = ann_giolla_na_naiomh_o_farrell start_date = 1323.1.1	}
 			ruler = ann_giolla_na_naiomh_o_farrell
 		}
@@ -5424,11 +5579,14 @@ countries = {
 		capital = longford
 	}
 	MTH = { # Meath Midhe
+		own_control_core = {
+			drogheda trim navan kells dundalk mullingar ballymore
+		}
 		our_cores_conquered_by_others = {
-			dublin fingal drogheda trim navan kells dundalk mullingar longford ardagh ballymore
+			dublin fingal 
 		}
 
-		include = "gaelic_tribe_not_present"
+		include = "gaelic_monarchy"
 		include = "expl_western_europe"
 		country_rank = rank_duchy # remnants of an old provincial kingdom
 		capital = athlone
@@ -5441,6 +5599,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = cma_brian_o_flaherty
 			ruler_term = {	 character = cma_brian_o_flaherty start_date = 1328.1.1	}
 		}
@@ -5454,6 +5616,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = oss_carroll_mac_gilla_patraic start_date = 1333.1.1 }
 			ruler = oss_carroll_mac_gilla_patraic
 		}
@@ -5467,6 +5633,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = fma_ruaidhri_maguire start_date = 1327.1.1 }
 			ruler = fma_ruaidhri_maguire
 		}
@@ -5484,6 +5654,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = bfn_ualgarg_mor_o_ruairc start_date = 1316.1.1 }
 			ruler = bfn_ualgarg_mor_o_ruairc
 		}
@@ -5501,6 +5675,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = cvn_risdeard start_date = 1328.1.1 }
 			ruler = cvn_risdeard
 		}
@@ -5514,6 +5692,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = hym_o_kelly
 		}
 		capital = athlone
@@ -5530,6 +5712,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = ely_o_carroll
 		}
 		capital = moycarn # Birr
@@ -5546,7 +5732,7 @@ countries = {
 			ruler = clr_ulick_de_burgh_of_annaghkeen
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = galway
 		accepted_cultures = { irish }
 	}
@@ -5562,7 +5748,7 @@ countries = {
 			ruler = cwm_edmond_mac_an_iarla_de_burgh
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = castleconnell
 		tolerated_cultures = { irish }
 	}
@@ -5588,19 +5774,11 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler_term = {	 character = uls_walter_de_burgh start_date = 1271.7.28	end_date = 1312.1.1 }
-			ruler_term = {	 character = uls_richard_og_de_burgh_2nd_earl_ulster start_date = 1312.1.1	end_date = 1326.7.29 }
-			ruler_term = {	 character = uls_william_donn_de_burgh_3rd_earl_ulster start_date = 1326.7.29	end_date = 1333.6.6 }
-
-			regency = lordship_of_ireland_regency
-			active_regent = eng_edward_iii
-			start_regency_date = 1333.6.6
-			end_regency_date = 1350.3.5
-			heir = uls_elizabeth_de_burgh_4th_countess_ulster
+			ruler = random
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = carrickfergus
 	}
 	MYO = { # Mayo
@@ -5615,7 +5793,7 @@ countries = {
 			ruler = myo_edmond_albanach_de_burgh
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = castlebar
 		accepted_cultures = { irish }
 	}
@@ -5632,7 +5810,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = clonmel
 	}
 	DCI = { # Decies
@@ -5649,7 +5827,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = carrickbeg
 	}
 	DMS = { # Desmond
@@ -5675,7 +5853,7 @@ countries = {
 			irish
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe"
 		capital = youghal
 	}
 	KID = { # Kildare
@@ -5697,7 +5875,7 @@ countries = {
 		}
 		tolerated_cultures = { irish }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
 		capital = kildare
 	}
 	UMH = { #Umhaill Owill
@@ -5708,6 +5886,10 @@ countries = {
 		include = "gaelic_tribe_galley_lords"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = umh_domnall_raudh_o_maille
 			ruler_term = {	 character = umh_domnall_raudh_o_maille start_date = 1325.1.1	}
 		}
@@ -5721,6 +5903,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = tho_conor_o_brien 				start_date = 1242.1.1 end_date = 1268.1.1 }
 			ruler_term = {	 character = tho_brian_mac_conor_o_brien		start_date = 1268.1.1 end_date = 1276.1.1 }
 			ruler_term = {	 character = tho_turlough_o_brien 			start_date = 1276.1.1 end_date = 1306.1.1 }
@@ -5740,6 +5926,10 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = sln_maghnus_o_conchobhair start_date = 1329.1.1	}
 			ruler = sln_maghnus_o_conchobhair
 		}
@@ -5753,6 +5943,10 @@ countries = {
 		include = "gaelic_tribe_no_coast_no_censor"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler_term = {	 character = fly_muirchertach_og_mac_muircherartaig_o_conchobhair start_date = 1329.1.1	}
 			ruler = fly_muirchertach_og_mac_muircherartaig_o_conchobhair
 		}
@@ -5766,6 +5960,10 @@ countries = {
 		include = "gaelic_tribe_no_coast_no_censor"
 		include = "expl_western_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#coarbs_and_erenaghs
+			#}
 			ruler = fcl_o_molloy
 		}
 		capital = tullamore
@@ -6287,7 +6485,8 @@ countries = {
 
 		tolerated_cultures = {
 			kashmiri_culture
-		}
+			punjabi
+		 }
 	}
 
 	#RJR - Rajouri
@@ -9301,6 +9500,10 @@ countries = {
 				name_frederick = 1
 				name_emmerich = 1
 			}
+
+			reforms = {
+				margraviate
+			}
 		}
 
 		tolerated_cultures = {
@@ -9519,6 +9722,10 @@ countries = {
 				name_george = 1
 			}
 
+			reforms = {
+				margraviate
+			}
+
 			laws = {
 				mining_law = nobles_mining_law
 			}
@@ -9529,7 +9736,7 @@ countries = {
 		}
 
 		country_rank = rank_county
-		capital = cairo_montenotte
+		capital = finalborgo
 		dynasty = aleramici_dynasty
 	}
 
@@ -9719,6 +9926,7 @@ countries = {
 			ruler_term = { character = gub_jacopo_gabrielli start_date = 1335.11.1 regnal_number = 0 }
 		}
 
+		country_rank = rank_duchy
 		capital = florence
 
 		tolerated_cultures = {
@@ -9731,7 +9939,6 @@ countries = {
 			date = 1345.1.1
 			size = 1
 		}
-		country_rank = rank_duchy
 		currency_data = {
 			gold = 1000
 			prestige = 100
@@ -10226,10 +10433,10 @@ countries = {
 		include = "catholic_republic_no_coast"
 		government = {
 			type = republic
-			heir_selection = podesta_elective
+			heir_selection = signoria_selection
 
 			reforms = {
-				signoria_reform
+				dynastic_signoria_reform
 			}
 
 			ruler = man_luigi_i_gonzaga
@@ -10502,8 +10709,8 @@ countries = {
 		include = "catholic_republic_no_coast"
 
 		government = {
-			type = republic
-			heir_selection = signoria_selection
+			type = monarchy #republic
+			heir_selection = cognatic_primogeniture #signoria_selection
 
 			ruler = mlo_azzone_i_visconti
 			consort = mlo_caterina_savoiavaud
@@ -10550,20 +10757,20 @@ countries = {
 				name_obizzo = 1
 			}
 
-			reforms = { dynastic_signoria_reform }
+			reforms = { autocracy } #dynastic_signoria_reform
 
 			centralization_vs_decentralization = 80
-			aristocracy_vs_plutocracy = -50
-			serfdom_vs_free_subjects = -40
-			traditionalist_vs_innovative = 20
-			spiritualist_vs_humanist = -25
-			mercantilism_vs_free_trade = -60
+			aristocracy_vs_plutocracy = 25
+			serfdom_vs_free_subjects = -0
+			traditionalist_vs_innovative = 25
+			spiritualist_vs_humanist = 25
+			mercantilism_vs_free_trade = 25
 			offensive_vs_defensive = 30
-			land_vs_naval = -10
-			quality_vs_quantity = -10
+			land_vs_naval = -75
+			quality_vs_quantity = -50
 			belligerent_vs_conciliatory = -30
-			capital_economy_vs_traditional_economy = -20
-			individualism_vs_communalism = -20
+			capital_economy_vs_traditional_economy = -25
+			individualism_vs_communalism = -25
 			outward_vs_inward = -20
 
 			privilege = {
@@ -10578,6 +10785,7 @@ countries = {
 
 				#Burgher Privileges
 				trade_monopolies
+				milanese_cloth_guilds_privileges
 
 				#Commoner Privileges
 			}
@@ -10592,9 +10800,10 @@ countries = {
 		tolerated_cultures = {
 			emilian
 		}
+
+		country_rank = rank_duchy
 		capital = milano
 		dynasty = visconti_dynasty
-		country_rank = rank_duchy
 		currency_data = {
 			gold = 1500
 			stability = 100
@@ -10750,6 +10959,59 @@ countries = {
 		capital = macerata
 	}
 
+	#Naples
+	NAP = {
+		own_control_core = {
+			lanciano vasto bojano
+			melfi benevento
+			avellino santangelo
+			isernia larino trivento bovino foggia lucera
+			manfredonia rotondo sansevero
+			ariano venafro piedimonte
+		}
+		own_control_conquered = {
+			andria barletta acerenza
+		}
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		include = "catholic_monarchy"
+		include = "feudal_europe"
+		government = {
+			type = monarchy
+			heir_selection = salic_law
+			ruler_term = { character = br_nap_rdm_character_1 start_date = 1335.1.1 }
+			ruler = br_nap_rdm_character_1
+			reforms = {
+				autocracy
+				#royal_decree
+				#of_noble_bearing
+			}
+			privilege = {
+				formal_guilds
+			}
+		}
+		accepted_cultures = { southern_gallo_italic norman }
+		timed_modifier = {
+			modifier = "br_levy_size_modifier"
+			start_date = 1333.1.1
+			date = 1400.1.1
+			size = 0.5
+		}
+		currency_data = {
+			gold = 750
+			prestige = 50
+			stability = 75
+			government_power = 100
+			army_tradition = 100
+		}
+		capital = benevento
+		country_rank = rank_duchy
+	}
+
 	#Provence (Union with Naples)
 	PRO = {
 		own_control_core = {
@@ -10767,6 +11029,14 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#pro_states_of_provence_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = nap_robert_i_anjou
@@ -10954,6 +11224,7 @@ countries = {
 			laws = {
 				theocratic_leadership = the_papacy
 				heir_religion_law = heir_special_succession
+				#patron_saint_law = patron_saint_peter
 			}
 			heir_selection = papal_election
 
@@ -10987,8 +11258,8 @@ countries = {
 			serfdom_vs_free_subjects = -60
 			mercantilism_vs_free_trade = -60
 			belligerent_vs_conciliatory = 75
-			quality_vs_quantity = 20
-			offensive_vs_defensive = 40
+			quality_vs_quantity = -50
+			offensive_vs_defensive = 50
 			land_vs_naval = -10
 			capital_economy_vs_traditional_economy = 65
 			individualism_vs_communalism = 65
@@ -11078,10 +11349,10 @@ countries = {
 		include = "catholic_republic_no_coast"
 		government = {
 			type = republic
-			heir_selection = podesta_elective
+			heir_selection = signoria_selection
 
 			reforms = {
-				signoria_reform
+				dynastic_signoria_reform
 			}
 
 			ruler = pav_musso_beccaria
@@ -11218,10 +11489,10 @@ countries = {
 		include = "catholic_republic"
 		government = {
 			type = republic
-			heir_selection = podesta_elective
+			heir_selection = signoria_selection
 
 			reforms = {
-				signoria_reform
+				dynastic_signoria_reform
 			}
 
 			ruler = pis_fazio_novello_gherardesca
@@ -11459,6 +11730,10 @@ countries = {
 			reforms = {
 				margraviate
 			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 		}
 
 		tolerated_cultures = {
@@ -11479,6 +11754,8 @@ countries = {
 			bage thoire
 			vienne
 			faucigny sallanches #Barony of 	Faucigny
+			villars
+			la_tour_du_pin
 		}
 
 		starting_technology_level = 3
@@ -11486,6 +11763,18 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_savoyard_state_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_franchises_de_savoie
+			#}
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#sav_feudal_dues_law = sav_seigneurial_dues_policy
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = sav_aymon_savoy
@@ -11664,6 +11953,9 @@ countries = {
 		include = "expl_indian_trade_route"
 		include = "catholic_monarchy_not_present"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_agatha
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 
@@ -11920,8 +12212,6 @@ countries = {
 		government = {
 			type = republic
 			heir_selection = podesta_elective
-
-			ruler_term = { character = gor_john_henry_iv_gorizia start_date = 1332.12.1 end_date = 1333.12.1 regnal_number = 0 }
 
 			reforms = {
 				signoria_reform
@@ -12466,6 +12756,7 @@ countries = {
 		country_rank = rank_county
 		capital = patras
 	}
+
 	CEP = {
 		own_control_core = {
 			zakynthos leukas cephalonia
@@ -12486,6 +12777,9 @@ countries = {
 			reforms = {
 				partitio_reform
 			}
+			laws = {
+				legal_code_law = assizes_of_romania_policy
+			}
 			privilege = {
 				lat_latin_crusader_elite
 				feudal_mercenary_contracts
@@ -12503,9 +12797,6 @@ countries = {
 				land_of_commerce
 				sponsor_maritime_contracts
 				shipwright_contracts
-			}
-			laws = {
-				legal_code_law = assizes_of_romania_policy
 			}
 		}
 		
@@ -12661,7 +12952,7 @@ countries = {
 			heir_selection = cognatic_primogeniture
 
 			ruler = epi_theodoros_synadenos
-			consort = epi_eudokia_doukania_kommene
+			consort = epi_eudokia_doukaina_komnene
 
 			ruler_term = { character = epi_michael_i_komnenos_doukas start_date = 1205.1.1 end_date = 1215.1.1 regnal_number = 1 }
 			ruler_term = { character = the_theodoros_komnenos_doukas start_date = 1215.1.1 end_date = 1230.1.1 regnal_number = 1 }
@@ -12848,45 +13139,7 @@ countries = {
 		}
 
 		our_cores_conquered_by_others = {
-			#update 20 reduced most of the starting cores for better balance.
-			#S1Y
-			kavala drama serres
-			xanthia
-			komotini
-			#THE
-			veria edessa
-			kilkis giannitsa gynaikokastro mount_athos rentina
-			#A1G
-			canakkale
-			thasos sporades lemnos imbros molyvos mitilene
-			lapseki bayramic ayvacik
-			chios cesme
-			#K1B
-			marmaris
-			antalya elmali karahisar_i_teke kas istanoz
-			manavgat finike
-			rodos kos
-			alaiye selinti
-			megri yuksekkum bodrum gokabat
-			#NAX
-			naxos kythnos milos
-			andros mykonos amorgos
-			samos ikaria foca
-
-			#Pontic
-			bolu gerede mengen 
-			konrapa
-
-			#Anatolia
-			emirdag seyitgazi altintas karahisar_i_sahib suhut
-
-			usak banaz honaz lazkiye seyhli
-			isparta burdur dinar egirdir stefani uluborlu
-			sandikli
-			golhisar tavas
-
-			mudurnu nalli
-			sivrihisar bozan kaymaz kibrus mihaliccik
+			#update 29 removed all extra cores for balance
 		}
 		
 		starting_technology_level = 3
@@ -13234,7 +13487,7 @@ countries = {
 			stability = -30
 			prestige = 50
 			government_power = -10
-			inflation = 0.1
+			inflation = 0.2
 			war_exhaustion = 10
 		}
 
@@ -13289,7 +13542,6 @@ countries = {
 			}
 			privilege = {
 				peasants_allowed_weapons_privilege
-				peasants_yeomanry
 				tribes_tribal_levies
 				br_albanian_tribes_privilege
 			}
@@ -13641,6 +13893,7 @@ countries = {
 				royal_court_customs_law = aristocratic_court_policy
 				administrative_system = feudal_administration
 				distribution_of_power_law = dop_traditional_distribution_of_power
+				#patron_saint_law = patron_saint_simeon_and_sava
 			}
 
 			bureaucracies = {
@@ -13668,42 +13921,31 @@ countries = {
 		dynasty = nemanjic_dynasty
 	}
 
-	#SMC = { #Strumica - Hrelja's domain
- 		#our_cores_conquered_by_others = {
-			#kocani strumica shtip
-		#}
-
-		#include = "expl_mediterranean"
-		#include = "eastern_european_monarchy"
-		#country_rank = rank_county
-
-		#government = {
-			#type = monarchy
-			#heir_selection = cognatic_primogeniture
-
-			#ruler = smc_hrelja
-
-			#ruler_term = { character = smc_hrelja start_date = 1334.1.1 regnal_number = 1 }
-
-			#regnal_numbers = {
-				#name_hrelja = 1
-			#}
-		#}
-
-		#accepted_cultures = {
-			#boulgaroi
-			#aromanian
-		#}
-		#tolerated_cultures = {
-			#serbian
-		#}
-
-		#liturgical_language = church_slavonic_language
-
-		#capital = strumica
-		#dynasty = ohmucevic_dynasty
-	#}
-
+	SMC = { #Strumica - Hrelja's domain
+ 		own_control_core = {
+			kocani strumica shtip
+		}
+		include = "expl_mediterranean"
+		include = "eastern_european_monarchy"
+		country_rank = rank_county
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = smc_hrelja
+			ruler_term = { character = smc_hrelja start_date = 1334.1.1 regnal_number = 1 }
+			regnal_numbers = {
+				name_hrelja = 1
+			}
+		}
+		accepted_cultures = {
+			boulgaroi
+			aromanian
+		}
+		liturgical_language = church_slavonic_language
+		capital = strumica
+		religion = br_slavic_orthodox
+		dynasty = ohmucevic_dynasty
+	}
 	BOS = {
 		own_control_core = {
 			glamoc
@@ -13984,6 +14226,9 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_ladislaus
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 
@@ -14103,6 +14348,9 @@ countries = {
 		include = "br_balkan_monarchy"
 		country_rank = rank_empire
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_john_of_rila
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 
@@ -14217,7 +14465,7 @@ countries = {
 		}
 		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
-		
+		religion = br_slavic_orthodox
 		capital = tarnovo #sredets
 		dynasty = sratsimir_dynasty
 	}
@@ -14294,6 +14542,7 @@ countries = {
 			varna
 			karvuna pangalia kaliakra
 		}
+
 		starting_technology_level = 3
 		include = "expl_mediterranean"
 		#include = "br_pronoia_template"
@@ -14308,9 +14557,11 @@ countries = {
 		accepted_cultures = {
 			boulgaroi
 		}
+
 		tolerated_cultures = {
 			wallachian
 		}
+
 		country_rank = rank_duchy
 		#culture = boulgaroi
 		#liturgical_language = koine_dialect
@@ -14343,6 +14594,7 @@ countries = {
 			ruler = br_ere_rdm_character_13
 			ruler_term = { character = br_ere_rdm_character_13 start_date = 1331.9.25 }
 		}
+
 		country_rank = rank_duchy
 		liturgical_language = koine_dialect
 		accepted_cultures = {
@@ -14449,6 +14701,7 @@ countries = {
 			}
 			
 			reforms = {
+				has_dlc = "d009_across_the_pillars"
 				cat_corts_catalanes_reform
 			}
 		}
@@ -14469,6 +14722,7 @@ countries = {
 			ruler_term = { character = anr_arnau_de_llorda start_date = 1326.6.27 }
 
 			reforms = {
+				has_dlc = "d009_across_the_pillars"
 				anr_coprincipality_reform
 			}
 		}
@@ -14481,15 +14735,15 @@ countries = {
 			cervera balaguer flix lleida montblanc tarragona tarrega tortosa villafranca_del_penedes
 			seu_durgell agramunt cardona talarn
 			huesca ainsa almudevar anso barbastro benabarre ejea_de_los_caballeros fraga jaca monzon sarinena sos
+			tudela
+		}
+		our_cores_conquered_by_others = {
+			pina_de_ebro
 			zuera
 			caspe
-			tudela
-			pina_de_ebro
 			peniscola
 			alcaniz valderrobres
 			belchite carinena calatayud tarazona
-		}
-		our_cores_conquered_by_others = {
 			puigcerda prades montpellier perpignan
 			vielha
 			zaragoza ariza daroca
@@ -14560,8 +14814,15 @@ countries = {
 			}
 			laws = {
 				royal_court_customs_law = itinerant_court_policy
+				#patron_saint_law = patron_saint_george
 			}
 
+		}
+		timed_modifier = {
+			modifier = "br_levy_size_modifier"
+			start_date = 1333.1.1
+			date = 1425.1.1
+			size = 1
 		}
 		currency_data = {
 			gold = 500
@@ -14629,6 +14890,253 @@ countries = {
 			andalusi
 		}
 
+	}
+
+	CAS = { #BR edit
+		own_control_core = { #BR edit
+			#Leon
+			leon astorga castrocalbon mansilla ponferrada riano sahagun villablino villafranca_bierzo
+			coruna betanzos ferrol mondonedo vivero
+			lugo monforte_de_lemos navia_de_suarna sarria villalba
+			ourense barco_de_valdeorras ginzo_de_limia monterrey ribadavia viana_bolo
+			santiago_compostela finisterre lalin mellid noya pontevedra tuy
+			oviedo aviles cangas castropol llanes mieres tineo villaviciosa
+			burgos briviesca castrojeriz lerma miranda_de_ebro villadiego villarcayo
+			santander laredo potes san_vicente_barquera
+			aguilar_de_campoo carrion_de_los_condes monzon_campos saldana reinosa
+			puebla_de_sanabria alcanices benavente
+			logrono najera bilbao durango valmaseda 
+			anana vitoria laguardia
+		}
+
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		include = "iberian_monarchy"
+		
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = cas_alfonso_xi_burgundy
+			heir = cas_pedro_i_burgundy
+			
+			ruler_term = { character = lon_pelagio_asturias start_date = 718.9.8 end_date = 737.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_favila_asturias start_date = 737.1.1 end_date = 739.1.1 regnal_number = 1 }
+
+			ruler_term = { character = lon_alfonso_i_asturias start_date = 739.1.1 end_date = 757.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_fruela_i_asturias start_date = 757.1.1 end_date = 768.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_aurelio_asturias start_date = 768.1.1 end_date = 774.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_silo_asturias start_date = 774.1.1 end_date = 783.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_alfonso_ii_asturias start_date = 783.1.1 end_date = 783.6.1 regnal_number = 2 }
+			ruler_term = { character = lon_mauregato_asturias start_date = 783.6.1 end_date = 789.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_bermudo_i_asturias start_date = 789.1.1 end_date = 791.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_alfonso_ii_asturias start_date = 791.1.1 end_date = 842.3.20 regnal_number = 2 }
+			ruler_term = { character = lon_ramiro_i_asturias start_date = 842.3.20 end_date = 850.2.1 regnal_number = 1 }
+			ruler_term = { character = lon_ordono_i_asturias start_date = 850.2.1 end_date = 866.5.27 regnal_number = 1 }
+			ruler_term = { character = lon_alfonso_iii_asturias start_date = 866.5.27 end_date = 910.1.1 regnal_number = 3 }
+			ruler_term = {
+				character = lon_alfonso_iii_asturias start_date = 910.1.1 end_date = 910.12.20 regnal_number = 3
+				character = lon_garcia_i_leon start_date = 910.1.1 end_date = 910.12.20 regnal_number = 1
+			}
+			ruler_term = { character = lon_garcia_i_leon start_date = 910.12.20 end_date = 914.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_ordono_ii_leon start_date = 914.1.1 end_date = 924.6.1 regnal_number = 2 }
+			ruler_term = { character = lon_fruela_ii_leon start_date = 924.6.1 end_date = 925.8.1 regnal_number = 2 }
+			ruler_term = { character = lon_alfonso_froilaz start_date = 925.8.1 end_date = 926.2.12 regnal_number = 0 }
+			ruler_term = { character = lon_alfonso_iv_leon start_date = 926.2.12 end_date = 931.11.6 regnal_number = 4 }
+			ruler_term = { character = lon_ramiro_ii_leon start_date = 931.11.6 end_date = 951.1.1 regnal_number = 2 }
+			ruler_term = { character = lon_ordono_iii_leon start_date = 951.1.1 end_date = 956.1.1 regnal_number = 3 }
+			ruler_term = { character = lon_sancho_i_leon start_date = 956.1.1 end_date = 958.1.1 regnal_number = 1 }
+			ruler_term = { character = lon_ordono_iv_leon start_date = 958.1.1 end_date = 960.6.1 regnal_number = 4 }
+			ruler_term = { character = lon_sancho_i_leon start_date = 960.6.1 end_date = 966.12.17 regnal_number = 1 }
+			ruler_term = { character = lon_ramiro_iii_leon start_date = 966.12.17 end_date = 985.6.26 regnal_number = 3 }
+			ruler_term = { character = lon_bermudo_ii_leon start_date = 985.6.26 end_date = 999.9.1 regnal_number = 2 }
+			ruler_term = { character = lon_alfonso_v_leon start_date = 999.9.1 end_date = 1028.8.7 regnal_number = 5 }
+			ruler_term = { character = lon_bermudo_iii_leon start_date = 1028.8.7 end_date = 1037.9.4 regnal_number = 3 }
+
+			ruler_term = { character = lon_fernando_i_jimena start_date = 1037.9.4 end_date = 1065.12.27 regnal_number = 1 }
+			ruler_term = { character = lon_alfonso_vi_jimena start_date = 1065.12.27 end_date = 1072.1.12 regnal_number = 6 }
+			ruler_term = { character = cas_sancho_ii_jimena start_date = 1072.1.12 end_date = 1072.10.7 regnal_number = 2 }
+			ruler_term = { character = lon_alfonso_vi_jimena start_date = 1072.10.7 end_date = 1109.7.1 regnal_number = 6 }
+			ruler_term = { character = lon_urraca_i_jimena start_date = 1109.7.1 end_date = 1126.3.8 regnal_number = 1 }
+
+			ruler_term = { character = cas_alfonso_vii_burgundy start_date = 1126.3.8 end_date = 1157.8.21 regnal_number = 7 }
+			ruler_term = { character = lon_fernando_ii_burgundy start_date = 1157.8.21 end_date = 1188.1.22 regnal_number = 2 }
+			ruler_term = { character = lon_alfonso_ix_burgundy start_date = 1188.1.22 end_date = 1230.9.24 regnal_number = 9 }
+			#ruler_term = { character = cas_fernando_iii_burgundy start_date = 1230.9.4 end_date = 1252.5.30 regnal_number = 3 }
+			#ruler_term = { character = cas_alfonso_x_burgundy start_date = 1252.5.30 end_date = 1284.4.4 regnal_number = 10 }
+			#ruler_term = { character = cas_sancho_iv_burgundy start_date = 1284.4.4 end_date = 1295.4.25 regnal_number = 4 }
+			#ruler_term = { character = cas_fernando_iv_burgundy start_date = 1295.4.25 end_date = 1312.9.7 regnal_number = 4 }
+			ruler_term = { character = cas_alfonso_xi_burgundy start_date = 1312.9.7 regnal_number = 11 }
+
+			regnal_numbers = {
+				name_pelagius = 1
+				name_alphonse = 11
+				name_froila = 2
+				name_aurelius = 1
+				name_ramiro = 3
+				name_ordono = 4
+				name_garcia = 2
+				name_sancho = 4
+				name_ferdinand = 4
+				name_urraca = 1
+				name_henry = 1
+				name_berengaria = 1
+			}
+
+			reforms = {
+				crown_castile_reform
+				feudal_nobility
+			}
+
+			privilege = {
+				#Noblity
+				br_reconquista_privilege
+				#monetary_fiefs
+				#Clergy
+				clergy_military_orders
+				#Commoners
+				cas_caballeros_villanos
+				ayuntamientos
+			}
+
+			laws = {
+				administrative_system = adelantamiento_system
+				distribution_of_power_law = dop_law_castilian_courts
+				legal_code_law = siete_partidas_law
+				medieval_levy_law = alarde
+				mesta_council_law = quadrillas_organization
+				royal_court_customs_law = itinerant_court_policy
+				#patron_saint_law = patron_saint_james_the_great
+			}
+
+			aristocracy_vs_plutocracy = -75
+			spiritualist_vs_humanist = -75
+			offensive_vs_defensive = 100
+			land_vs_naval = -100
+			belligerent_vs_conciliatory = -75
+			capital_economy_vs_traditional_economy = 100
+			individualism_vs_communalism = 25
+		}
+
+		country_rank = rank_kingdom
+		capital = leon
+		timed_modifier = {
+			modifier = "br_levy_size_modifier"
+			start_date = 1333.1.1
+			date = 1500.1.1
+			size = 0.75
+		}
+		currency_data = {
+			gold = 1000
+			army_tradition = 100
+		}
+		ai_advance_preference_tags = {
+			exploration = 5
+		}
+		
+		accepted_cultures = {
+			galician
+		}
+		tolerated_cultures = {
+			sephardi
+		}
+		
+	}
+
+	POR = {
+		own_control_core = { #BR Edit
+			feira #Beira Litoral
+			lamego meda trancoso viseu #Beira Alta pinhel
+			porto aguiar barcelos braga guimaraes montalegre valenca viana_do_castelo #Minho
+			braganca chaves macedo miranda_de_i_douro mirandela moncorvo vila_real #Tras-os-Montes
+		}
+
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		include = "iberian_monarchy"
+
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = por_afonso_iv_portugal
+
+			ruler_term = { character = lon_ramiro_ii_leon start_date = 926.2.12 end_date = 931.11.6 regnal_number = 0 }
+
+			ruler_term = { character = por_afonso_i_portugal start_date = 1143.10.5 end_date = 1185.12.6 regnal_number = 1 }
+			ruler_term = { character = por_sancho_i_portugal start_date = 1185.12.6 end_date = 1211.3.26 regnal_number = 1 }
+			ruler_term = { character = por_afonso_ii_portugal start_date = 1211.3.26 end_date = 1223.3.25 regnal_number = 2 }
+			ruler_term = { character = por_sancho_ii_portugal start_date = 1223.3.25 end_date = 1247.12.4 regnal_number = 2 }
+			ruler_term = { character = por_afonso_iii_portugal start_date = 1247.12.4 end_date = 1279.2.16 regnal_number = 3 }
+			ruler_term = { character = por_dinis_i_portugal start_date = 1279.2.16 end_date = 1325.1.7 regnal_number = 1 }
+			ruler_term = { character = por_afonso_iv_portugal start_date = 1325.1.7 regnal_number = 4 }
+
+			regnal_numbers = {
+				name_alphonse = 4
+				name_sancho = 2
+				name_dennis = 1
+			}
+
+			reforms = {
+				portuguese_monarchy_reform
+				feudal_nobility
+			}
+			privilege = {
+				br_reconquista_privilege
+				#Clergy
+				clergy_military_orders
+				#Burghers
+				land_of_commerce
+				shipwright_contracts
+			}
+			laws = {
+				administrative_system = central_councils
+				censorship = limited_censorship
+				cultural_traditions_law = civil_society
+				distribution_of_power_law = dop_traditional_distribution_of_power
+				education_masses_law = basic_religious_education
+				feudal_de_jure_law = by_blood
+				heir_religion_law = heir_same_religion
+				maritime_law = protect_trade_routes
+				medieval_levy_law = noble_levies
+				piracy_law = anti_piracy_policy
+				royal_court_customs_law = itinerant_court_policy
+				#patron_saint_law = patron_saint_vincent_of_saragossa
+			}
+
+			centralization_vs_decentralization = 15
+			mercantilism_vs_free_trade = -20
+			land_vs_naval = -50
+			quality_vs_quantity = -25
+			capital_economy_vs_traditional_economy = 80
+		}
+
+		tolerated_cultures = {
+			leonese
+			andalusi
+			sephardi
+		}
+		timed_modifier = {
+			modifier = "br_levy_size_modifier"
+			start_date = 1333.1.1
+			date = 1425.1.1
+			size = 1
+		}
+		currency_data = {
+			gold = 750
+			army_tradition = 100
+		}
+		country_rank = rank_duchy #BR EDIT
+		capital = porto
+		ai_advance_preference_tags = {
+			exploration = 5
+		}
 	}
 
 	LON = { #BR edit
@@ -14747,227 +15255,6 @@ countries = {
 		
 	}
 
-	POR = {
-		own_control_core = { #BR Edit
-			feira #Beira Litoral
-			lamego meda trancoso viseu #Beira Alta pinhel
-			porto aguiar barcelos braga guimaraes montalegre valenca viana_do_castelo #Minho
-			braganca chaves macedo miranda_de_i_douro mirandela moncorvo vila_real #Tras-os-Montes
-		}
-
-		starting_technology_level = 3
-		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
-		include = "expl_silk_road_center"
-		include = "expl_silk_road_east"
-		include = "expl_indian_trade_route"
-		include = "iberian_monarchy"
-
-		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = por_afonso_iv_portugal
-
-			ruler_term = { character = lon_ramiro_ii_leon start_date = 926.2.12 end_date = 931.11.6 regnal_number = 0 }
-
-			ruler_term = { character = por_afonso_i_portugal start_date = 1143.10.5 end_date = 1185.12.6 regnal_number = 1 }
-			ruler_term = { character = por_sancho_i_portugal start_date = 1185.12.6 end_date = 1211.3.26 regnal_number = 1 }
-			ruler_term = { character = por_afonso_ii_portugal start_date = 1211.3.26 end_date = 1223.3.25 regnal_number = 2 }
-			ruler_term = { character = por_sancho_ii_portugal start_date = 1223.3.25 end_date = 1247.12.4 regnal_number = 2 }
-			ruler_term = { character = por_afonso_iii_portugal start_date = 1247.12.4 end_date = 1279.2.16 regnal_number = 3 }
-			ruler_term = { character = por_dinis_i_portugal start_date = 1279.2.16 end_date = 1325.1.7 regnal_number = 1 }
-			ruler_term = { character = por_afonso_iv_portugal start_date = 1325.1.7 regnal_number = 4 }
-
-			regnal_numbers = {
-				name_alphonse = 4
-				name_sancho = 2
-				name_dennis = 1
-			}
-
-			reforms = {
-				portuguese_monarchy_reform
-				feudal_nobility
-			}
-			privilege = {
-				br_reconquista_privilege
-				#Clergy
-				clergy_military_orders
-				#Burghers
-				land_of_commerce
-				shipwright_contracts
-			}
-			laws = {
-				administrative_system = central_councils
-				censorship = limited_censorship
-				cultural_traditions_law = civil_society
-				distribution_of_power_law = dop_traditional_distribution_of_power
-				education_masses_law = basic_religious_education
-				feudal_de_jure_law = by_blood
-				heir_religion_law = heir_same_religion
-				maritime_law = protect_trade_routes
-				medieval_levy_law = noble_levies
-				piracy_law = anti_piracy_policy
-				royal_court_customs_law = itinerant_court_policy
-			}
-
-			centralization_vs_decentralization = 15
-			mercantilism_vs_free_trade = -20
-			land_vs_naval = -50
-			quality_vs_quantity = -25
-			capital_economy_vs_traditional_economy = 80
-		}
-
-		tolerated_cultures = {
-			leonese
-			andalusi
-			sephardi
-		}
-		currency_data = {
-			gold = 750
-			army_tradition = 100
-		}
-		country_rank = rank_duchy #BR EDIT
-		capital = porto
-		ai_advance_preference_tags = {
-			exploration = 5
-		}
-	}
-
-	CAS = { #BR edit
-		own_control_core = { #BR edit
-			#Leon
-			leon astorga castrocalbon mansilla ponferrada riano sahagun villablino villafranca_bierzo
-			coruna betanzos ferrol mondonedo vivero
-			lugo monforte_de_lemos navia_de_suarna sarria villalba
-			ourense barco_de_valdeorras ginzo_de_limia monterrey ribadavia viana_bolo
-			santiago_compostela finisterre lalin mellid noya pontevedra tuy
-			oviedo aviles cangas castropol llanes mieres tineo villaviciosa
-			burgos briviesca castrojeriz lerma miranda_de_ebro villadiego villarcayo
-			santander laredo potes san_vicente_barquera
-			aguilar_de_campoo carrion_de_los_condes monzon_campos saldana reinosa
-			puebla_de_sanabria alcanices benavente
-			logrono najera bilbao durango valmaseda 
-			anana vitoria laguardia
-		}
-
-		starting_technology_level = 3
-		include = "expl_mediterranean"
-		include = "expl_silk_road_west"
-		include = "expl_silk_road_center"
-		include = "expl_silk_road_east"
-		include = "expl_indian_trade_route"
-		include = "iberian_monarchy"
-		
-		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = cas_alfonso_xi_burgundy
-			heir = cas_pedro_i_burgundy
-			
-			ruler_term = { character = lon_pelagio_asturias start_date = 718.9.8 end_date = 737.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_favila_asturias start_date = 737.1.1 end_date = 739.1.1 regnal_number = 1 }
-
-			ruler_term = { character = lon_alfonso_i_asturias start_date = 739.1.1 end_date = 757.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_fruela_i_asturias start_date = 757.1.1 end_date = 768.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_aurelio_asturias start_date = 768.1.1 end_date = 774.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_silo_asturias start_date = 774.1.1 end_date = 783.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_alfonso_ii_asturias start_date = 783.1.1 end_date = 783.6.1 regnal_number = 2 }
-			ruler_term = { character = lon_mauregato_asturias start_date = 783.6.1 end_date = 789.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_bermudo_i_asturias start_date = 789.1.1 end_date = 791.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_alfonso_ii_asturias start_date = 791.1.1 end_date = 842.3.20 regnal_number = 2 }
-			ruler_term = { character = lon_ramiro_i_asturias start_date = 842.3.20 end_date = 850.2.1 regnal_number = 1 }
-			ruler_term = { character = lon_ordono_i_asturias start_date = 850.2.1 end_date = 866.5.27 regnal_number = 1 }
-			ruler_term = { character = lon_alfonso_iii_asturias start_date = 866.5.27 end_date = 910.1.1 regnal_number = 3 }
-			ruler_term = {
-				character = lon_alfonso_iii_asturias start_date = 910.1.1 end_date = 910.12.20 regnal_number = 3
-				character = lon_garcia_i_leon start_date = 910.1.1 end_date = 910.12.20 regnal_number = 1
-			}
-			ruler_term = { character = lon_garcia_i_leon start_date = 910.12.20 end_date = 914.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_ordono_ii_leon start_date = 914.1.1 end_date = 924.6.1 regnal_number = 2 }
-			ruler_term = { character = lon_fruela_ii_leon start_date = 924.6.1 end_date = 925.8.1 regnal_number = 2 }
-			ruler_term = { character = lon_alfonso_froilaz start_date = 925.8.1 end_date = 926.2.12 regnal_number = 0 }
-			ruler_term = { character = lon_alfonso_iv_leon start_date = 926.2.12 end_date = 931.11.6 regnal_number = 4 }
-			ruler_term = { character = lon_ramiro_ii_leon start_date = 931.11.6 end_date = 951.1.1 regnal_number = 2 }
-			ruler_term = { character = lon_ordono_iii_leon start_date = 951.1.1 end_date = 956.1.1 regnal_number = 3 }
-			ruler_term = { character = lon_sancho_i_leon start_date = 956.1.1 end_date = 958.1.1 regnal_number = 1 }
-			ruler_term = { character = lon_ordono_iv_leon start_date = 958.1.1 end_date = 960.6.1 regnal_number = 4 }
-			ruler_term = { character = lon_sancho_i_leon start_date = 960.6.1 end_date = 966.12.17 regnal_number = 1 }
-			ruler_term = { character = lon_ramiro_iii_leon start_date = 966.12.17 end_date = 985.6.26 regnal_number = 3 }
-			ruler_term = { character = lon_bermudo_ii_leon start_date = 985.6.26 end_date = 999.9.1 regnal_number = 2 }
-			ruler_term = { character = lon_alfonso_v_leon start_date = 999.9.1 end_date = 1028.8.7 regnal_number = 5 }
-			ruler_term = { character = lon_bermudo_iii_leon start_date = 1028.8.7 end_date = 1037.9.4 regnal_number = 3 }
-
-			ruler_term = { character = lon_fernando_i_jimena start_date = 1037.9.4 end_date = 1065.12.27 regnal_number = 1 }
-			ruler_term = { character = lon_alfonso_vi_jimena start_date = 1065.12.27 end_date = 1072.1.12 regnal_number = 6 }
-			ruler_term = { character = cas_sancho_ii_jimena start_date = 1072.1.12 end_date = 1072.10.7 regnal_number = 2 }
-			ruler_term = { character = lon_alfonso_vi_jimena start_date = 1072.10.7 end_date = 1109.7.1 regnal_number = 6 }
-			ruler_term = { character = lon_urraca_i_jimena start_date = 1109.7.1 end_date = 1126.3.8 regnal_number = 1 }
-
-			ruler_term = { character = cas_alfonso_vii_burgundy start_date = 1126.3.8 end_date = 1157.8.21 regnal_number = 7 }
-			ruler_term = { character = lon_fernando_ii_burgundy start_date = 1157.8.21 end_date = 1188.1.22 regnal_number = 2 }
-			ruler_term = { character = lon_alfonso_ix_burgundy start_date = 1188.1.22 end_date = 1230.9.24 regnal_number = 9 }
-			#ruler_term = { character = cas_fernando_iii_burgundy start_date = 1230.9.4 end_date = 1252.5.30 regnal_number = 3 }
-			#ruler_term = { character = cas_alfonso_x_burgundy start_date = 1252.5.30 end_date = 1284.4.4 regnal_number = 10 }
-			#ruler_term = { character = cas_sancho_iv_burgundy start_date = 1284.4.4 end_date = 1295.4.25 regnal_number = 4 }
-			#ruler_term = { character = cas_fernando_iv_burgundy start_date = 1295.4.25 end_date = 1312.9.7 regnal_number = 4 }
-			ruler_term = { character = cas_alfonso_xi_burgundy start_date = 1312.9.7 regnal_number = 11 }
-
-			regnal_numbers = {
-				name_pelagius = 1
-				name_alphonse = 11
-				name_froila = 2
-				name_aurelius = 1
-				name_ramiro = 3
-				name_ordono = 4
-				name_garcia = 2
-				name_sancho = 4
-				name_ferdinand = 4
-				name_urraca = 1
-				name_henry = 1
-			}
-			
-			reforms = {
-				crown_castile_reform
-				feudal_nobility
-			}
-			
-			privilege = {
-				#Noblity
-				br_reconquista_privilege
-				#monetary_fiefs
-				#Clergy
-				clergy_military_orders
-				#Commoners
-			}
-			
-			aristocracy_vs_plutocracy = -75
-			spiritualist_vs_humanist = -75
-			offensive_vs_defensive = 100
-			land_vs_naval = -100
-			belligerent_vs_conciliatory = -75
-			capital_economy_vs_traditional_economy = 100
-			individualism_vs_communalism = 25
-		}
-
-		country_rank = rank_kingdom
-		capital = leon
-		currency_data = {
-			gold = 1000
-			army_tradition = 100
-		}
-		ai_advance_preference_tags = {
-			exploration = 5
-		}
-		
-		accepted_cultures = {
-			galician
-		}
-		tolerated_cultures = {
-			sephardi
-		}
-		
-	}
-
 	GLC = {
 		our_cores_conquered_by_others = {
 			coruna betanzos ferrol mondonedo vivero #A Coruña
@@ -15008,7 +15295,7 @@ countries = {
 			malaga antequera velez_malaga
 			#BR edit
 			adrada oropesa #Avila las_navas
-			cuenca alarcon belmonte beteta canete huete iniesta jorquera molina_de_aragon moya pareja san_clemente requena torralba
+			cuenca alarcon belmonte beteta canete huete iniesta jorquera moya pareja san_clemente requena torralba
 			madrid alcala_de_henares brihuega buitrago_de_lozoya cobeta colmenar el_escorial guadalajara maqueda siguenza zorita
 			ciudad_real alcaraz almaden almodovar_del_campo calatrava lezuza malagon manzanares puertollano alhambra_location montiel villapalacios villarobledo
 			toledo alcazar_de_san_juan chinchon consuegra guadalupe illescas los_yebenes navalucillos ocana puebla_de_montalban puente_arzobispo talavera_de_la_reina tomelloso ucles
@@ -15031,8 +15318,6 @@ countries = {
 			coimbra besteiros castelo_branco covilha esgueira idanha proenca_nova sabugal #guarda seia
 			alcacer_do_sal alcobaca chao_de_couce figueira leiria santarem setubal tomar torres_novas
 			lisbon torres_vedras
-			daroca
-			teruel alfambra mora_de_rubielos castellon_de_la_plana
 			
 			#Africa
 			tangier ceuta
@@ -15084,20 +15369,39 @@ countries = {
 
 			reforms = {
 				the_jewel_of_alandalus_reform
-				gra_hajib_reform
 				catalan_merchant_privileges
 				br_alandalus_reform
 			}
+			reforms = {
+				has_dlc = "d009_across_the_pillars"
+				gra_hajib_reform
+			}
 			laws = {
 				sharia_law = maliki_policy
-				dhimmi_regulations_law = dhimmi_status_policy
 				slave_conversion = allow_slave_religion
 				royal_court_customs_law = court_of_culture_policy
 			}
+			laws = {
+				has_dlc = "d009_across_the_pillars"
+				dhimmi_regulations_law = dhimmi_status_policy
+			}
 			privilege = {
-				
+				noble_sponsored_navy
+				jewish_court_financier_charter
+				jewish_physician_exemption
+				dhimmi_pact_of_umar
+				al_caid
+				andalusi_elite
+				treasury_rights
+			}
+			privilege = {
+				has_dlc = "d009_across_the_pillars"
+				gra_visirate
+				gra_ulema_council
+				gra_volunteers_of_faith
 			}
 			parliament = {
+				has_dlc = "d009_across_the_pillars"
 				parliament_type = jamaa_parliament
 			}
 			
@@ -15120,6 +15424,8 @@ countries = {
 		accepted_cultures = {
 			sephardi
 			zenati
+		}
+		tolerated_cultures = {
 			mozarabic
 		}
 
@@ -15220,13 +15526,17 @@ countries = {
 			}
 
 			reforms = {
-				nav_cortes_navarra_reform
 				pyrenean_fueros_reform
+			}
+			reforms = {
+				has_dlc = "d009_across_the_pillars"
+				nav_cortes_navarra_reform
 			}
 			laws = {
 				administrative_system = merindad_policy
 				legal_code_law = pyrenean_law_policy
 				distribution_of_power_law = dop_law_navarrese_courts
+				#patron_saint_law = patron_saint_fermin
 			}
 
 			centralization_vs_decentralization = 40
@@ -15431,7 +15741,23 @@ countries = {
 				cultural_traditions_law = civil_society	#Taxing the peasants
 				mining_law = nobles_mining_law	#Noble Controlled
 				precious_metal_distribution_law = unlimited_gold_export
+				#patron_saint_law = patron_saint_denis
 			}
+
+			#laws = {
+				#has_dlc = "d010_the_auld_alliance"
+				#distribution_of_power_law = dop_law_estates_general
+				#fra_droit_daubaine_law = fra_enforce_droit_daubaine_policy
+				#fra_derogeance_law = fra_derogeance_policy
+				#fra_internal_customs_law = fra_provinces_reputees_etrangeres_policy
+				#fra_provincial_administration_law = fra_pays_detats_policy
+				#fra_royal_domain_law = fra_inalienable_domain_policy
+			#}
+#
+			#parliament = {
+				#has_dlc = "d010_the_auld_alliance"
+				#parliament_type = etats_generaux_parliament_type
+			#}
 
 			privilege = {
 				formal_guilds
@@ -15446,6 +15772,15 @@ countries = {
 				villes_franches
 				great_offices_of_the_crown_of_france
 			}
+
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#ban_et_arriere_ban
+				#banalites
+				#droit_de_franc_fief
+				#fra_hanse_parisienne
+				#fra_affranchissement_des_serfs
+			#}
 		}
 		country_rank = rank_kingdom
 		capital = paris
@@ -15465,6 +15800,14 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bri_duchy_of_brittany_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bri_quevaise_tenure
+			#}
 			ruler = bri_yann_iii_dreux
 
 			ruler_term = { character = bri_guy_thouars start_date = 1199.9.1 end_date = 1201.9.1 regnal_number = 1 } # As Marital Co-Ruler
@@ -15522,6 +15865,12 @@ countries = {
 			reforms = {
 				#french_ducal_vassal_reform
 			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#breton_noble_privilege
+				#coutume_de_bretagne
+				#bri_letters_of_marque
+			#}
 
 		}
 		court_language = angevin_dialect
@@ -15544,7 +15893,7 @@ countries = {
 			avallon
 			montcenis
 			aignay arnay beaune auxonne louhans
-			
+			gray dole poligny orgelet
 			langres grancey #D. de Langres
 		}
 
@@ -15600,6 +15949,11 @@ countries = {
 			reforms = {
 				#french_appanage_reform
 			}
+
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#bur_jours_generaux_de_beaune_reform
+			#}
 		}
 
 		tolerated_cultures = {
@@ -15613,8 +15967,8 @@ countries = {
 	#Franche-Comté (Vassal)
 	FCB = {
 		own_control_core = {
-			gray vesoul dole
-			pontarlier poligny orgelet ornans baume montbozon
+			vesoul
+			pontarlier ornans baume montbozon
 			# own_control_integrated, but culture accepted
 			luxeuil salins_les_bains
 		}
@@ -15623,6 +15977,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#fcb_franchises_comtoises
+			#}
 			ruler = bur_jeanne_iii_capet
 
 			ruler_term = { character = fcb_othon_guillaume_burgundy start_date = 982.1.1 end_date = 1027.9.21 regnal_number = 1 }
@@ -15758,6 +16116,10 @@ countries = {
 		include = "catholic_monarchy_no_coast_no_censor"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			regency = consort_regency
@@ -15813,6 +16175,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = vnt_bernard_de_ventadour
@@ -15838,6 +16204,136 @@ countries = {
 		capital = ventadour
 	}
 
+	SSN = {
+		own_control_core = {
+			soissons
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = fra_marguerite_nesle
+			reforms = {
+				french_ducal_vassal_reform
+			}
+		}
+
+		capital = soissons
+	}
+
+	BIE = {
+		own_control_core = {
+			brienne
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = arg_gautier_vi_brienne
+			reforms = {
+				french_ducal_vassal_reform
+			}
+		}
+
+		capital = brienne
+	}
+
+	THR = {
+		own_control_core = {
+			thouars mauleon_poitou montaigu
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = fra_louis_i_thouars
+			reforms = {
+				french_ducal_vassal_reform
+			}
+		}
+
+		capital = thouars
+	}
+
+	LMS = {
+		own_control_core = {
+			aixe nontron segur thiviers
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			regency = nobles_estate_regency
+			active_regent = bri_yann_iii_dreux
+			start_regency_date = 1331.3.26
+			end_regency_date = 1341.1.1
+			heir = bri_janed_penthievre
+			reforms = {
+				french_ducal_vassal_reform
+			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
+		}
+
+		capital = segur
+	}
+
+	TUE = {
+		own_control_core = {
+			turenne
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = semi_salic_law
+			regency = consort_regency
+			active_regent = alb_agnes_perigord
+			start_regency_date = 1336.1.1
+			end_regency_date = 1354.5.1
+			heir = com_jean_comminges
+			reforms = {
+				french_ducal_vassal_reform
+			}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
+		}
+
+		capital = turenne
+	}
+
+	CEE = {
+		own_control_core = {
+			chatellerault
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "catholic_monarchy_no_coast"
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = cee_jean_iv_harcourt
+			reforms = {
+				french_ducal_vassal_reform
+			}
+		}
+
+		capital = chatellerault
+	}
+
 	#Rochechouart
 	RCC = {
 		own_control_core = {
@@ -15848,6 +16344,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = rcc_jean_de_rochechouart
@@ -15873,6 +16373,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = clt_renaud_iv_pons
@@ -15911,7 +16415,7 @@ countries = {
 	#Angoulême
 	ANG = {
 		own_control_core = {
-			angouleme cognac chabanais #C. Angouleme
+			angouleme cognac chabanais #C. of Angouleme
 		}
 		starting_technology_level = 3
 		include = "expl_western_europe"
@@ -16192,6 +16696,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = foi_gaston_ii_foix
@@ -16275,6 +16783,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = foi_gaston_ii_foix
@@ -16325,6 +16837,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = amg_jean_i_armagnac
@@ -16347,7 +16863,7 @@ countries = {
 
 			ruler_term = { character = amg_arnaud_odon_lomagne start_date = 1246.3.25 end_date = 1255.1.1 regnal_number = 1 }
 			ruler_term = {
-				character = amg_mascarose_ii_lomagne start_date = 1255.1.1 end_date = 1256.1.1 regnal_number = 2
+				character = amg_mascorose_ii_lomagne start_date = 1255.1.1 end_date = 1256.1.1 regnal_number = 2
 				character = fra_eschivat_iv_chabanais start_date = 1255.1.1 end_date = 1256.1.1 regnal_number = 1
 			}
 
@@ -16465,8 +16981,8 @@ countries = {
 	#Etampes (Appanage)
 	ETA = {
 		our_cores_conquered_by_others = {
-			etampes #C. de Etampes
-			gien #C. de Gien
+			etampes #C. de of Etampes
+			gien #C. de of Gien
 		}
 		starting_technology_level = 3
 		include = "expl_western_europe"
@@ -16709,12 +17225,16 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			regency = consort_regency
 			active_regent = mfa_cecilia_comminges
-			start_regency_date = 1330.1.1
-			end_regency_date = 1349.1.1
+			start_regency_date = 1331.1.1
+			end_regency_date = 1339.1.1
 			heir = ast_centule_iv_astarac
 
 			ruler_term = { character = ast_arnaud_garcia_astarac start_date = 920.1.1 end_date = 960.1.1 regnal_number = 1 }
@@ -16762,6 +17282,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+            #privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = semi_salic_law
 			regency = consort_regency
@@ -16825,6 +17349,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = ijo_bernard_iv_lisle_jourdain
@@ -16869,6 +17397,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = vln_aymar_v_poitiers
@@ -16916,6 +17448,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#estives_pasture_rights
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = per_roger_bernard_perigord
@@ -17201,6 +17737,15 @@ countries = {
 		include = "expl_western_europe"
 		include = "feudal_europe"
 		government = {
+			#reforms = {
+			#	has_dlc = "d010_the_auld_alliance"
+			#	aqn_english_aquitaine_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#aqn_jurade_de_bordeaux
+				#consulats_du_midi
+			#}
 			type = monarchy
 			laws = {
 				feudal_de_jure_law = by_tradition
@@ -17239,10 +17784,12 @@ countries = {
 				name_edward = 3
 			}
 		}
-		capital = bordeaux
+		capital = cahors
+		culture = languedocien
 		tolerated_cultures = {
 			saintongeais
 			basque
+			gascon
 		}
 		country_rank = rank_kingdom
 	}
@@ -17288,7 +17835,7 @@ countries = {
 				name_godfrey = 3
 				#Ragenold = 1
 				name_roger = 1
-				name_joceline = 1
+				name_jocelyn = 1
 				name_hugh = 5
 				name_herbert = 2
 				name_walter = 1
@@ -17310,7 +17857,7 @@ countries = {
 	#Valois (Revolter)
 	VLS = {
 		our_cores_conquered_by_others = {
-			soissons
+			crepy
 		}
 
 		starting_technology_level = 3
@@ -17341,7 +17888,7 @@ countries = {
 				name_charles = 1
 			}
 		}
-		capital = soissons
+		capital = crepy
 	}
 
 	#Perche (In PU with Alençon)
@@ -17405,23 +17952,18 @@ countries = {
 			ruler_term = { character = eng_stephen_i start_date = 1112.1.1 end_date = 1135.12.22 regnal_number = 1 }
 
 			# Annexed to Normandy 1135-1142
-
 			ruler_term = { character = anj_geoffroy_v_anjou start_date = 1142.1.1 end_date = 1144.1.19 regnal_number = 1 }
 
 			# Annexed to Normandy 1144-1154
-
 			ruler_term = { character = bgn_guillaume_i_blois start_date = 1154.10.25 end_date = 1159.10.11 regnal_number = 1 }
 
 			# Annexed to Normandy 1159-1189
-
 			ruler_term = { character = eng_john_lackland start_date = 1189.1.1 end_date = 1199.4.6 regnal_number = 1 }
 
 			# Annexed to Normandy 1199-1204, later to France 1204-1206
-
 			ruler_term = { character = bgn_renaud_dammartin start_date = 1206.1.1 end_date = 1211.1.1 regnal_number = 1 }
 
 			# Annexed to France 1211-1223
-
 			ruler_term = { character = aum_philippe_hurepel_clermont start_date = 1223.1.1 end_date = 1234.1.1 regnal_number = 1 }
 			ruler_term = { character = eng_aubrey_clermont start_date = 1234.1.1 end_date = 1242.1.1 regnal_number = 1 } # Unknown when he ceded the title to his sister
 			ruler_term = {
@@ -17431,10 +17973,8 @@ countries = {
 			ruler_term = { character = mrt_jeanne_clermont start_date = 1250.4.25 end_date = 1252.1.1 regnal_number = 1 }
 
 			# Annexed to France 1252-1328
-
 			ruler_term = { character = nav_jeanne_ii_capet start_date = 1328.2.1 regnal_number = 2 }
 			#ruler_term = { character = nav_philip_iii_evreux start_date = 1328.2.1 regnal_number = 2 } # Marital Co-Ruler
-
 
 			regnal_numbers = {
 				name_robert = 3
@@ -17638,7 +18178,7 @@ countries = {
 				#Émenon = 1
 				name_reginald = 1
 				#Ramnulf = 2
-				name_ebles = 1
+				name_eblo = 1
 				name_aimar = 1
 				name_william = 8
 				name_otto = 1
@@ -17926,6 +18466,15 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
+			#reforms = {
+				#has_dlc = "d010_the_auld_alliance"
+				#nrm_echiquier_de_normandie_reform
+			#}
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#nrm_charter_to_the_normans
+				#nrm_bourgeoisie_de_rouen
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
@@ -17943,6 +18492,7 @@ countries = {
 
 			laws = {
 				legal_code_law = couteume_de_normaundie
+				distribution_of_power_law = dop_favor_the_nobles
 			}
 
 			reforms = {
@@ -17964,6 +18514,10 @@ countries = {
 		include = "catholic_monarchy"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = nrb_amalric_iii_lara
@@ -18153,8 +18707,7 @@ countries = {
 		own_control_core = {
 			grenoble gap briancon pragelato
 			romans la_mure saint_marceilin
-			mevouillon villars
-			la_tour_du_pin
+			mevouillon
 		}
 
 		starting_technology_level = 3
@@ -18219,6 +18772,10 @@ countries = {
 		include = "catholic_monarchy_no_coast"
 		include = "feudal_europe"
 		government = {
+			#privilege = {
+				#has_dlc = "d010_the_auld_alliance"
+				#consulats_du_midi
+			#}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = ora_raymond_ii_orange
@@ -18384,14 +18941,23 @@ countries = {
 				name_william = 1
 			}
 
-			aristocracy_vs_plutocracy = 20
+			aristocracy_vs_plutocracy = 40
 			serfdom_vs_free_subjects = 20
-			mercantilism_vs_free_trade = 25
-			capital_economy_vs_traditional_economy = -15
-			individualism_vs_communalism = -30
+			mercantilism_vs_free_trade = 20
+			capital_economy_vs_traditional_economy = -40
+			individualism_vs_communalism = -20
+			land_vs_naval = 50
 
 		}
+		currency_data = {
+			gold = 500
+			stability = 100
+			prestige = 100
+			government_power = 100
+			navy_tradition = 100
+		}
 		capital = bruges
+		court_language = french_language
 		country_rank = rank_duchy
 	}
 
@@ -18423,9 +18989,9 @@ countries = {
 			}
 
 			aristocracy_vs_plutocracy = 20
-			serfdom_vs_free_subjects = 20
+			serfdom_vs_free_subjects = 40
 			mercantilism_vs_free_trade = 30
-			land_vs_naval = 20
+			land_vs_naval = 75
 			capital_economy_vs_traditional_economy = -10
 			individualism_vs_communalism = -20
 			outward_vs_inward = 0
@@ -18433,7 +18999,16 @@ countries = {
 			reforms = {
 			}
 		}
+		currency_data = {
+			gold = 500
+			stability = 100
+			prestige = 100
+			government_power = 100
+			navy_tradition = 100
+		}
+
 		country_rank = rank_county
+		court_language = french_language
 		capital = the_hague
 
 		accepted_cultures = {
@@ -18602,56 +19177,66 @@ countries = {
 		capital = bouillon
 	}
 
-	LBV = {	#Austria
+	HAB = {	#Austria
 		own_control_core = {
-			vienna amstetten austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
-			graz feldbach furstenfeld judenburg kapfenberg leoben liezen murau murzzuschlag rottenmann schladming voitsberg weiz #Duchy of Styria
-			linz bad_ischl freistadt gmunden kirchdorf perg rohrbach st_georgen steyr wels #Duchy of Upper Austria
+			vienna austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
 		}
-		
+
 		starting_technology_level = 3
 		include = "expl_western_europe"
 		include = "catholic_monarchy_no_coast"
-		include = "feudal_europe"
 		include = "german_principality"
 		government = {
-			ruler = ubv_ludwig_iv_wittelsbach
-			
-			ruler_term = { character = ubv_ludwig_ii_wittelsbach start_date = 1253.11.29 end_date = 1294.2.2 regnal_number = 2 }
+
+			ruler = hab_albrecht_ii_habsburg
+			consort = frt_johanna_pfirt
+
+			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
 			ruler_term = {
-				character = ubv_rudolf_i_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 1
-				character = ubv_ludwig_iv_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 4
+				character = hab_albrecht_i_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 1 # As Co-Ruler
+				character = boh_rudolf_ii_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 2 # As Co-Ruler
 			}
-			ruler_term = { character = ubv_ludwig_iv_wittelsbach start_date = 1317.1.1 regnal_number = 4 }
-			
+			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1283.6.1 end_date = 1298.11.21 regnal_number = 1 }
+			ruler_term = {
+				character = hab_albrecht_i_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 1
+				character = boh_rudolf_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 3
+			}
+			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1307.7.3 end_date = 1308.5.1 regnal_number = 1 }
+			ruler_term = {
+				character = hab_friedrich_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
+				character = hab_leopold_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
+			}
+			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
+			ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
+			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+
 			regnal_numbers = {
-				name_stephen = 1
-				name_henry = 14
-				name_otto = 4
-				name_louis = 4
-				name_rudolf = 1
+				name_rudolf = 3
+				name_albert = 2
+				name_frederick = 1
 				name_leopold = 1
-				name_welf = 2
-				name_conrad = 2
-				name_berthold = 1
-				name_everard = 1
-				name_arnulf = 1
-				name_leopold = 1
+				name_otto = 1
 			}
-			
-			laws = {
-				royal_court_customs_law = itinerant_court_policy
-			}
+
+			#societal values
+			serfdom_vs_free_subjects = -60
+			offensive_vs_defensive = -30
+			land_vs_naval = -80
+			belligerent_vs_conciliatory = -40
+			outward_vs_inward = -50
 		}
-		dynasty = wittelsbach_dynasty
-		
+
 		tolerated_cultures = {
+			rhine_alemannic
 			southern_bavarian
+			slovene
 		}
 
 		country_rank = rank_duchy
+		dynasty = habsburg_dynasty
 		capital = vienna
 	}
+
 
 	HUN = {	#Hungary
 		own_control_core = {
@@ -18734,6 +19319,7 @@ countries = {
 				marriage_law = monogamous_marriage
 				heir_religion_law = heir_same_religion
 				precious_metal_distribution_law = gold_export_ban
+				#patron_saint_law = patron_saint_stephen_of_hungary
 			}
 			reforms = {
 				autocracy
@@ -19025,11 +19611,12 @@ countries = {
 	POD = {
         #Podolia
         own_control_core = {
-            bratslav balta bershad drahushiv karabul savran
+            bratslav balta bershad karabul savran
             torhovytsia teplyk tsybuliv uman zavallia
-            vinnytsia buzhskyi pohrebyshche sokilets
+            vinnytsia sokilets
         }
         our_cores_conquered_by_others = {
+			drahushiv buzhskyi pohrebyshche
             ushytsia khmilnyk letychiv mezhybozhe mohyliv_podilskyi rov
             bakota horodok kamianets_podilskyi zalishchyky hotin
         }
@@ -19560,7 +20147,7 @@ countries = {
 				name_abu.name_john = 1
 				name_joseph = 1
 				name_salomon = 1
-				Ali = 1
+				name_ali = 1
 			}
 
 			#https://en.wikipedia.org/wiki/Barbary_Coast
@@ -19581,7 +20168,6 @@ countries = {
 				allow_trade_center_sponsorship
 				al_caid
 				andalusi_elite
-				mor_andalusian_refugees
 				treasury_rights
 				#Dhimmi
 				dhimmi_pact_of_umar
@@ -19591,11 +20177,26 @@ countries = {
 				local_tribal_strongholds
 				desert_power
 				br_berber_privilege
+
+			}
+			privilege = {
+				has_dlc = "d009_across_the_pillars"
+				mor_andalusian_refugees
+				mor_makhzen_caids
+				mor_marabout_patronage
+				mor_gharb_war_tribes
+			}
+			reforms = {
+				has_dlc = "d009_across_the_pillars"
+				mor_marinid_zenata_confederation_reform
 			}
 			laws = {
 				amazigh_familial_connections = reliance_on_local_tribes
 				sharia_law = maliki_policy
 				distribution_of_power_law = dop_favor_the_nobles
+			}
+			laws = {
+				has_dlc = "d009_across_the_pillars"
 				bled_makhzen_siba_law = negotiated_authority_policy
 				bayaa_succession_law = bayaa_tribal_assembly_policy
 			}
@@ -19786,6 +20387,7 @@ countries = {
 				tribes_tribal_levies
 				tribes_allow_gatherings
 				br_berber_privilege
+				desert_power
 			}
 			laws = {
 				amazigh_familial_connections = reliance_on_local_tribes
@@ -22002,6 +22604,9 @@ countries = {
 			laws = {
 				sharia_law = maliki_policy
 			}
+			bureaucracies = {
+				{ type = bayt_al_mal_bureaucracy date = 1250.1.1 entrenchment = 50 }
+			}
 		}
 
 		tolerated_cultures = {
@@ -22283,6 +22888,7 @@ countries = {
 				education_masses_law = basic_religious_education
 				patriarchate_law = separated_patriarchate_policy
 				royal_court_customs_law = itinerant_court_policy
+				#patron_saint_law = patron_saint_tekle_haymanot
 			}
 
 			centralization_vs_decentralization = 80
@@ -22490,6 +23096,9 @@ countries = {
 
 			laws = {
 				sharia_law = shafii_policy
+			}
+			bureaucracies = {
+				{ type = bayt_al_mal_bureaucracy date = 1250.1.1 entrenchment = 50 }
 			}
 		}
 		religious_school = shafii_school
@@ -22775,6 +23384,9 @@ countries = {
 			laws = {
 				sharia_law = shafii_policy
 			}
+			bureaucracies = {
+				{ type = bayt_al_mal_bureaucracy date = 1250.1.1 entrenchment = 50 }
+			}
 		}
 		religious_school = shafii_school
 		government = { mysticism_vs_jurisprudence = 20 }
@@ -22929,6 +23541,7 @@ countries = {
 			ruler = random
 			laws = {
 				censorship = no_censorship
+				#patron_saint_law = patron_saint_menas
 			}
 		}
 
@@ -23047,6 +23660,9 @@ countries = {
 			laws = {
 				sharia_law = shafii_policy
 			}
+			bureaucracies = {
+				{ type = bayt_al_mal_bureaucracy date = 1250.1.1 entrenchment = 50 }
+			}
 		}
 		religious_school = shafii_school
 		government = { mysticism_vs_jurisprudence = 20 }
@@ -23079,7 +23695,7 @@ countries = {
 		religious_school = maliki_school
 		government = { mysticism_vs_jurisprudence = -5 }
 
-		capital = deraheib
+		capital = khawr_nubt
 	}
 
 	#Qata - QTA
@@ -24886,7 +25502,7 @@ countries = {
 			gwiju jeongju_jeongju
 			seogyeong jeungsan samhwa junghwa
 			gaeju sukju sunju
-			deokju yeongwon 
+			deokju yeongwon
 			huicheon unju
 			seongcheon
 			myeongju uljin samcheok jeongseon
@@ -30665,21 +31281,26 @@ countries = {
 			jilu_culture
 			zhongyuan_culture
 			qin_culture
-			jianghuai_culture
 			liang_culture
 			huaihai_culture
+			yan_culture
+			jiaodong_culture
+			jin_culture
+			shu_culture
+			hui_muslim_culture
+			tumed_culture
+			kharchin_culture
+			yugur_culture
+			monguor_culture
+		}
+		tolerated_cultures = {
+			jianghuai_culture
 			tongtai_culture
 			chu_culture
 			changde_culture
-		}
-		tolerated_cultures = {
-			yan_culture
-			jiaodong_culture
 			wu_culture
 			yue_wu_culture
 			liaodong_culture
-			shu_culture
-			jin_culture
 			xuanzhou_culture
 			wuzhou_culture
 			quzhou_culture
@@ -30726,20 +31347,15 @@ countries = {
 			sibe_culture
 			hlai_culture
 			zhuang_culture
-			hui_muslim_culture
 			jurchen_culture
 			daur_culture
-			tumed_culture
 			tujia_culture
-			kharchin_culture
 			kam_culture
 			oirat_culture
 			yi_culture
 			tuvan_culture
 			amdowa_culture
 			mulam_culture
-			yugur_culture
-			monguor_culture
 			uyghur_culture
 			sui_culture
 			rma_culture
@@ -30754,20 +31370,20 @@ countries = {
 		timed_modifier = {
 			modifier = "chi_factional_strife"
 			start_date = 1328.1.1
-			date = 1368.1.1
-			size = 0.5
+			date = 1360.1.1
+			size = 1
 		}
 		timed_modifier = {
 			modifier = "chi_administration_in_disarray"
 			start_date = 1328.1.1
-			date = 1368.1.1
-			size = 0.5
+			date = 1360.1.1
+			size = 1
 		}
 		timed_modifier = {
 			modifier = "chi_yuan_religious_stability"
 			start_date = 1337.1.1
-			date = 1368.1.1
-			size = 0.5
+			date = 1360.1.1
+			size = 1
 		}
 
 		currency_data = {
@@ -30811,13 +31427,13 @@ countries = {
 			modifier = "br_lucky_country_buff"
 			start_date = 1333.1.1
 			date = 1450.1.1
-			size = 1.0
+			size = 1
 		}
 		timed_modifier = {
 			modifier = "br_levy_size_modifier"
 			start_date = 1333.1.1
 			date = 1425.1.1
-			size = 0.5
+			size = 1
 		}
 		country_rank = rank_kingdom
 		capital = shangyuan
@@ -33371,6 +33987,9 @@ countries = {
 		include = "expl_christian_caucasus"
 		include = "br_armenian_monarchy"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_gregory_the_illuminator
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = cil_leo_iv
@@ -33424,6 +34043,9 @@ countries = {
 		include = "expl_indian_trade_route"
 		include = "br_pronoia_template"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_barnabas
+			}
 			ruler = br_ere_rdm_character_102
 			ruler_term = { character = br_ere_rdm_character_102 start_date = 1335.1.1 }
 		}
@@ -34039,6 +34661,9 @@ countries = {
 		include = "expl_eastern_europe"
 		include = "br_thema_template"
 		government = {
+			laws = {
+				#patron_saint_law = patron_saint_eugenios
+			}
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = tre_basil_komnenos
@@ -34166,6 +34791,7 @@ countries = {
 				
 				#Dhimmi
 				dhimmi_land_rights
+				dhimmi_administrative_posts
 				dhimmi_abrahamic_communities
 				dhimmi_pact_of_umar
 				dhimmi_traditions
@@ -34188,6 +34814,9 @@ countries = {
 				medieval_levy_law = all_cultures #noble_levies
 				distribution_of_power_law = dop_favor_the_ruler
 				education_masses_law = basic_religious_education
+			}
+			bureaucracies = {
+				{ type = bayt_al_mal_bureaucracy date = 1300.1.1 entrenchment = 40 }
 			}
 		}
 		
@@ -34754,8 +35383,8 @@ countries = {
 		include = "expl_middle_east"
 		include = "br_turkic_tribal"
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
+			type = tribe
+			heir_selection = tribal_oldest_male
 			ruler = random
 		}
 		accepted_cultures = { 
@@ -34768,6 +35397,7 @@ countries = {
 		country_rank = rank_duchy
 		capital = hadishahr
 		religious_school = hanafi_school
+		government = { mysticism_vs_jurisprudence = -15 }	
 	}
 
 	#Qara Qoyunlu - QAR
@@ -34785,9 +35415,13 @@ countries = {
 		include = "expl_middle_east"
 		include = "br_turkic_tribal"
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
+			type = tribe
+			heir_selection = tribal_oldest_male
 			ruler = random
+
+			laws = {
+				sharia_law = hanafi_policy #There is no proof that they were shiite as claimed in EU4
+			}
 		}
 		accepted_cultures = { 
 			turkoman_culture
@@ -34986,10 +35620,12 @@ countries = {
 	}
 
 	STY = {	#Styria
+		own_control_core = {
+			graz feldbach furstenfeld judenburg kapfenberg leoben murau murzzuschlag rottenmann voitsberg weiz #Duchy of Styria
+		}
 		our_cores_conquered_by_others = {
-			graz liezen rottenmann murzzuschlag
-			kapfenberg leoben furstenfeld weiz feldbach
-			schladming voitsberg judenburg murau
+			liezen
+			schladming
 			pitten wiener_neustadt
 			leibnitz
 			ptuj maribor slovenj_gradec
@@ -35002,7 +35638,7 @@ countries = {
 		include = "german_principality_not_present"
 		country_rank = rank_duchy
 		government = {
-			ruler = random
+			ruler = hab_otto_habsburg
 
 			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
 			ruler_term = {
@@ -35021,7 +35657,7 @@ countries = {
 			}
 			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
 			# ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
-			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+			ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
 
 			regnal_numbers = {
 				name_odoacer = 2
@@ -35037,7 +35673,7 @@ countries = {
 		capital = graz
 	}
 
-	HAB = {	#Carinthia
+	CRH = {	#Carinthia
 		own_control_core = {
 			klagenfurt st_veit steinfeld volkermarkt #Duchy of Carinthia
 			ljubljana kranj novo_mesto postojna #Duchy of Carniola
@@ -35057,45 +35693,35 @@ countries = {
 		include = "german_principality"
 		country_rank = rank_duchy
 		government = {
+			ruler = ubv_ludwig_iv_wittelsbach
 			
-			ruler = hab_albrecht_ii_habsburg
-			consort = frt_johanna_pfirt
-			
-			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
+			ruler_term = { character = ubv_ludwig_ii_wittelsbach start_date = 1253.11.29 end_date = 1294.2.2 regnal_number = 2 }
 			ruler_term = {
-				character = hab_albrecht_i_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 1 # As Co-Ruler
-				character = boh_rudolf_ii_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 2 # As Co-Ruler
+				character = ubv_rudolf_i_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 1
+				character = ubv_ludwig_iv_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 4
 			}
-			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1283.6.1 end_date = 1298.11.21 regnal_number = 1 }
-			ruler_term = {
-				character = hab_albrecht_i_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 1
-				character = boh_rudolf_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 3
-			}
-			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1307.7.3 end_date = 1308.5.1 regnal_number = 1 }
-			ruler_term = {
-				character = hab_friedrich_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
-				character = hab_leopold_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
-			}
-			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
-			ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
-			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+			ruler_term = { character = ubv_ludwig_iv_wittelsbach start_date = 1317.1.1 regnal_number = 4 }
 			
 			regnal_numbers = {
-				name_rudolf = 3
-				name_albert = 2
-				name_frederick = 1
+				name_stephen = 1
+				name_henry = 14
+				name_otto = 4
+				name_louis = 4
+				name_rudolf = 1
 				name_leopold = 1
-				name_otto = 1
+				name_welf = 2
+				name_conrad = 2
+				name_berthold = 1
+				name_everard = 1
+				name_arnulf = 1
+				name_leopold = 1
 			}
 			
-			#societal values
-			serfdom_vs_free_subjects = -60
-			offensive_vs_defensive = -30
-			land_vs_naval = -80
-			belligerent_vs_conciliatory = -40
-			outward_vs_inward = -50
+			laws = {
+				royal_court_customs_law = itinerant_court_policy
+			}
 		}
-		dynasty = habsburg_dynasty
+		dynasty = wittelsbach_dynasty
 		capital = klagenfurt
 	}
 
@@ -35106,6 +35732,14 @@ countries = {
 			erding rosenheim mallersdorf rottenburg
 			munich ebersberg tolz andechs weilheim schongau landsberg indersdorf wasserburg parsberg
 			pfaffenhofen friedberg ingolstadt neuburg_an_der_donau kitzbuhel kufstein burglengenfeld
+
+			linz st_georgen
+			freistadt perg rohrbach
+			steyr bad_ischl gmunden kirchdorf wels
+			liezen schladming
+			roding
+			amstetten waidhofen
+			laufen muhldorf
 		}
 
 		starting_technology_level = 3
@@ -35167,32 +35801,6 @@ countries = {
 		dynasty = wittelsbach_dynasty
 	}
 
-	#HAB = {	#Revolter Tag
-		#our_cores_conquered_by_others = {
-			#vienna amstetten austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
-			#klagenfurt st_veit steinfeld volkermarkt #Duchy of Carinthia
-			#ljubljana kranj novo_mesto postojna #Duchy of Carniola
-			#graz feldbach furstenfeld judenburg kapfenberg leoben liezen maribor murau murzzuschlag rottenmann schladming slovenj_gradec voitsberg weiz #Duchy of Styria
-			#linz bad_ischl freistadt gmunden kirchdorf perg rohrbach st_georgen steyr wels #Duchy of Upper Austria
-		#}
-#
-		#starting_technology_level = 3
-		#include = "expl_western_europe"
-		#include = "catholic_monarchy_no_coast"
-		#include = "feudal_europe"
-		#include = "expl_northern_europe"
-		#include = "german_principality"
-		#country_rank = rank_duchy
-#		
-#		
-		#tolerated_cultures = {
-			#swabian
-			#upper_palatine
-		#}
-#
-		#capital = munich
-		#dynasty = wittelsbach_dynasty
-	#}
 
 	EIC = {	#Eichst�tt
 		own_control_core = {
@@ -35260,13 +35868,21 @@ countries = {
 		dynasty = henneberg_dynasty
 	}
 
-	FKN = {	#W�rzburg
+	FKN = {
 		own_control_core = {
 			wurzburg hassfurt karlstadt mellrichstadt konigshofen schweinfurt bruckenau
 			meiningen schleusingen schmalkalden
 			aschach
 			coburg hildburghausen #Lordship of Coburg
 			kitzingen uffenheim
+			wunsiedel hof
+
+			#HES
+			kassel rotenburg eschwege frankenberg marburg alsfeld
+			giessen melsungen
+			hunfeld
+			kronach lichtenfels
+			kulmbach bayreuth
 		}
 
 		starting_technology_level = 3
@@ -35276,19 +35892,24 @@ countries = {
 		include = "expl_northern_europe"
 		include = "german_principality"
 		government = {
+			ruler = hes_heinrich_ii_hesse
+			ruler_term = {	character = hes_otto_i_hesse start_date = 1308.1.1 end_date = 1328.1.17 regnal_number = 1	}
+			ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
+
 			regnal_numbers = {
-				name_otto = 2
-				name_berthold = 4
-				name_henry = 7
+				name_otto = 1
+				name_henry = 2
 			}
-			ruler = hnb_berthold_iv_henneberg_schleusingen
+			reforms = {
+				landgraviate
+			}
 		}
-		
+
 		tolerated_cultures = {
 			rhine_franconian
 		}
 
-		dynasty = henneberg_dynasty
+		dynasty = hessen_dynasty
 		country_rank = rank_duchy
 		capital = wurzburg
 	}
@@ -35410,10 +36031,39 @@ countries = {
 				name_henry = 2
 			}
 			ruler_term = { character = gor_meinhard_iii_gorizia start_date = 1253.7.22 end_date = 1258.7.22 regnal_number = 1 }
-			ruler_term = { character = tir_meinhard_gorizia start_date = 1258.7.22 end_date = 1295.11.1 regnal_number = 2 }
-			ruler_term = { character = tir_henry_gorizia start_date = 1295.11.1 end_date = 1335.4.2 regnal_number = 2}
+			ruler_term = {
+				character = tir_meinhard_gorizia start_date = 1258.7.22 end_date = 1271.1.1 regnal_number = 2
+				character = gor_albert_i_gorizia start_date = 1258.7.22 end_date = 1271.1.1 regnal_number = 5
+			}
+			ruler_term = { character = tir_meinhard_gorizia start_date = 1271.1.1 end_date = 1281.1.1 regnal_number = 2 }
+			ruler_term = {
+				character = tir_meinhard_gorizia start_date = 1281.1.1 end_date = 1292.4.30 regnal_number = 2
+				character = tir_albrecht_vi_gorizia start_date = 1281.1.1 end_date = 1292.4.30 regnal_number = 6
+			}
+			ruler_term = { character = tir_meinhard_gorizia start_date = 1292.4.30 end_date = 1295.11.1 regnal_number = 2 }
+			ruler_term = {
+				character = tir_henry_gorizia start_date = 1295.11.1 end_date = 1305.1.1 regnal_number = 2
+				character = tir_otto_gorizia start_date = 1295.11.1 end_date = 1305.1.1 regnal_number = 1
+				character = tir_ludwig_gorizia start_date = 1295.11.1 end_date = 1305.1.1 regnal_number = 1
+			}
+			ruler_term = {
+				character = tir_henry_gorizia start_date = 1305.1.1 end_date = 1310.5.25 regnal_number = 2
+				character = tir_otto_gorizia start_date = 1305.1.1 end_date = 1310.5.25 regnal_number = 1
+			}
+			ruler_term = { character = tir_henry_gorizia start_date = 1310.5.25 end_date = 1335.4.2 regnal_number = 2 }
 			ruler_term = { character = tir_margarete_von_tirol start_date = 1335.4.2 regnal_number = 1 }
 			#ruler_term = { character = tir_jan_jindrich_luxembourg start_date = 1335.4.2 regnal_number = 1 } # As Marital Co-Ruler
+
+			regnal_numbers = {
+				name_albert = 6
+				name_berthold = 2
+				name_henry = 2
+				name_meinhard = 2
+				name_louis = 1
+ 				name_otto = 1
+				name_margaret = 1
+				name_john.name_henry = 1
+			}
 		}
 
 		tolerated_cultures = {
@@ -35544,7 +36194,7 @@ countries = {
 	SLZ = {	#Salzburg
 		own_control_core = {
 			salzburg hallein st_johann saalfelden leibnitz tamsweg friesach
-			bischofshofen zell_am_see mittersill laufen muhldorf
+			bischofshofen zell_am_see mittersill
 			ptuj zell_am_ziller
 		}
 
@@ -35572,8 +36222,8 @@ countries = {
 
 	BAM = {	#Bamberg
 		own_control_core = {
-			bamberg kronach
-			forchheim lichtenfels pegnitz
+			bamberg
+			forchheim pegnitz
 		}
 		
 		starting_technology_level = 3
@@ -35622,6 +36272,7 @@ countries = {
 
 		tolerated_cultures = {
 			romansh
+			danube_bavarian
 		}
 
 		country_rank = rank_county
@@ -35989,9 +36640,9 @@ countries = {
 			regnal_numbers = {
 				name_peter = 3
 				name_john = 1
-				Aymo = 3
-				Girold = 1
-				Willhelm = 1
+				name_haimo = 3
+				name_gerald = 1
+				name_william = 1
 			}
 			ruler = trn_peter_iii_turn
 
@@ -36008,7 +36659,7 @@ countries = {
 	FRE = {	#Freising
 		own_control_core = {
 			freising miesbach garmisch
-			skofja_loka waidhofen
+			skofja_loka
 		}
 
 		starting_technology_level = 3
@@ -36077,11 +36728,11 @@ countries = {
 
 	PAL = {	#The Palatinate
 		own_control_core = {
-			amberg eschenbach neumarkt roding sulzbach cheb #Oberpfalz
+			amberg eschenbach neumarkt sulzbach cheb #Oberpfalz
 		}
 
 		our_cores_conquered_by_others = {
-			sinsheim oppenheim
+			sinsheim oppenheim roding
 			kaiserslautern neustadt_an_der_haardt germersheim heidelberg #Heidelberg
 		}
 		
@@ -36516,7 +37167,7 @@ countries = {
 	}
 
 	NSW = {  # Nassau Weilburg (North Germany)
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			usingen
 		}
 		starting_technology_level = 3
@@ -36600,40 +37251,6 @@ countries = {
 		}
 		country_rank = rank_county
 		capital = dillenburg
-	}
-
-	#BR COMBINED
-	NSA = {  # Nassau Weilburg (North Germany)
-		own_control_core = {
-			usingen 
-			wiesbaden 
-			hadamar
-			dillenburg #Nassau Dillenburg
-			siegen #Nassau Siegen
-		}
-		starting_technology_level = 3
-		include = "expl_western_europe"
-		include = "catholic_monarchy_no_coast"
-		include = "feudal_europe"
-		include = "expl_northern_europe"
-		include = "german_principality"
-
-		government = {
-			ruler = nsi_gerlach_i_nassau
-
-			ruler_term = {	character = nsi_walram_ii_nassau start_date = 1255.12.16 end_date = 1276.1.24 regnal_number = 2	}
-			ruler_term = {	character = ogk_adolf_von_nassau start_date = 1276.1.24 end_date = 1298.7.2 regnal_number = 1	}
-			ruler_term = {	character = nsi_gerlach_i_nassau start_date = 1298.7.2 regnal_number = 1	}
-
-			regnal_numbers = {
-				name_adolph = 1
-				name_gerlach = 1
-				name_waleram = 2
-			}
-		}
-
-		country_rank = rank_duchy
-		capital = usingen
 	}
 
 	RDL = {  # Riedesel (North Germany)
@@ -37300,8 +37917,7 @@ countries = {
 
 	ANS = {	#Ansbach
 		own_control_core = {
-			ansbach wunsiedel bayreuth neustadt schwabach
-			kulmbach
+			ansbach neustadt schwabach
 		}
 
 		starting_technology_level = 3
@@ -37523,7 +38139,7 @@ countries = {
 	SWA = {	#Württemberg
 		own_control_core = {
 			stuttgart goppingen sigmaringen welzheim backnang urach nagold riedlingen oberndorf calw
-
+			vaihingen horb villingen saulgau
 			#HAB
 			krumbach gunzburg wertingen #Margraviate of Burgau
 			oberkirch
@@ -37554,7 +38170,7 @@ countries = {
 
 	OET = {	#Oettingen
 		own_control_core = {
-			oettingen vaihingen
+			oettingen
 		}
 
 		starting_technology_level = 3
@@ -37676,7 +38292,7 @@ countries = {
 		own_control_core = {
 			waldburg
 			#HAB
-			waldsee saulgau #Lordship of Waldsee
+			waldsee #Lordship of Waldsee
 		}
 
 		starting_technology_level = 3
@@ -37756,7 +38372,7 @@ countries = {
 
 	HHB = {	#Hohenberg
 		own_control_core = {
-			hohenberg horb
+			hohenberg
 		}
 
 		starting_technology_level = 3
@@ -37793,7 +38409,7 @@ countries = {
 		own_control_core = {
 			freiburg
 			#HAB
-			bonndorf villingen waldshut #Landgraviate of Breisgau
+			bonndorf waldshut #Landgraviate of Breisgau
 		}
 
 		starting_technology_level = 3
@@ -38212,7 +38828,7 @@ countries = {
 
 	PLN = { #Plauen
 		own_control_core = {
-			plauen hof
+			plauen
 		}
 
 		starting_technology_level = 3
@@ -38775,7 +39391,7 @@ countries = {
 			western_pomeranian
 		}
 
-		country_rank = rank_duchy
+		#country_rank = rank_duchy
 		capital = lauenburg
 		dynasty = askanier_dynasty
 	}
@@ -39072,7 +39688,7 @@ countries = {
 
 	FLD = {	#Fulda
 		own_control_core = {
-			fulda hunfeld
+			fulda
 		}
 
 		starting_technology_level = 3
@@ -39196,7 +39812,7 @@ countries = {
 	}
 
 	HES = {	#Hesse
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kassel rotenburg eschwege frankenberg marburg alsfeld
 			giessen melsungen
 		}
@@ -39208,12 +39824,9 @@ countries = {
 		include = "expl_northern_europe"
 		include = "german_principality"
 		government = {
-
-			ruler = hes_heinrich_ii_hesse
-
+			ruler = random
 			ruler_term = {	character = hes_otto_i_hesse start_date = 1308.1.1 end_date = 1328.1.17 regnal_number = 1	}
-			ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
-
+			#ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
 			regnal_numbers = {
 				name_otto = 1
 				name_henry = 2
@@ -40210,6 +40823,9 @@ countries = {
 			luchow #County of Lüchow
 			uelzen #Amt of Bodenteich
 			stendal osterburg salzwedel gardelegen
+			burgdorf
+			haldensleben wolmirstedt
+			soltau
 		}
 
 		starting_technology_level = 3
@@ -40354,7 +40970,7 @@ countries = {
 
 	HDH = {	#Hildesheim
 		own_control_core = {
-			hildesheim alfeld burgdorf
+			hildesheim alfeld
 		}
 
 		starting_technology_level = 3
@@ -40535,7 +41151,7 @@ countries = {
 
 	VRD = {	#Verden
 		own_control_core = {
-			verden soltau
+			verden
 		}
 
 		starting_technology_level = 3
@@ -51453,7 +52069,7 @@ countries = {
 			svan_culture
 			lezgin_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = tbilisi
 	}
 
@@ -51520,7 +52136,7 @@ countries = {
 		}
 
 		country_rank = rank_duchy
-
+		religion = br_georgian_orthodox
 		capital = akhalkalaki
 	}
 
@@ -51590,7 +52206,7 @@ countries = {
 		}
 
 		country_rank = rank_duchy
-
+		religion = br_georgian_orthodox
 		capital = akhaltsikhe
 	}
 
@@ -51616,7 +52232,7 @@ countries = {
 		}
 
 		country_rank = rank_kingdom
-
+		religion = br_georgian_orthodox
 		capital = kutaisi
 	}
 
@@ -51926,7 +52542,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = copa
 	}
 
@@ -51944,7 +52560,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = mapa
 	}
 
@@ -51980,7 +52596,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = kuzhyb
 	}
 
@@ -51998,7 +52614,7 @@ countries = {
 
 		tolerated_cultures = {
 		}
-
+		religion = br_georgian_orthodox
 		capital = susaco
 	}
 
@@ -52017,7 +52633,7 @@ countries = {
 		tolerated_cultures = {
 			abazin_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = maykop
 	}
 
@@ -52243,7 +52859,7 @@ countries = {
 			balkar_culture
 			karachay_culture
 		}
-
+		religion = br_georgian_orthodox
 		capital = arkhyz
 	}
 
@@ -52286,6 +52902,7 @@ countries = {
 		}
 
 		capital = simsir
+		religion = br_georgian_orthodox
 		tolerated_cultures = {
 			astrakhani
 		}
@@ -53855,52 +54472,6 @@ countries = {
 	
  #---------------------------- BR Added Tags ----------------------------
   #Italian
-	NAP = {
-		own_control_core = {
-			lanciano vasto bojano
-			melfi benevento
-			avellino santangelo
-			isernia larino trivento bovino foggia lucera
-			manfredonia rotondo sansevero
-			ariano venafro piedimonte
-		}
-		own_control_conquered = {
-			andria barletta acerenza
-		}
-		starting_technology_level = 3
-		include = "expl_mediterranean"
-		include = "catholic_monarchy"
-		include = "feudal_europe"
-		government = {
-			type = monarchy
-			heir_selection = salic_law
-			ruler_term = { character = br_nap_rdm_character_1 start_date = 1335.1.1 }
-			ruler = br_nap_rdm_character_1
-			reforms = {
-				autocracy
-				#royal_decree
-				#of_noble_bearing
-			}
-			privilege = {
-			}
-		}
-		accepted_cultures = { southern_gallo_italic norman }
-		timed_modifier = {
-			modifier = "br_levy_size_modifier"
-			start_date = 1333.1.1
-			date = 1400.1.1
-			size = 0.5
-		}
-		currency_data = {
-			gold = 750
-			prestige = 50
-			stability = 75
-			government_power = 100
-			army_tradition = 100
-		}
-		capital = benevento
-		country_rank = rank_duchy
-	}
 	
 	N1P = {
 		own_control_core = {
@@ -54877,33 +55448,9 @@ countries = {
 		}
 		#court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		dynasty = sratsimir_dynasty
 		capital = skopje
-	}
-
-	SMC = { #Strumica - Hrelja's domain
- 		own_control_core = {
-			kocani strumica shtip
-		}
-		include = "expl_mediterranean"
-		include = "eastern_european_monarchy"
-		country_rank = rank_county
-		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = smc_hrelja
-			ruler_term = { character = smc_hrelja start_date = 1334.1.1 regnal_number = 1 }
-			regnal_numbers = {
-				name_hrelja = 1
-			}
-		}
-		accepted_cultures = {
-			boulgaroi
-			aromanian
-		}
-		liturgical_language = church_slavonic_language
-		capital = strumica
-		dynasty = ohmucevic_dynasty
 	}
 
 	B2L = {
@@ -54932,6 +55479,7 @@ countries = {
 			boulgaroi
 			aromanian
 		}
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = melnik
 	}
@@ -54985,6 +55533,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = severin
 	}
@@ -55010,6 +55559,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = targoviste
 	}
@@ -55036,6 +55586,7 @@ countries = {
 		}
 		court_language = boulgaroi_dialect
 		liturgical_language = church_slavonic_language
+		religion = br_slavic_orthodox
 		country_rank = rank_county
 		capital = buzau
 	}
@@ -55063,6 +55614,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = branicevo
 	}
@@ -55088,6 +55640,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = belgrad
 	}
@@ -55116,6 +55669,7 @@ countries = {
 		tolerated_cultures = {
 		}
 		court_language = boulgaroi_dialect
+		religion = br_slavic_orthodox
 		liturgical_language = church_slavonic_language
 		capital = nis
 	}
@@ -55260,6 +55814,7 @@ countries = {
 		}
 		liturgical_language = koine_dialect
 		country_rank = rank_duchy
+		religion = br_georgian_orthodox
 		capital = costa
 		timed_modifier = {
 			modifier = "br_levy_size_modifier"
@@ -57638,8 +58193,6 @@ countries = {
 	AD1 = { #BR addition
 		own_control_core = {
 			zaragoza
-		}
-		our_cores_conquered_by_others = {
 			belchite carinena calatayud tarazona
 			peniscola
 			alcaniz valderrobres
@@ -57649,6 +58202,8 @@ countries = {
 			zuera
 			caspe
 			pina_de_ebro
+			medinaceli almazan berlanga 
+			molina_de_aragon
 		}
 		
 		starting_technology_level = 3
@@ -57664,7 +58219,7 @@ countries = {
 			heir_selection = oligarchic_elective
 			ruler = random
 			privilege = {
-				br_protected_subject_faith_privilege
+				#br_protected_subject_faith_privilege
 			}
 			laws = {
 				sharia_law = maliki_policy
@@ -57674,7 +58229,7 @@ countries = {
 		court_language = maghrebi_dialect
 		religious_school = maliki_school
 		
-		country_rank = rank_county
+		country_rank = rank_duchy
 		capital = zaragoza
 		
 		accepted_cultures = {
@@ -58023,7 +58578,7 @@ countries = {
 			syriac_culture
 			turkoman_culture
 			mizrahi
-			syrenikoi_greek_culture
+			syriakos_culture
 		}
 	}
 
@@ -58694,3 +59249,4 @@ countries = {
 
 }
 }
+

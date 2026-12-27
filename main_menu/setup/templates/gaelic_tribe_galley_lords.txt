@@ -1,0 +1,15 @@
+﻿include = "gaelic_tribe"
+government = {
+	land_vs_naval = 100
+	parliament = {
+		parliament_type = assembly
+	}
+	reforms = {
+		galley_lords_reform
+	}
+	laws = {
+		piracy_law = state_piracy_policy
+		immigration_law = open_borders_law
+	}
+}
+include = "expl_western_europe"

@@ -65,10 +65,9 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
-				
 			}
 			if = {
 				limit = { country_exists = c:B0R }
@@ -79,7 +78,7 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}
@@ -87,38 +86,34 @@ br_ere_events.1 = {
 				limit = { country_exists = c:THS }
 				c:THS = {
 					make_subject_of = {
+						target = c:HE1
+						type = subject_type:pronoia
+					}
+					remove_opinion = {
+						target = c:BYZ
+						modifier = opinion_low_legitimacy
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = c:HE1 }
+				c:HE1 = {
+					make_subject_of = {
 						target = c:BYZ
 						type = subject_type:pronoia
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}
-			#if = {
-				#limit = { country_exists = c:HE1 }
-				#c:HE1 = {
-					#make_subject_of = {
-						#target = c:BYZ
-						#type = subject_type:pronoia
-					#}
-					#remove_opinion = {
-						#target = c:BYZ
-						#modifier = opinion_declined_to_recognize_monarchy_modifier
-					#}
-				#}
-			#}
 			if = {
 				limit = { country_exists = c:ACH }
 				c:ACH = {
 					make_subject_of = {
 						target = c:HE1
 						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
 					}
 				}
 			}
@@ -131,7 +126,16 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = c:DYR }
+				c:DYR = {
+					make_subject_of = {
+						target = c:EPI
+						type = subject_type:pronoia
 					}
 				}
 			}
@@ -392,8 +396,8 @@ br_ere_events.3 = {
 		}
 		custom_tooltip = {
 			text = br_ere_events.3.btt
-			annex_country = { country = c:THE }
-			annex_country = { country = c:MOE }
+			#annex_country = { country = c:THE }
+			#annex_country = { country = c:MOE }
 
 			c:HE1 ?= {
 				make_subject_of = {
@@ -482,6 +486,7 @@ br_ere_events.4 = {
 			}
 			ordered_owned_non_rural_location = {
 				limit = {
+					NOT = { has_building = building_type:jewish_district }
 					"religion_percentage(religion:judaism)" > 0
 				}
 				order_by = "religion_percentage(religion:judaism)"
@@ -493,6 +498,7 @@ br_ere_events.4 = {
 		else = {
 			ordered_owned_location = {
 				limit = {
+					NOT = { has_building = building_type:jewish_district }
 					"religion_percentage(religion:judaism)" > 0	
 				}
 				order_by = "religion_percentage(religion:judaism)"

@@ -14,7 +14,7 @@ international_organization_manager = {
 
 		map_color = rgb { 35  65  175 }
 
-		members = { LOT FRA UBV HAB LBV SLZ TIR BRC BAM PSS GRF FRE TNT CLI ORT PAL REG BRA AUG SWA MEI MAG HES MAI HAI ABA ASD ATI CEV CHX CNV MTB BLL BNT HBG
+		members = { LOT FRA UBV HAB LBV SLZ TIR BRC BAM PSS GRF FRE TNT CLI ORT PAL REG BRA AUG SWA MEI MAG MAI HAI ABA ASD ATI CEV CHX CNV MTB BLL BNT HBG
 		COT CRR FLO GEN LUC MAN MFA MLO MND MSP PAR PAV PIE PIS PRA SAL SAV GNV SIE PTG TTN VLT HOL BRB LUX LIE CHN LIM NAM LOO VBG HRN CJK BSC VER MOU DAU ORA FRT BXN
 		UTR FRI DIT HSA LUB LBB THU BRE BRM BRG STE SPY PLN GLA SOR SPB SWB RUP HVB SWR WRN MKL RZB GSW WOL KMM LAU HAM HBS BBG ANH BNB MFE MRB NMB QUB WMA SWZ SCL AQU PRO
 		FLD SHS NHS MLH ERF HSF PDB ZIG HNA BUD WTZ DIE FRN ERB WRM SYN KOL DUN APR AAC JUL GEL ZUT GMK WTG DTM ESS MRS KLE ANB LPP HOX RVB MDN OSN TCK MUN
@@ -82,6 +82,8 @@ international_organization_manager = {
 				MLO
 				PRO
 				UBV
+				FLA
+				
 		}
 		archbishop_elector = {
 				# The 5 bishops
@@ -108,7 +110,7 @@ international_organization_manager = {
 			ESS HOX MDN OSN MUN HDH VRD UTR CAM STV SCL AQU BRE MOU MAG BMS BLB MUR
 		}
 		imperial_prince = {
-			HAB LBV GRF TNT CLI ORT SWA HES CEV MTB BNT CRR FLO MFA MSP FKN
+			HAB LBV GRF TNT CLI ORT SWA CEV MTB BNT CRR FLO MFA MSP FKN
 			PIE PRA SAL SAV GNV PTG HOL BRB LUX LIE CHN LIM NAM LOO VBG HRN CJK DAU ORA
 			FRT BXN HSA LBB THU BRG STE PLN GLA SOR SPB RUP SWR WRN MKL GSW WOL LAU BBG ANH BNB MFE QUB 
 			WMA SWZ PRO SHS ERF ZIG HNA BUD DIE ERB SYN DUN JUL GEL ZUT GMK WTG MRS KLE ANB LPP GLN
@@ -471,44 +473,45 @@ international_organization_manager = {
 	#################################################################
 	# 				Seljuks										#
 	#################################################################
-	add_international_organization = {
-		type = ilkhanate #do a proper rework into something more interesting
-		creation_date = 1066.1.1 #somewhere around there
-		map_color = rgb { 60 150 230 }
-		members = { 
-			#Borjigid Faction
+	#Pulled for now will be reworked later.
+	#add_international_organization = {
+		#type = ilkhanate #do a proper rework into something more interesting
+		#creation_date = 1066.1.1 #somewhere around there
+		#map_color = rgb { 60 150 230 }
+		#members = { 
+			##Borjigid Faction
 
-			ERE MZN HDN QOM KSA ASR SFR SBZ KHT
-			BDS #Baduspanids
-			KRT MRV KHF #Kartids
-			KAR #Huleguids
+			#ERE MZN HDN QOM KSA ASR SFR SBZ KHT
+			#BDS #Baduspanids
+			#KRT MRV KHF #Kartids
+			#KAR #Huleguids
 
-			#Jalayirid Faction
+			##Jalayirid Faction
 
-			TUR ARD ATZ DML HDR HLL HNY IHB KEL KKL KLR KRI KTW MKW RKL SLI SRV SYY ZBR
-			BHT BIT DIL DMB DSN EGL HKK HZN HZR MZJ SOH ZRQ ZZR #Sutayids
-			SYU KCN GAN
-			AQQ QAR
+			#TUR ARD ATZ DML HDR HLL HNY IHB KEL KKL KLR KRI KTW MKW RKL SLI SRV SYY ZBR
+			#BHT BIT DIL DMB DSN EGL HKK HZN HZR MZJ SOH ZRQ ZZR #Sutayids
+			#SYU KCN GAN
+			#AQQ QAR
 
-			#Unaligned
+			##Unaligned
 
-			#ARM KCN SYU VDZ #Armenia
-			#GEO AAI SKI SME #Georgia
-			KHU #Injuids
-			MKR BMP BLA KLW #Makran
-			ORM FAL JSK #Ormus
-			ATQ FMN HSN HZP KHN KHZ KLA KRM LCK LHJ LST MIH MZF RNK RSH SHB SRB TLM
-		}
+			##ARM KCN SYU VDZ #Armenia
+			##GEO AAI SKI SME #Georgia
+			#KHU #Injuids
+			#MKR BMP BLA KLW #Makran
+			#ORM FAL JSK #Ormus
+			#ATQ FMN HSN HZP KHN KHZ KLA KRM LCK LHJ LST MIH MZF RNK RSH SHB SRB TLM
+		#}
 		
-		laws = {
-		}
+		#laws = {
+		#}
 
-		ilkhan_claimant = {
-			TUR ERE KAR ATQ
-		}
-		#ruler_term = {	 character = tur_orhan start_date = 1324.1.1 regnal_number = 1	}
+		#ilkhan_claimant = {
+			#TUR ERE KAR ATQ
+		#}
+		##ruler_term = {	 character = tur_orhan start_date = 1324.1.1 regnal_number = 1	}
 
-	}
+	#}
 
 	 #################################################################
 	# 				Tatar Yoke										#
@@ -573,47 +576,31 @@ international_organization_manager = {
 	#################################################################
 	# 				Autocephalous Patriarchates						#
 	#################################################################
+	###Orthodox
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 330.1.1
 		members = { 
-			BYZ EPI TRE VBK NOV SER
-			PSK ORE SMO FMB MOS VLR UGL YRV TPS BLO YAR RSO 
-			TVE KAS KLN ZUB DMI GLM RZH VYA TRB BRY CHR STS NVS 
-			RYL NSL KCH KZK TRS RYA PRK SKY NZH GRS SZL MRM KOS MOG
+			BYZ EPI TRE FEO
 
-			BIA BLD HTN HSC IAS SRC SSI
-			VOL HAL KIE POK TUV PNK SSK MSV NRK DRU
-			FEO	
 			#BR ADDED
 			ICO AON S1Y B0R A1G K1B
 			MOE THS PAF HE1 ACH
 			#MKB #CHY #BNK
 			AN1 AN2 AN3 AN4 AN5
-			#ZAZ RH1 RH2 RH3
+
 			AN6 AN7 AN8 AN9 AN10 AN11 AN12 P2N P3N
 			AN14 AN15 AN16 AN27 AN28 AN29 AN30 AN31 AN32
 
+			B7L WA6 WA4 WA5
 			#Athos
 			HC0
+			OHS
 
-			#Antioch
-			OHS AOI
+			SER
 
-			#Rome
-			S1C S2C S3C S5C N3P DYR MTR ANT THP MZK SAR
-
-			#Cyprus
-			KYP
-
-			#Alexandria
-			#RIC
-
-			#Bulgarian 
-			BUL RH0 B1L WA0 WA1 WA2 SE0 SE1 SE2
-
-			#Georgian
-			GEO AAI SME CPA HTY HYT KDA KIP TEM ALN SMS SGO
+			# Moldovia
+			BIA BLD HTN HSC IAS SRC SSI
 
 		}
 		variables = { 
@@ -623,65 +610,113 @@ international_organization_manager = {
 		laws = {
 			dual_nature
 			high_christology
-			byzantine_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			caesaropapism_tenet
+		}
+	}
+
+	add_international_organization = {
+		type = autocephalous_patriarchate
+		creation_date = 451.1.1
+		members = { AOI }
+		variables = {
+			religion = religion:br_antiochian_orthodox
+			seat = location:antioch
+		}
+		laws = {
+			dual_nature
+			high_christology
+			accept_essence_tenet
+			accept_person_tenet
+			accept_prosopon_tenet
+			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+		}
+	}
+
+	add_international_organization = {
+		type = autocephalous_patriarchate
+		creation_date = 451.1.1
+		members = { }
+		variables = {
+			religion = religion:orthodox
+			seat = location:alexandria
+		}
+		laws = {
+			dual_nature
+			high_christology
+			accept_essence_tenet
+			accept_person_tenet
+			accept_prosopon_tenet
+			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+		}
+	}
+
+	add_international_organization = {
+		type = autocephalous_patriarchate
+		creation_date = 451.1.1
+		members = { }
+		variables = {
+			religion = religion:orthodox
+			seat = location:jerusalem
+		}
+		laws = {
+			dual_nature
+			high_christology
+			accept_essence_tenet
+			accept_person_tenet
+			accept_prosopon_tenet
+			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
 		}
 	}
 
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 1235.1.1
-		members = {  }
+		members = { BUL RH0 B1L WA0 WA1 WA2 SE0 SE1 SE2 SMC B2L }
 		variables = { 
-			religion = religion:orthodox
+			religion = religion:br_slavic_orthodox
 			seat = location:tarnovo
 		}
 		laws = {
 			dual_nature
 			high_christology
-			byzantine_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 1010.1.1
-		members = { }
+		members = { GEO AAI SME CPA HTY HYT KDA KIP TEM ALN SMS SGO }
 		variables = { 
-			religion = religion:orthodox
+			religion = religion:br_georgian_orthodox
 			seat = location:tbilisi
 		}
 		laws = {
 			dual_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 431.1.1
-		members = { }
+		members = { KYP }
 		variables = { 
 			religion = religion:orthodox
 			seat = location:nicosia_cyp
@@ -689,14 +724,11 @@ international_organization_manager = {
 		laws = {
 			dual_nature
 			high_christology
-			catholic_influenced_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			cooperation_between_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -711,14 +743,11 @@ international_organization_manager = {
 		laws = {
 			composite_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -733,14 +762,11 @@ international_organization_manager = {
 		laws = {
 			composite_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -755,14 +781,11 @@ international_organization_manager = {
 		laws = {
 			composite_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -777,14 +800,11 @@ international_organization_manager = {
 		laws = {
 			composite_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 
@@ -799,14 +819,11 @@ international_organization_manager = {
 		laws = {
 			composite_nature
 			high_christology
-			local_traditions_and_rites
 			accept_essence_tenet
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
-			independent_acting_patriarchs_tenet
-			independent_authorities_tenet
 		}
 	}
 

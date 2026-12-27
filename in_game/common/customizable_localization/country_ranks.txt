@@ -504,6 +504,23 @@
 		}
 	}
 	
+	text = {
+		localization_key = rank_empire_timurid_timur
+		trigger = {
+			country_rank_is_empire = yes
+			tag = TIM
+			ruler ?= character:chg_timur_lame_borjigin
+		}
+	}
+
+	text = {
+		localization_key = rank_empire_timurid_successor
+		trigger = {
+			country_rank_is_empire = yes
+			tag = TIM
+		}
+	}
+
 	# Horde
 	text = {
 		localization_key = rank_empire_horde
@@ -709,7 +726,7 @@
 		trigger = {
 
 			country_rank_is_empire = yes
-			has_variable = spa_catholic_kings_title # flavor_cas.22
+			has_variable = spa_catholic_kings_title # cas_catholic_monarchs_decision
 			trigger_if = { #this key is used both for the country (Empire) and the ruler through adding a suffix (Most Catholic Emperor), so if we're getting it for a character, then we need to check they were actually a ruler from the time that this change came about
 				limit = {
 					exists = scope:character
@@ -769,7 +786,7 @@
 		localization_key = rank_empire_slovene
 		trigger = {
 			country_rank_is_empire = yes
-			court_dialect ?= dialect:slovene_dialect
+			court_language ?= language:slovene_language
 		}
 	}
 
@@ -1028,7 +1045,7 @@
 		localization_key = rank_kingdom_catholic_spain
 		trigger = {
 			country_rank_is_kingdom = yes
-			has_variable = spa_catholic_kings_title # flavor_cas.22
+			has_variable = spa_catholic_kings_title # cas_catholic_monarchs_decision
 			trigger_if = { #this key is used both for the country (Empire) and the ruler through adding a suffix (Most Catholic Emperor), so if we're getting it for a character, then we need to check they were actually a ruler from the time that this change came about
 				limit = {
 					exists = scope:character
@@ -1103,6 +1120,23 @@
 
 			country_rank_is_kingdom = yes
 			government_type = government_type:theocracy
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_timurid_timur
+		trigger = {
+			country_rank_is_kingdom = yes
+			tag = TIM
+			ruler ?= character:chg_timur_lame_borjigin
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_timurid_successor
+		trigger = {
+			country_rank_is_kingdom = yes
+			tag = TIM
 		}
 	}
 
@@ -1904,6 +1938,7 @@
 		trigger = {
 			OR = {
 				tag = ANR
+				tag = ACH
 				AND = {
 					OR = {
 						culture = culture:welsh
@@ -1969,6 +2004,7 @@
 						tag = LOI
 						tag = MNN
 						tag = PLE
+						tag = ARG
 					}
 				}
 			}
@@ -2626,7 +2662,7 @@
 		localization_key = rank_county_slovene
 		trigger = {
 			country_rank_is_county = yes
-			court_dialect ?= dialect:slovene_dialect
+			court_language ?= language:slovene_language
 		}
 	}
 

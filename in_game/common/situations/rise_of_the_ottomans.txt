@@ -1,9 +1,11 @@
 ﻿REPLACE_OR_CREATE:rise_of_the_ottomans = {
+	content_age = age_1_traditions
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_rise_of_the_ottomans
 
-	content_trigger = {
-		OR = {
+	content_visible = {
+		type = country
+		trigger = {
 			tag = TUR
 		}
 	}
@@ -26,7 +28,7 @@
 					custom_tooltip = {
 						text = strongest_beylik_has_over_75_locations
 						var:strongest_beylik_variable = {
-							num_locations > 500
+							num_locations >= 500
 							num_of_non_rural >= 50
 						}
 					}
@@ -38,7 +40,7 @@
 					custom_tooltip = {
 						text = strongest_beylik_has_over_75_locations
 						var:strongest_beylik_variable = {
-							num_locations > 500
+							num_locations >= 500
 							num_of_non_rural >= 50
 						}
 					}
@@ -424,7 +426,7 @@
 				var:strongest_beylik_variable ?= {
 					num_locations > 300
 					num_of_non_rural >= 30
-					owns = location:constantinople
+					#owns = location:constantinople
 					NOT = { has_variable = roto600_variable }
 				}
 			}
@@ -462,9 +464,9 @@
 			limit = {
 				has_owner = yes
 				OR = {
-					this = location:konya
-					this = location:sivas
-					this = location:erzurum
+					this = location:mosul #konya
+					this = location:tabriz #sivas
+					this = location:aleppo #erzurum
 				}
 			}
 			custom_tooltip = "TRUNK_ROAD_TOOLTIP"
@@ -535,9 +537,9 @@
 			limit = {
 				has_owner = yes
 				OR = {
-					this = location:konya
-					this = location:sivas
-					this = location:erzurum
+					this = location:mosul #konya
+					this = location:tabriz #sivas
+					this = location:aleppo #erzurum
 				}
 			}
 			value = yellow

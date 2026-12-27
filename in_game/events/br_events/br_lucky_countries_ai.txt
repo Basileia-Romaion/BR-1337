@@ -508,44 +508,20 @@ br_lucky_countries_ai.12 = {
     }
 	trigger = {
 		is_ai = yes
-		c:TNE ?= {
+		c:DRE ?= {
 			is_ai = yes
 		}
-		c:ANJ ?= {
+		c:PRC ?= {
 			is_ai = yes
 		}
-		c:CEX ?= {
-			is_ai = yes
-		}
-		c:POI ?= {
+		c:ALE ?= {
 			is_ai = yes
 		}
 	}
 	immediate = {
-		c:TNE ?= {
-			make_subject_of = {
-				target = c:FRA
-				type = subject_type:vassal
-			}
-		}
-		c:ANJ ?= {
-			make_subject_of = {
-				target = c:FRA
-				type = subject_type:vassal
-			}
-		}
-		c:CEX ?= {
-			make_subject_of = {
-				target = c:FRA
-				type = subject_type:vassal
-			}
-		}
-		c:POI ?= {
-			make_subject_of = {
-				target = c:FRA
-				type = subject_type:vassal
-			}
-		}
+		annex_country = { country = c:DRE }
+		annex_country = { country = c:PRC }
+		annex_country = { country = c:ALE }
 	}
 }
 

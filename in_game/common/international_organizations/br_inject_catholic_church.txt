@@ -1,0 +1,20 @@
+﻿#BR inject so insular can join/cleath catholic church IO
+TRY_INJECT:catholic_church = {
+	TRY_INJECT:can_join_trigger = {
+		or = {
+			religion = religion:catholic
+			religion = religion:insular
+			religion = religion:br_mozarabic_church
+		}
+		is_rebel_country = no
+	}
+	TRY_INJECT:auto_leave_trigger = {
+		not = {
+			or = {
+				religion = religion:catholic
+				religion = religion:insular
+				religion = religion:br_mozarabic_church
+			}
+		}
+	}
+}

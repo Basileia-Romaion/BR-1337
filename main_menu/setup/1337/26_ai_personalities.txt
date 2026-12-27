@@ -82,9 +82,9 @@ countries = {
 		SON ?= { ai_personality = ai_isolationist }  # Songhai
 
 		# Friendly: diplomacy-first, build alliances and accept fair peace
-		PAP ?= { ai_personality = ai_friendly }  # Papal States
-		FLO ?= { ai_personality = ai_friendly }  # Florence
-		BUR ?= { ai_personality = ai_friendly }  # Burgundy
+		PAP ?= { ai_personality = ai_diplomatic }  # Papal States
+		FLO ?= { ai_personality = ai_diplomatic }  # Florence
+		BUR ?= { ai_personality = ai_diplomatic }  # Burgundy
 
 		TYR ?= { ai_personality = ai_aggressive }
 		MYO ?= { ai_personality = ai_aggressive }
@@ -127,8 +127,8 @@ countries = {
 		CWM ?= { ai_personality = ai_opportunistic }
 		LOI ?= { ai_personality = ai_opportunistic }
 
-		CVN ?= { ai_personality = ai_friendly }
-		AMA ?= { ai_personality = ai_friendly }
+		CVN ?= { ai_personality = ai_diplomatic }
+		AMA ?= { ai_personality = ai_diplomatic }
 
 		OIL ?= { ai_personality = ai_balanced }
 		KID ?= { ai_personality = ai_balanced }

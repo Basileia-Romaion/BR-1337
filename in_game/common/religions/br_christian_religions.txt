@@ -1,0 +1,217 @@
+﻿#BR added sub-faiths
+
+insular = {
+	#doctrines = {
+		#authority_doctrine = presbyterian_position
+		#dominion_doctrine = royal_supremacy_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = faith_and_works_position
+	#}
+	#sacred_doctrines = { authority_doctrine vocation_doctrine }
+	color = map_IRE
+	group = christian
+
+	language = church_dialect
+
+	has_religious_influence = yes
+	religious_aspects = 2
+	has_canonization = yes
+
+	has_patriarchs = yes	
+	has_autocephalous_patriarchates = yes
+	use_icons = yes
+	important_country = PAP
+
+	goods_demand_modifier = {
+		fish = 1.25
+	}
+	clergy_goods_demand_modifier = {
+		incense = 2
+		books = 1.25
+	}
+
+	definition_modifier = {
+		nobles_estate_max_tax = -0.2
+		global_nobles_estate_power = 1
+		global_clergy_max_literacy = 5
+		tolerance_heretic = 1
+        tolerance_heathen = 1
+		
+		can_have_monasteries = yes
+		maximum_religious_influence = 900
+		country_allow_canonization = yes
+	}
+	
+	opinions = {
+		catholic = kindred
+		orthodox = kindred
+		judaism = negative
+		sunni = enemy
+		shia = enemy
+		ibadi = enemy
+	}
+}
+
+br_mozarabic_church = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = free_church_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = transubstantiation_position
+		#grace_doctrine = faith_and_works_position
+	#}
+	#sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
+	color = map_ADU
+	group = christian
+
+	language = church_dialect
+
+	needs_reform = yes
+	has_religious_influence = yes
+	religious_aspects = 1
+
+	has_canonization = yes
+	#celibate_clergy = yes
+
+	important_country = PAP
+
+	goods_demand_modifier = {
+		fish = 1.25
+	}
+	clergy_goods_demand_modifier = {
+		incense = 2
+	}
+
+	definition_modifier = {
+		monthly_religious_influence = 0.1
+		omens_offered = 3
+	}
+
+	opinions = {
+		catholic = kindred
+		orthodox = positive
+		judaism = positive
+		sunni = positive
+	}
+	
+	tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
+}
+
+br_slavic_orthodox = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	color = rgb { 66  113  69 }
+	group = christian
+
+	has_canonization = yes
+	has_autocephalous_patriarchates = yes
+	has_religious_influence = yes
+	use_icons = yes
+	religious_aspects = 1
+
+	clergy_goods_demand_modifier = {
+		incense = 2
+	}
+
+	definition_modifier = {
+		global_monthly_art_start_chance = 0.1
+		monthly_religious_influence = 0.1
+		omens_offered = 3
+	}
+
+	opinions = {
+		orthodox = kindred
+		sunni = enemy
+		shia = enemy
+	}
+
+	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+}
+
+br_antiochian_orthodox = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = concord_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	color = rgb { 195 44 65 }
+	group = christian
+
+	has_canonization = yes
+	has_autocephalous_patriarchates = yes
+	has_religious_influence = yes
+	use_icons = yes
+	religious_aspects = 1
+
+	clergy_goods_demand_modifier = {
+		incense = 2
+	}
+
+	definition_modifier = {
+		global_monthly_art_start_chance = 0.1
+		monthly_religious_influence = 0.1
+		omens_offered = 3
+	}
+
+	opinions = {
+		orthodox = kindred
+		paulicianism = negative
+		sunni = enemy
+		shia = enemy
+		judaism = positive
+	}
+
+	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+}
+
+br_georgian_orthodox = {
+	#doctrines = {
+		#authority_doctrine = conciliar_position
+		#dominion_doctrine = royal_supremacy_position
+		#vocation_doctrine = vows_position
+		#sacraments_doctrine = holy_mystery_position
+		#grace_doctrine = synergism_position
+	#}
+	#sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	color = map_GEO
+	group = christian
+
+	has_canonization = yes
+	has_autocephalous_patriarchates = yes
+	has_religious_influence = yes
+	use_icons = yes
+	religious_aspects = 1
+
+	clergy_goods_demand_modifier = {
+		incense = 2
+	}
+
+	definition_modifier = {
+		global_monthly_art_start_chance = 0.1
+		monthly_religious_influence = 0.1
+		omens_offered = 3
+	}
+
+	opinions = {
+		orthodox = kindred
+		sunni = enemy
+		shia = enemy
+	}
+
+	tags = { orthodox_gfx eastern_christian_gfx christian_gfx abrahamic_gfx }
+
+}
+
+
