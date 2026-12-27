@@ -4,6 +4,10 @@ TRY_INJECT:castle_advance = {
 	unlock_unit = br_unit_trebuchet
 }
 
+TRY_INJECT:gra_skillful_envoys = {
+	allow_tributary_subject = yes
+}
+
 REPLACE_OR_CREATE:north_american_warrior_societies = {
 	age = age_2_renaissance
 	icon = warrior_lodge
