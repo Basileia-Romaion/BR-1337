@@ -1389,8 +1389,8 @@ countries = {
 
 	MAG = {	#Magdeburg
 		own_control_core = {
-			magdeburg juterbog jerichow burg wolmirstedt
-			haldensleben calbe halle_an_der_saale
+			magdeburg juterbog jerichow burg
+			calbe halle_an_der_saale
 		}
 
 		starting_technology_level = 3
@@ -19176,57 +19176,67 @@ countries = {
 		country_rank = rank_county
 		capital = bouillon
 	}
-	#BR Note rework Bavaria - Drogan
-	LBV = {	#Austria
+
+	HAB = {	#Austria
 		own_control_core = {
-			vienna amstetten austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
-			graz feldbach furstenfeld judenburg kapfenberg leoben liezen murau murzzuschlag rottenmann schladming voitsberg weiz #Duchy of Styria
-			linz bad_ischl freistadt gmunden kirchdorf perg rohrbach st_georgen steyr wels #Duchy of Upper Austria
+			vienna austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
 		}
-		
+
 		starting_technology_level = 3
 		include = "expl_western_europe"
 		include = "catholic_monarchy_no_coast"
-		include = "feudal_europe"
 		include = "german_principality"
 		government = {
-			ruler = ubv_ludwig_iv_wittelsbach
-			
-			ruler_term = { character = ubv_ludwig_ii_wittelsbach start_date = 1253.11.29 end_date = 1294.2.2 regnal_number = 2 }
+
+			ruler = hab_albrecht_ii_habsburg
+			consort = frt_johanna_pfirt
+
+			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
 			ruler_term = {
-				character = ubv_rudolf_i_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 1
-				character = ubv_ludwig_iv_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 4
+				character = hab_albrecht_i_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 1 # As Co-Ruler
+				character = boh_rudolf_ii_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 2 # As Co-Ruler
 			}
-			ruler_term = { character = ubv_ludwig_iv_wittelsbach start_date = 1317.1.1 regnal_number = 4 }
-			
+			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1283.6.1 end_date = 1298.11.21 regnal_number = 1 }
+			ruler_term = {
+				character = hab_albrecht_i_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 1
+				character = boh_rudolf_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 3
+			}
+			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1307.7.3 end_date = 1308.5.1 regnal_number = 1 }
+			ruler_term = {
+				character = hab_friedrich_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
+				character = hab_leopold_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
+			}
+			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
+			ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
+			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+
 			regnal_numbers = {
-				name_stephen = 1
-				name_henry = 14
-				name_otto = 4
-				name_louis = 4
-				name_rudolf = 1
+				name_rudolf = 3
+				name_albert = 2
+				name_frederick = 1
 				name_leopold = 1
-				name_welf = 2
-				name_conrad = 2
-				name_berthold = 1
-				name_everard = 1
-				name_arnulf = 1
-				name_leopold = 1
+				name_otto = 1
 			}
-			
-			laws = {
-				royal_court_customs_law = itinerant_court_policy
-			}
+
+			#societal values
+			serfdom_vs_free_subjects = -60
+			offensive_vs_defensive = -30
+			land_vs_naval = -80
+			belligerent_vs_conciliatory = -40
+			outward_vs_inward = -50
 		}
-		dynasty = wittelsbach_dynasty
-		
+
 		tolerated_cultures = {
+			rhine_alemannic
 			southern_bavarian
+			slovene
 		}
 
 		country_rank = rank_duchy
+		dynasty = habsburg_dynasty
 		capital = vienna
 	}
+
 
 	HUN = {	#Hungary
 		own_control_core = {
@@ -35610,10 +35620,12 @@ countries = {
 	}
 
 	STY = {	#Styria
+		own_control_core = {
+			graz feldbach furstenfeld judenburg kapfenberg leoben murau murzzuschlag rottenmann voitsberg weiz #Duchy of Styria
+		}
 		our_cores_conquered_by_others = {
-			graz liezen rottenmann murzzuschlag
-			kapfenberg leoben furstenfeld weiz feldbach
-			schladming voitsberg judenburg murau
+			liezen
+			schladming
 			pitten wiener_neustadt
 			leibnitz
 			ptuj maribor slovenj_gradec
@@ -35626,7 +35638,7 @@ countries = {
 		include = "german_principality_not_present"
 		country_rank = rank_duchy
 		government = {
-			ruler = random
+			ruler = hab_otto_habsburg
 
 			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
 			ruler_term = {
@@ -35645,7 +35657,7 @@ countries = {
 			}
 			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
 			# ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
-			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+			ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
 
 			regnal_numbers = {
 				name_odoacer = 2
@@ -35661,7 +35673,7 @@ countries = {
 		capital = graz
 	}
 
-	HAB = {	#Carinthia
+	CRH = {	#Carinthia
 		own_control_core = {
 			klagenfurt st_veit steinfeld volkermarkt #Duchy of Carinthia
 			ljubljana kranj novo_mesto postojna #Duchy of Carniola
@@ -35681,45 +35693,35 @@ countries = {
 		include = "german_principality"
 		country_rank = rank_duchy
 		government = {
+			ruler = ubv_ludwig_iv_wittelsbach
 			
-			ruler = hab_albrecht_ii_habsburg
-			consort = frt_johanna_pfirt
-			
-			ruler_term = { character = hab_rudolf_i_habsburg start_date = 1276.11.1 end_date = 1282.12.1 regnal_number = 1 }
+			ruler_term = { character = ubv_ludwig_ii_wittelsbach start_date = 1253.11.29 end_date = 1294.2.2 regnal_number = 2 }
 			ruler_term = {
-				character = hab_albrecht_i_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 1 # As Co-Ruler
-				character = boh_rudolf_ii_habsburg start_date = 1282.12.1 end_date = 1283.6.1 regnal_number = 2 # As Co-Ruler
+				character = ubv_rudolf_i_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 1
+				character = ubv_ludwig_iv_wittelsbach start_date = 1294.2.2 end_date = 1317.1.1 regnal_number = 4
 			}
-			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1283.6.1 end_date = 1298.11.21 regnal_number = 1 }
-			ruler_term = {
-				character = hab_albrecht_i_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 1
-				character = boh_rudolf_habsburg start_date = 1298.11.21 end_date = 1307.7.3 regnal_number = 3
-			}
-			ruler_term = { character = hab_albrecht_i_habsburg start_date = 1307.7.3 end_date = 1308.5.1 regnal_number = 1 }
-			ruler_term = {
-				character = hab_friedrich_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
-				character = hab_leopold_i_habsburg start_date = 1308.5.1 end_date = 1326.2.28 regnal_number = 1 # As Co-Ruler
-			}
-			ruler_term = { character = hab_friedrich_i_habsburg start_date = 1326.2.28 end_date = 1330.1.13 regnal_number = 1 }
-			ruler_term = { character = hab_albrecht_ii_habsburg start_date = 1330.1.13 regnal_number = 2 }
-			#ruler_term = { character = hab_otto_habsburg start_date = 1330.1.13 regnal_number = 1 } # As Co-Ruler
+			ruler_term = { character = ubv_ludwig_iv_wittelsbach start_date = 1317.1.1 regnal_number = 4 }
 			
 			regnal_numbers = {
-				name_rudolf = 3
-				name_albert = 2
-				name_frederick = 1
+				name_stephen = 1
+				name_henry = 14
+				name_otto = 4
+				name_louis = 4
+				name_rudolf = 1
 				name_leopold = 1
-				name_otto = 1
+				name_welf = 2
+				name_conrad = 2
+				name_berthold = 1
+				name_everard = 1
+				name_arnulf = 1
+				name_leopold = 1
 			}
 			
-			#societal values
-			serfdom_vs_free_subjects = -60
-			offensive_vs_defensive = -30
-			land_vs_naval = -80
-			belligerent_vs_conciliatory = -40
-			outward_vs_inward = -50
+			laws = {
+				royal_court_customs_law = itinerant_court_policy
+			}
 		}
-		dynasty = habsburg_dynasty
+		dynasty = wittelsbach_dynasty
 		capital = klagenfurt
 	}
 
@@ -35730,6 +35732,14 @@ countries = {
 			erding rosenheim mallersdorf rottenburg
 			munich ebersberg tolz andechs weilheim schongau landsberg indersdorf wasserburg parsberg
 			pfaffenhofen friedberg ingolstadt neuburg_an_der_donau kitzbuhel kufstein burglengenfeld
+
+			linz st_georgen
+			freistadt perg rohrbach
+			steyr bad_ischl gmunden kirchdorf wels
+			liezen schladming
+			roding
+			amstetten waidhofen
+			laufen muhldorf
 		}
 
 		starting_technology_level = 3
@@ -35791,32 +35801,6 @@ countries = {
 		dynasty = wittelsbach_dynasty
 	}
 
-	#HAB = {	#Revolter Tag
-		#our_cores_conquered_by_others = {
-			#vienna amstetten austria_baden bruck_leitha ganserndorf hollabrunn horn korneuburg krems lilienfeld scheibbs melk mistelbach pitten tulln waidhofen_an_der_thaya wiener_neustadt zwettl  #Duchy of Lower Austria
-			#klagenfurt st_veit steinfeld volkermarkt #Duchy of Carinthia
-			#ljubljana kranj novo_mesto postojna #Duchy of Carniola
-			#graz feldbach furstenfeld judenburg kapfenberg leoben liezen maribor murau murzzuschlag rottenmann schladming slovenj_gradec voitsberg weiz #Duchy of Styria
-			#linz bad_ischl freistadt gmunden kirchdorf perg rohrbach st_georgen steyr wels #Duchy of Upper Austria
-		#}
-#
-		#starting_technology_level = 3
-		#include = "expl_western_europe"
-		#include = "catholic_monarchy_no_coast"
-		#include = "feudal_europe"
-		#include = "expl_northern_europe"
-		#include = "german_principality"
-		#country_rank = rank_duchy
-#		
-#		
-		#tolerated_cultures = {
-			#swabian
-			#upper_palatine
-		#}
-#
-		#capital = munich
-		#dynasty = wittelsbach_dynasty
-	#}
 
 	EIC = {	#Eichst�tt
 		own_control_core = {
@@ -35884,13 +35868,21 @@ countries = {
 		dynasty = henneberg_dynasty
 	}
 
-	FKN = {	#W�rzburg
+	FKN = {
 		own_control_core = {
 			wurzburg hassfurt karlstadt mellrichstadt konigshofen schweinfurt bruckenau
 			meiningen schleusingen schmalkalden
 			aschach
 			coburg hildburghausen #Lordship of Coburg
 			kitzingen uffenheim
+			wunsiedel hof
+
+			#HES
+			kassel rotenburg eschwege frankenberg marburg alsfeld
+			giessen melsungen
+			hunfeld
+			kronach lichtenfels
+			kulmbach bayreuth
 		}
 
 		starting_technology_level = 3
@@ -35900,19 +35892,24 @@ countries = {
 		include = "expl_northern_europe"
 		include = "german_principality"
 		government = {
+			ruler = hes_heinrich_ii_hesse
+			ruler_term = {	character = hes_otto_i_hesse start_date = 1308.1.1 end_date = 1328.1.17 regnal_number = 1	}
+			ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
+
 			regnal_numbers = {
-				name_otto = 2
-				name_berthold = 4
-				name_henry = 7
+				name_otto = 1
+				name_henry = 2
 			}
-			ruler = hnb_berthold_iv_henneberg_schleusingen
+			reforms = {
+				landgraviate
+			}
 		}
 
 		tolerated_cultures = {
 			rhine_franconian
 		}
 
-		dynasty = henneberg_dynasty
+		dynasty = hessen_dynasty
 		country_rank = rank_duchy
 		capital = wurzburg
 	}
@@ -36197,7 +36194,7 @@ countries = {
 	SLZ = {	#Salzburg
 		own_control_core = {
 			salzburg hallein st_johann saalfelden leibnitz tamsweg friesach
-			bischofshofen zell_am_see mittersill laufen muhldorf
+			bischofshofen zell_am_see mittersill
 			ptuj zell_am_ziller
 		}
 
@@ -36225,8 +36222,8 @@ countries = {
 
 	BAM = {	#Bamberg
 		own_control_core = {
-			bamberg kronach
-			forchheim lichtenfels pegnitz
+			bamberg
+			forchheim pegnitz
 		}
 		
 		starting_technology_level = 3
@@ -36662,7 +36659,7 @@ countries = {
 	FRE = {	#Freising
 		own_control_core = {
 			freising miesbach garmisch
-			skofja_loka waidhofen
+			skofja_loka
 		}
 
 		starting_technology_level = 3
@@ -36731,11 +36728,11 @@ countries = {
 
 	PAL = {	#The Palatinate
 		own_control_core = {
-			amberg eschenbach neumarkt roding sulzbach cheb #Oberpfalz
+			amberg eschenbach neumarkt sulzbach cheb #Oberpfalz
 		}
 
 		our_cores_conquered_by_others = {
-			sinsheim oppenheim
+			sinsheim oppenheim roding
 			kaiserslautern neustadt_an_der_haardt germersheim heidelberg #Heidelberg
 		}
 		
@@ -37920,8 +37917,7 @@ countries = {
 
 	ANS = {	#Ansbach
 		own_control_core = {
-			ansbach wunsiedel bayreuth neustadt schwabach
-			kulmbach
+			ansbach neustadt schwabach
 		}
 
 		starting_technology_level = 3
@@ -38143,7 +38139,7 @@ countries = {
 	SWA = {	#Württemberg
 		own_control_core = {
 			stuttgart goppingen sigmaringen welzheim backnang urach nagold riedlingen oberndorf calw
-
+			vaihingen horb villingen saulgau
 			#HAB
 			krumbach gunzburg wertingen #Margraviate of Burgau
 			oberkirch
@@ -38174,7 +38170,7 @@ countries = {
 
 	OET = {	#Oettingen
 		own_control_core = {
-			oettingen vaihingen
+			oettingen
 		}
 
 		starting_technology_level = 3
@@ -38296,7 +38292,7 @@ countries = {
 		own_control_core = {
 			waldburg
 			#HAB
-			waldsee saulgau #Lordship of Waldsee
+			waldsee #Lordship of Waldsee
 		}
 
 		starting_technology_level = 3
@@ -38376,7 +38372,7 @@ countries = {
 
 	HHB = {	#Hohenberg
 		own_control_core = {
-			hohenberg horb
+			hohenberg
 		}
 
 		starting_technology_level = 3
@@ -38413,7 +38409,7 @@ countries = {
 		own_control_core = {
 			freiburg
 			#HAB
-			bonndorf villingen waldshut #Landgraviate of Breisgau
+			bonndorf waldshut #Landgraviate of Breisgau
 		}
 
 		starting_technology_level = 3
@@ -38832,7 +38828,7 @@ countries = {
 
 	PLN = { #Plauen
 		own_control_core = {
-			plauen hof
+			plauen
 		}
 
 		starting_technology_level = 3
@@ -39395,7 +39391,7 @@ countries = {
 			western_pomeranian
 		}
 
-		country_rank = rank_duchy
+		#country_rank = rank_duchy
 		capital = lauenburg
 		dynasty = askanier_dynasty
 	}
@@ -39692,7 +39688,7 @@ countries = {
 
 	FLD = {	#Fulda
 		own_control_core = {
-			fulda hunfeld
+			fulda
 		}
 
 		starting_technology_level = 3
@@ -39816,7 +39812,7 @@ countries = {
 	}
 
 	HES = {	#Hesse
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kassel rotenburg eschwege frankenberg marburg alsfeld
 			giessen melsungen
 		}
@@ -39828,12 +39824,9 @@ countries = {
 		include = "expl_northern_europe"
 		include = "german_principality"
 		government = {
-
-			ruler = hes_heinrich_ii_hesse
-
+			ruler = random
 			ruler_term = {	character = hes_otto_i_hesse start_date = 1308.1.1 end_date = 1328.1.17 regnal_number = 1	}
-			ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
-
+			#ruler_term = {	character = hes_heinrich_ii_hesse start_date = 1328.1.17 regnal_number = 2	}
 			regnal_numbers = {
 				name_otto = 1
 				name_henry = 2
@@ -40830,6 +40823,9 @@ countries = {
 			luchow #County of Lüchow
 			uelzen #Amt of Bodenteich
 			stendal osterburg salzwedel gardelegen
+			burgdorf
+			haldensleben wolmirstedt
+			soltau
 		}
 
 		starting_technology_level = 3
@@ -40974,7 +40970,7 @@ countries = {
 
 	HDH = {	#Hildesheim
 		own_control_core = {
-			hildesheim alfeld burgdorf
+			hildesheim alfeld
 		}
 
 		starting_technology_level = 3
@@ -41155,7 +41151,7 @@ countries = {
 
 	VRD = {	#Verden
 		own_control_core = {
-			verden soltau
+			verden
 		}
 
 		starting_technology_level = 3

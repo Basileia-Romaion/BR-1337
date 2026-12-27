@@ -312,48 +312,48 @@ REPLACE_OR_CREATE:GBR_f = {
 	}
 }
 
-REPLACE_OR_CREATE:BAV_f = {
-	content_age = age_1_traditions
-	level = 2
-	required_locations_fraction = 0.75
-	rule = historical
+#REPLACE_OR_CREATE:BAV_f = {
+	#content_age = age_1_traditions
+	#level = 2
+	#required_locations_fraction = 0.75
+	#rule = historical
 
-	potential = {
-		culture = culture:danube_bavarian
-	}
+	#potential = {
+		#culture = culture:danube_bavarian
+	#}
 
-	allow = {
-		NOT = {
-			has_estate_privilege = estate_privilege:bavarian_share_of_land
-		}
-		owns = location:munich
-		OR = {
-			has_or_had_tag = UBV
-			NOT = { country_exists = c:UBV }
-		}
-		OR = {
-			has_or_had_tag = LBV
-			NOT = { country_exists = c:LBV }
-		}
-	}
-	
-	name = BAV
-	flag = BAV
-	adjective = BAV_ADJ
-	tag = BAV
-	color = map_BAV
-	
-	areas = {
-		bavaria_area
-	}
-	locations = {
-		braunau
-		ried
-		scharding
-	}
-	form_effect = {
-	}
-}
+	#allow = {
+		#NOT = {
+			#has_estate_privilege = estate_privilege:bavarian_share_of_land
+		#}
+		#owns = location:munich
+		#OR = {
+			#has_or_had_tag = UBV
+			#NOT = { country_exists = c:UBV }
+		#}
+		#OR = {
+			#has_or_had_tag = LBV
+			#NOT = { country_exists = c:LBV }
+		#}
+	#}
+
+	#name = BAV
+	#flag = BAV
+	#adjective = BAV_ADJ
+	#tag = BAV
+	#color = map_BAV
+
+	#areas = {
+		#bavaria_area
+	#}
+	#locations = {
+		#braunau
+		#ried
+		#scharding
+	#}
+	#form_effect = {
+	#}
+#}
 
 REPLACE_OR_CREATE:HAB_f = { 
 	content_age = age_1_traditions

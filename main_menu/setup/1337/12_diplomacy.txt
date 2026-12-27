@@ -385,10 +385,14 @@ diplomacy_manager = {
     dependency = { first = LOT second = ERB subject_type = vassal }
     dependency = { first = AUG second = AGC subject_type = vassal }
     dependency = { first = BRE second = DIT subject_type = vassal }
-    dependency = { first = LAU second = RTB subject_type = vassal }
     dependency = { first = KMM second = NWG subject_type = fiefdom }
 
-    dependency = { first = SAX second = MAG subject_type = vassal }
+    dependency = { first = SAX second = RTB subject_type = vassal }
+    dependency = { first = SAX second = LAU subject_type = vassal }
+    dependency = { first = SAX second = HOY subject_type = vassal }
+    dependency = { first = SAX second = HSP subject_type = vassal }
+    dependency = { first = SAX second = OLD subject_type = vassal }
+    #dependency = { first = SAX second = MAG subject_type = vassal }
     dependency = { first = SAX second = HDH subject_type = vassal }
     dependency = { first = SAX second = GBH subject_type = vassal }
     dependency = { first = SAX second = NIE subject_type = vassal }
@@ -398,7 +402,7 @@ diplomacy_manager = {
     dependency = { first = SAX second = WGO subject_type = vassal }
     dependency = { first = SAX second = HBS subject_type = vassal }
 
-    scripted_mutual = { first = MEI second = HES type = alliance }
+    scripted_mutual = { first = MEI second = FKN type = alliance }
     scripted_oneway = { first = FLA second = HOL type = trade_access }
 
     #Swabia
@@ -422,21 +426,28 @@ diplomacy_manager = {
     dependency = { first = PAL second = WLD subject_type = vassal }
 
     dependency = { first = UBV second = GRF subject_type = vassal }
+    dependency = { first = UBV second = CRH subject_type = vassal }
+    dependency = { first = UBV second = TIR subject_type = vassal }
+    #dependency = { first = UBV second = FRE subject_type = vassal }
+    #dependency = { first = UBV second = PSS subject_type = vassal }
+    dependency = { first = UBV second = HAB subject_type = vassal }
+    dependency = { first = UBV second = STY subject_type = vassal }
 
-    dependency = { first = HAB second = CLI subject_type = vassal }
-    dependency = { first = HAB second = GOR subject_type = vassal }
-    dependency = { first = HAB second = ORT subject_type = vassal }
-    dependency = { first = HAB second = GRK subject_type = vassal }
+    dependency = { first = CRH second = CLI subject_type = vassal }
+    dependency = { first = CRH second = GOR subject_type = vassal }
+    dependency = { first = CRH second = ORT subject_type = vassal }
+    dependency = { first = CRH second = GRK subject_type = vassal }
 
     #Rhine
-    dependency = { first = HES second = ZIG subject_type = vassal }
-    dependency = { first = HES second = WDE subject_type = vassal }
-    dependency = { first = HES second = RDL subject_type = vassal }
-    dependency = { first = HES second = NID subject_type = vassal }
-    dependency = { first = HES second = WTG subject_type = vassal }
-    dependency = { first = HES second = FLK subject_type = vassal }
-    dependency = { first = HES second = BUD subject_type = vassal }
-    dependency = { first = HES second = HNA subject_type = vassal }
+    dependency = { first = FKN second = ZIG subject_type = vassal }
+    dependency = { first = FKN second = WDE subject_type = vassal }
+    dependency = { first = FKN second = RDL subject_type = vassal }
+    dependency = { first = FKN second = NID subject_type = vassal }
+    dependency = { first = FKN second = WTG subject_type = vassal }
+    dependency = { first = FKN second = FLK subject_type = vassal }
+    dependency = { first = FKN second = BUD subject_type = vassal }
+    dependency = { first = FKN second = HNA subject_type = vassal }
+    dependency = { first = FKN second = PAL subject_type = vassal }
 
     dependency = { first = NSA second = DIE subject_type = vassal }
     dependency = { first = NSA second = KTZ subject_type = vassal }
