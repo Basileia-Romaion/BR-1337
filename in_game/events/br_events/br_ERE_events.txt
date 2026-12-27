@@ -65,10 +65,9 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
-				
 			}
 			if = {
 				limit = { country_exists = c:B0R }
@@ -79,7 +78,7 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}
@@ -92,7 +91,7 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}
@@ -105,7 +104,7 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}
@@ -127,7 +126,7 @@ br_ere_events.1 = {
 					}
 					remove_opinion = {
 						target = c:BYZ
-						modifier = opinion_declined_to_recognize_monarchy_modifier
+						modifier = opinion_low_legitimacy
 					}
 				}
 			}

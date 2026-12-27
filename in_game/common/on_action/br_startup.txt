@@ -33,10 +33,10 @@ br_on_game_start = {
 				modifier = opinion_low_legitimacy
 				target = c:BYZ
 			}
-			add_opinion = {
-				modifier = opinion_declined_to_recognize_monarchy_modifier
-				target = c:BYZ
-			}
+			#add_opinion = {
+				#modifier = opinion_declined_to_recognize_monarchy_modifier
+				#target = c:BYZ
+			#}
         }
 		if = {
 			limit = {

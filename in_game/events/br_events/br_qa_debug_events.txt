@@ -175,11 +175,11 @@ br_console_only_events.1 = {
 
 		every_subject = {
 			limit = {  
-				has_opinion = { modifier = opinion_declined_to_recognize_monarchy_modifier target = c:BYZ }
+				has_opinion = { modifier = opinion_low_legitimacy target = c:BYZ }
 			}
 			remove_opinion = {
 				target = c:BYZ
-				modifier = opinion_declined_to_recognize_monarchy_modifier
+				modifier = opinion_low_legitimacy
 			}
 			add_opinion = {
 				target = c:BYZ
