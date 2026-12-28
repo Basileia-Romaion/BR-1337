@@ -2468,7 +2468,7 @@ br_country_startup.7 = {
 				limit = {
 					raw_material = goods:wheat
 				}
-				change_max_raw_material_workers = 3
+				change_max_raw_material_workers = 2
 			}
 			every_owned_location = {
 				limit = {
@@ -2477,7 +2477,7 @@ br_country_startup.7 = {
 						raw_material = goods:saffron
 					}
 				}
-				change_max_raw_material_workers = 2
+				change_max_raw_material_workers = 1
 			}
 			every_owned_location = {
 				limit = {
@@ -2492,6 +2492,24 @@ br_country_startup.7 = {
 				}
 				change_prosperity = prosperity_weak_bonus
 			}
+			every_owned_location = {
+				limit = {
+					is_border = yes
+					location_rank = location_rank:rural_settlement
+				}
+				change_prosperity = prosperity_severe_penalty
+			}
+		}
+		c:AD1 ?= {
+			every_owned_location = {
+				limit = {
+					is_border = yes
+					location_rank = location_rank:rural_settlement
+				}
+				change_prosperity = prosperity_severe_penalty
+			}
+		}
+		c:AD3 ?= {
 			every_owned_location = {
 				limit = {
 					is_border = yes

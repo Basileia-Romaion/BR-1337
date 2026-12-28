@@ -277,6 +277,9 @@ diplomacy_manager = {
     dependency = { first = BUR second = AUV subject_type = vassal }
     dependency = { first = BUR second = CMT subject_type = vassal }
     dependency = { first = BUR second = VIV subject_type = vassal }
+
+    dependency = { first = DAU second = VLN subject_type = vassal }
+    dependency = { first = DAU second = ORA subject_type = vassal }
 	
     #Normandy
     dependency = { first = NRM second = EVR subject_type = vassal }
@@ -340,6 +343,7 @@ diplomacy_manager = {
 	dependency = { first = MLO second = PAR subject_type = vassal }
     dependency = { first = MLO second = PAV subject_type = vassal }
 	dependency = { first = MLO second = LUC subject_type = vassal }
+    scripted_mutual = { first = MLO second = BUR type = alliance }
 
 	dependency = { first = FLO second = COT subject_type = vassal }
 	dependency = { first = FLO second = PRA subject_type = vassal }
@@ -357,6 +361,7 @@ diplomacy_manager = {
     dependency = { first = GRA second = AD2 subject_type = taifa }
     dependency = { first = GRA second = AD1 subject_type = taifa }
     dependency = { first = GRA second = AD0 subject_type = taifa }
+    dependency = { first = GRA second = AD3 subject_type = taifa }
     dependency = { first = GRA second = LON subject_type = tributary }
     dependency = { first = GRA second = POR subject_type = tributary }
 	

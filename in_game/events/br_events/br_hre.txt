@@ -136,6 +136,16 @@ br_hre_events.2 = { #Initiale event
 				war = scope:iberian_crusade_war
 			}
 		}
+		c:MOR ?= {
+			join_war_as_defender = {
+				war = scope:iberian_crusade_war
+			}
+		}
+		c:TUN ?= {
+			join_war_as_defender = {
+				war = scope:iberian_crusade_war
+			}
+		}
 		international_organization:hre = {
 			add_country_to_international_organization = c:POR
 			add_country_to_international_organization = c:LON

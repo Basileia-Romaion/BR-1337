@@ -67,25 +67,25 @@ br_on_game_start = {
 			character:br_patriarch_mark = {
 				set_pentarch_variable = { location = location:antioch }
 			}
-			c:AOI = {
+			c:AOI ?= {
 				add_pentarchy_modifier = { location = location:antioch }
 			}
 			character:pap_benedetto_xii = {
 				set_pentarch_variable = { location = location:rome }
 			}
-			c:PAP = {
+			c:PAP ?= {
 				add_pentarchy_modifier = { location = location:rome }
 			}
 			character:mam_benjamin_ii_alexandria = {
 				set_pentarch_variable = { location = location:alexandria }
 			}
-			c:MAM = {
+			c:MAM ?= {
 				add_pentarchy_modifier = { location = location:alexandria }
 			}
 			character:br_patriarch_lazaros = {
 				set_pentarch_variable = { location = location:jerusalem }
 			}
-			c:SY2 = {
+			c:SY2 ?= {
 				add_pentarchy_modifier = { location = location:jerusalem }
 			}
 		}
@@ -432,8 +432,8 @@ br_on_game_start = {
 		}
 		c:LOT ?= {
 			research_advance = advance_type:aristocracy
-			research_advance = advance_type:unlock_cavalry_advance
-			research_advance = advance_type:unlock_heavy_cavalry_advance
+			#research_advance = advance_type:unlock_cavalry_advance
+			#research_advance = advance_type:unlock_heavy_cavalry_advance
 			research_advance = advance_type:power_projection_advance_1
             research_advance = advance_type:non_inheritable_offices
 			research_advance = advance_type:province_governors
@@ -445,8 +445,8 @@ br_on_game_start = {
 		}
 		c:FRA ?= {
 			research_advance = advance_type:aristocracy
-			research_advance = advance_type:unlock_cavalry_advance
-			research_advance = advance_type:unlock_heavy_cavalry_advance
+			#research_advance = advance_type:unlock_cavalry_advance
+			#research_advance = advance_type:unlock_heavy_cavalry_advance
 			research_advance = advance_type:power_projection_advance_1
             research_advance = advance_type:non_inheritable_offices
 			research_advance = advance_type:province_governors
