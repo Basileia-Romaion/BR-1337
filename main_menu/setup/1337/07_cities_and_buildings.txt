@@ -5557,7 +5557,7 @@ building_manager = {
 	charcoal_maker = { tag = AON level = 1 location = kalecik }
 
 	#IBERIA
-	#local_governor	= { tag = GRA level = 1	location = toledo }
+	local_governor	= { tag = GRA level = 1	location = toledo }
 	local_governor	= { tag = GRA level = 1	location = valencia }
 	royal_court = { tag = GRA level = 1 location = cordoba }
 	royal_garden = { tag = GRA level = 1 location = cordoba } #Gardens of the Great Palace
@@ -5610,6 +5610,12 @@ building_manager = {
 	slave_market = { tag = GRA level = 2 location = valencia }
 	funduq = { tag = GRA level = 1 location = valencia }
 	fortress_granary = { tag = GRA level = 1 location = granada }
+	sergeantry = { tag = AD0 level = 1 location = zamora }
+	sergeantry = { tag = AD1 level = 1 location = zaragoza }
+	sergeantry = { tag = AD2 level = 1 location = palma }
+	sergeantry = { tag = AD3 level = 1 location = coimbra }
+
+
 	slave_market = { tag = GRA level = 3 location = granada }
 	slave_market = { tag = GRA level = 1 location = jaen }
 	slave_market = { tag = GRA level = 1 location = almeria }
@@ -8200,8 +8206,11 @@ building_manager = {
 	#trade_company_local_venture = { tag = RIC level = 1 location = iskenderun }
 	#trade_company_local_venture = { tag = RIC level = 1 location = sporades }
 
+	sergeantry = { tag = GRA level = 1 location = palma }
 	thagr_fort = { tag = GRA level = 2 location = coimbra }
-	thagr_fort = { tag = GRA level = 2 location = covilha }
+	thagr_fort = { tag = GRA level = 2 location = zaragoza }
+	thagr_fort = { tag = GRA level = 2 location = zamora }
+	thagr_fort = { tag = GRA level = 1 location = covilha }
 	thagr_fort = { tag = GRA level = 2 location = coria }
 	thagr_fort = { tag = GRA level = 2 location = madrid }
 	thagr_fort = { tag = GRA level = 2 location = guadalajara }
@@ -8211,6 +8220,8 @@ building_manager = {
 	thagr_fort = { tag = GRA level = 1 location = adrada }
 	thagr_fort = { tag = GRA level = 1 location = plasencia }
 	thagr_fort = { tag = GRA level = 1 location = huete }
+	thagr_fort = { tag = GRA level = 1 location = pinhel }
+	thagr_fort = { tag = GRA level = 1 location = ciudad_rodrigo }
 
 	
 
