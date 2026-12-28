@@ -277,6 +277,9 @@ diplomacy_manager = {
     dependency = { first = BUR second = AUV subject_type = vassal }
     dependency = { first = BUR second = CMT subject_type = vassal }
     dependency = { first = BUR second = VIV subject_type = vassal }
+
+    dependency = { first = DAU second = VLN subject_type = vassal }
+    dependency = { first = DAU second = ORA subject_type = vassal }
 	
     #Normandy
     dependency = { first = NRM second = EVR subject_type = vassal }

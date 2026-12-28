@@ -17389,10 +17389,7 @@ countries = {
 	#Valentinois (Vassal, Fief Mouvant)
 	VLN = {
 		own_control_core = {
-			valence die privas montlaur condorcet
-
-			# own_control_integrated, but culture accepted
-			tournon #S. de Tournon
+			valence die condorcet
 		}
 		starting_technology_level = 3
 		include = "expl_western_europe"
@@ -57982,6 +57979,7 @@ countries = {
 	VIV = {
 		own_control_core = {
 			viviers le_puy chalancon #Vivarais
+			montlaur privas tournon #S. de Tournon
 		}
 
 		starting_technology_level = 3
