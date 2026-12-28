@@ -15300,9 +15300,8 @@ countries = {
 			ciudad_real alcaraz almaden almodovar_del_campo calatrava lezuza malagon manzanares puertollano alhambra_location montiel villapalacios villarobledo
 			toledo alcazar_de_san_juan chinchon consuegra guadalupe illescas los_yebenes navalucillos ocana puebla_de_montalban puente_arzobispo talavera_de_la_reina tomelloso ucles
 			badajoz albuquerque azuaga barcarrota jerez_de_los_caballeros llerena merida monesterio villanueva_del_fresno zafra
-			caceres alcantara arroyo brozas galisteo granadilla montanchez valencia_de_alcantara
+			caceres arroyo brozas montanchez valencia_de_alcantara
 			plasencia belalcazar escurial herrera jaraicejo medellin puebla_de_alcocer trujillo valverde villanueva_de_la_serena zalamea
-			coria # ciudad_rodrigo
 			cordoba baena carpio espiel fuenteovejuna lucena palma_del_rio pedroche santa_eufemia
 			jaen andujar baeza cazorla jodar martos ubeda
 			murcia albacete caravaca cartagena chinchilla cieza hellin lorca mula segura_de_la_sierra villena jumilla
@@ -15315,8 +15314,8 @@ countries = {
 			#Portugal
 			lagos faro silves tavira
 			evora alvalade alvito avis beja crato elvas estremoz mertola montemor mora_portugal moura odemira ourique ponte_sor portalegre portel salvaterra serpa sines vila_vicosa
-			coimbra besteiros castelo_branco covilha esgueira idanha proenca_nova sabugal #guarda seia
-			alcacer_do_sal alcobaca chao_de_couce figueira leiria santarem setubal tomar torres_novas
+			 
+			alcacer_do_sal alcobaca santarem setubal torres_novas
 			lisbon torres_vedras
 			
 			#Africa
@@ -58270,7 +58269,41 @@ countries = {
 		tolerated_cultures = {
 			catalan
 		}
+	}
+
+	AD3 = {
+		own_control_core = {
+			besteiros guarda pinhel seia
+			castelo_branco covilha idanha proenca_nova sabugal
+			coimbra chao_de_couce esgueira figueira leiria
+			galisteo granadilla
+			coria ciudad_rodrigo alcantara
+			tomar
+		}
+		our_cores_conquered_by_others = {
+
+		}
 		
+		starting_technology_level = 3
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		include = "br_andalusian_monarchy"
+		
+		country_rank = rank_duchy
+		capital = palma
+		government = {
+
+		}
+		accepted_cultures = {
+			sephardi
+			mozarabic
+		}
+		tolerated_cultures = {
+			catalan
+		}
 	}
 
   #Middle East
