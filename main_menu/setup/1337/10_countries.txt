@@ -35539,7 +35539,7 @@ countries = {
 
 	#Döger - DGE
 	DGE = {
-		type = army
+		#type = army
 		own_control_core = {
 			ergani cermik egil heni
 		}
@@ -35558,11 +35558,11 @@ countries = {
 		dynasty = doger_dynasty
 		accepted_cultures = {
 			kurdish_culture
-			turkoman_culture
 		}
 		tolerated_cultures = {
 			armenian_culture
 		}
+		culture = turkoman_culture
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
 	}
