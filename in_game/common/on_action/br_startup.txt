@@ -67,25 +67,25 @@ br_on_game_start = {
 			character:br_patriarch_mark = {
 				set_pentarch_variable = { location = location:antioch }
 			}
-			c:AOI = {
+			c:AOI ?= {
 				add_pentarchy_modifier = { location = location:antioch }
 			}
 			character:pap_benedetto_xii = {
 				set_pentarch_variable = { location = location:rome }
 			}
-			c:PAP = {
+			c:PAP ?= {
 				add_pentarchy_modifier = { location = location:rome }
 			}
 			character:mam_benjamin_ii_alexandria = {
 				set_pentarch_variable = { location = location:alexandria }
 			}
-			c:MAM = {
+			c:MAM ?= {
 				add_pentarchy_modifier = { location = location:alexandria }
 			}
 			character:br_patriarch_lazaros = {
 				set_pentarch_variable = { location = location:jerusalem }
 			}
-			c:SY2 = {
+			c:SY2 ?= {
 				add_pentarchy_modifier = { location = location:jerusalem }
 			}
 		}
