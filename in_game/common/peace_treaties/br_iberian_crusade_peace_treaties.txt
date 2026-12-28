@@ -12,8 +12,8 @@ iberian_crusade_victory = {
 				this = casus_belli:cb_iberian_crusade
 			}
 			OR = {
-				attacker_leader = { tag = LOT }
-				defender_leader = { tag = LOT }
+				attacker_leader ?= { has_or_had_tag = LOT }
+				defender_leader ?= { has_or_had_tag = GRA }
 			}
 		}
 	}
@@ -121,8 +121,8 @@ iberian_crusade_victory = {
 				value = yes
 			}
 			trigger_event_non_silently = {
-		id = br_hre_events.3
-	}
+				id = br_hre_events.3
+			}
 		}
 
 	}
