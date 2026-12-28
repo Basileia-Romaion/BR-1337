@@ -343,6 +343,7 @@ diplomacy_manager = {
 	dependency = { first = MLO second = PAR subject_type = vassal }
     dependency = { first = MLO second = PAV subject_type = vassal }
 	dependency = { first = MLO second = LUC subject_type = vassal }
+    scripted_mutual = { first = MLO second = BUR type = alliance }
 
 	dependency = { first = FLO second = COT subject_type = vassal }
 	dependency = { first = FLO second = PRA subject_type = vassal }
