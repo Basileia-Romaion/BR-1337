@@ -31,26 +31,26 @@ br_ere_events.1 = {
 			home = location:vize
 			definitions = {
 				br_renaissance_varangians = 1 #a_varangians
-				#a_steppe_horse_archers = 4
+				a_steppe_horse_archers = 1
 			}
-			cost_multiplier = -0.5
+			cost_multiplier = 0
 			save_scope_as = br_varangian_merc
 			leader = scope:br_varangian_character
-			#experience = 100
+			experience = 500
 		}
 
-		add_country_modifier = {
-			modifier = br_crisis_of_legitimacy
-			years = 25
-			mode = add_and_extend
-			size = 0.5
-		}
-		add_country_modifier = {
-			modifier = br_imperial_instability
-			years = 25
-			mode = add_and_extend
-			size = 0.5
-		}
+		#add_country_modifier = {
+			#modifier = br_crisis_of_legitimacy
+			#years = 25
+			#mode = add_and_extend
+			#size = 0.5
+		#}
+		#add_country_modifier = {
+			#modifier = br_imperial_instability
+			#years = 25
+			#mode = add_and_extend
+			#size = 0.5
+		#}
 		if = {
 			limit = {
 				has_dlc = "d008_fate_of_the_phoenix"
