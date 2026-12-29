@@ -13412,7 +13412,7 @@ countries = {
 				noble_serfdom_rights
 				manorial_courts
 				noble_patronage_of_the_arts
-				consolidated_corruption_of_the_nobles
+				#consolidated_corruption_of_the_nobles
 				br_dynatoi_magnates
 				monetary_fiefs
 
@@ -13426,7 +13426,7 @@ countries = {
 				#br_roman_ecumenical_patriarch_privilege
 				br_bureaucrat_clergy
 				br_roman_orthodox_catechesis
-				consolidated_corruption_of_the_clergy
+				#consolidated_corruption_of_the_clergy
 
 				#Burghers
 				land_of_commerce
@@ -13435,14 +13435,14 @@ countries = {
 				#control_over_monetary_policy
 				#control_over_the_coinage
 				br_latin_trade_naval_reliance
-				consolidated_corruption_of_the_burghers
+				#consolidated_corruption_of_the_burghers
 
 				#Commoners
 				access_to_royal_and_ecclesiastical_courts
 				br_themata_peasant_privilege
 				peasants_free_peasantry
 				peasants_fewer_levies
-				consolidated_corruption_of_the_peasants
+				#consolidated_corruption_of_the_peasants
 
 				br_ere_foederati_privilege
 				br_ere_varangian_privilege
@@ -13483,10 +13483,10 @@ countries = {
 		}
 		#Setup to accurately portray the starting situation
 		currency_data = {
-			gold = 300
-			stability = -30
-			prestige = 50
-			government_power = -10
+			gold = 750
+			stability = 0
+			prestige = 75
+			government_power = 0
 			inflation = 0.2
 			war_exhaustion = 10
 		}
