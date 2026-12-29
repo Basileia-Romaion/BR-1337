@@ -537,8 +537,9 @@ REPLACE_OR_CREATE:br_thema_subject = {
 }
 
 REPLACE_OR_CREATE:br_naval_thema_subject = {
+	content_age = age_1_traditions
 	content_priority = 300
-	subject_pays = subject_pays_pronoia
+	subject_pays = subject_pays_thema
 	color = subject_pronoia #subject_appanage
 	level = 3
 	#icon = march
@@ -581,12 +582,12 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 		always = yes
 	}
 	
-	diplomatic_capacity_cost_scale = 0.75
+	diplomatic_capacity_cost_scale = 0.25
 	
 	#use_overlord_laws = yes
 	only_overlord_or_kindred_culture = yes
 	only_overlord_court_language = yes
-	strength_vs_overlord = -0.5
+	strength_vs_overlord = -0.1
 	
 	has_overlords_ruler = no
 	annexation_speed = 0.5
@@ -610,7 +611,7 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 	food_access = yes
 	
 	can_change_rank = no
-	can_change_heir_selection = yes
+	can_change_heir_selection = no
 
 	minimum_opinion_for_offer = 150
 
@@ -669,6 +670,16 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 	}
 
 	diplo_chance_accept_subject = {
+		disposition = 0
+		disposition_override = {
+			friendly = 5
+			threatened = 10
+			ally = 5
+			hostile = -100
+			domineering = -100
+			outraged = -1000
+			rivals = -1000
+		}
 		base = -90
 		current_strength = 0.2
 		border_distance = -0.3
@@ -680,7 +691,9 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 		royal_ties = 1
 
 		num_of_limited_subjects = -5
+		recipient_num_of_subjects = -10
 		culture_war = 3
+		trust_in_actor = 2
 		diplomatic_reputation = 1
 		different_religion = -100
 		same_common_language = 10
