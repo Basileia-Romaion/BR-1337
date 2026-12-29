@@ -9,6 +9,7 @@ insular = {
 		grace_doctrine = faith_and_works_position
 	}
 	sacred_doctrines = { authority_doctrine vocation_doctrine }
+	conversion_resistance = 0.25
 	color = map_IRE
 	group = christian
 
@@ -61,6 +62,7 @@ br_mozarabic_church = {
 		sacraments_doctrine = transubstantiation_position
 		grace_doctrine = faith_and_works_position
 	}
+	conversion_resistance = 0.25
 	sacred_doctrines = { authority_doctrine vocation_doctrine sacraments_doctrine grace_doctrine }
 	color = map_ADU
 	group = christian
@@ -144,6 +146,7 @@ br_antiochian_orthodox = {
 		sacraments_doctrine = holy_mystery_position
 		grace_doctrine = synergism_position
 	}
+	conversion_resistance = 0.25
 	sacred_doctrines = { authority_doctrine sacraments_doctrine }
 	color = rgb { 195 44 65 }
 	group = christian
@@ -185,6 +188,7 @@ br_georgian_orthodox = {
 		grace_doctrine = synergism_position
 	}
 	sacred_doctrines = { authority_doctrine sacraments_doctrine }
+	conversion_resistance = 0.25
 	color = map_GEO
 	group = christian
 
