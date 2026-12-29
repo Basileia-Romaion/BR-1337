@@ -8,6 +8,7 @@
 		own_or_overlord_relation_needed = trade_access
 		category = trade_category
 		employment_size = large_burgher_employment
+		siege_protected = yes
 		pop_size_created = large_foreign_trade_employment
 		icon = trade_company_harbor 
 
@@ -56,6 +57,7 @@
 		category = trade_category
 
 		employment_size = large_foreign_trade_employment
+		siege_protected = yes
 		pop_size_created = large_foreign_trade_employment
 		
 		rural_settlement = setup_only
@@ -123,6 +125,7 @@
 		category = colonial_category
 
 		employment_size = religious_building_employment
+		siege_protected = yes
 		
 		pop_size_created = religious_building_employment
 
@@ -162,6 +165,7 @@
 		is_foreign = yes
 		pop_type = burghers
 		employment_size = foreign_trade_employment
+		siege_protected = yes
 		pop_size_created = foreign_trade_employment
 		icon = ori_portuguese_quarters
 
@@ -203,6 +207,7 @@
 		pop_type = soldiers
 		category = trade_category
 		employment_size = large_foreign_trade_employment
+		siege_protected = yes
 		icon = trade_company_garrison
 		rural_settlement = setup_only
 		town = yes
@@ -247,6 +252,7 @@
 		pop_type = burghers
 		category = trade_category
 		employment_size = large_burgher_employment
+		siege_protected = yes
 		icon = trade_company_harbor 
 		rural_settlement = setup_only
 		town = yes
@@ -282,6 +288,7 @@
 		icon = fondaco #trade_office #overseas_trading_post por_feitoria
 		category = trade_category
 		employment_size = large_foreign_trade_employment
+		siege_protected = yes
 		rural_settlement = setup_only
 		town = yes
 		city = yes
@@ -331,6 +338,7 @@
 
 		category = government_category
 		employment_size = trade_employment
+		siege_protected = yes
 
 		rural_settlement = setup_only
 		town = yes
@@ -380,6 +388,7 @@
 		icon = slave_center
 		category = colonial_category
 		employment_size = foreign_trade_employment
+		siege_protected = yes
 		pop_size_created = foreign_trade_employment
 		
 		rural_settlement = yes
@@ -492,6 +501,7 @@
 		category = religious_category
 
 		employment_size = religious_building_employment
+		siege_protected = yes
 		pop_size_created = religious_building_employment
 
 		rural_settlement = setup_only
@@ -535,6 +545,7 @@
 		pop_type = clergy
 
 		employment_size = religious_building_employment
+		siege_protected = yes
 
 		rural_settlement = yes
 		town = yes
@@ -583,6 +594,7 @@
 		icon = royal_audience_and_chancery #nobled_sponsored_temple
 
 		employment_size = estate_clergy_employment
+		siege_protected = yes
 		category = cultural_category
 
 		rural_settlement = setup_only
@@ -631,6 +643,7 @@
 		icon = venetian_quarter #local_shrine #darussifa
 
 		employment_size = estate_clergy_employment
+		siege_protected = yes
 		category = cultural_category
 
 		rural_settlement = setup_only
@@ -678,6 +691,7 @@
 		icon = llotja_seda #clerical_archives
 
 		employment_size = estate_clergy_employment
+		siege_protected = yes
 		category = cultural_category
 
 		rural_settlement = setup_only
@@ -729,6 +743,7 @@
 		icon = segovia_artillery_academy #bulgarian_administration_center
 
 		employment_size = estate_clergy_employment
+		siege_protected = yes
 		category = cultural_category
 
 		rural_settlement = setup_only
@@ -778,6 +793,7 @@ br_mount_athos_incense = {
 	max_levels = 1
 	category = consumer_goods_category
 	employment_size = large_religious_building_employment
+	siege_protected = yes
 	rural_settlement = yes
 	town = no
 	city = no
@@ -805,6 +821,7 @@ br_mount_athos_winery = {
 	max_levels = 1
 	category = consumer_goods_category
 	employment_size = large_religious_building_employment
+	siege_protected = yes
 	rural_settlement = yes
 	town = no
 	city = no
@@ -833,6 +850,7 @@ br_mount_athos_scriptorium = {
 	max_levels = 1
 	category = consumer_goods_category
 	employment_size = large_religious_building_employment
+	siege_protected = yes
 	rural_settlement = yes
 	town = no
 	city = no
