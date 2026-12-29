@@ -13946,6 +13946,7 @@ countries = {
 		religion = br_slavic_orthodox
 		dynasty = ohmucevic_dynasty
 	}
+	
 	BOS = {
 		own_control_core = {
 			glamoc
@@ -14206,17 +14207,17 @@ countries = {
 	CRO = {
 		own_control_core = {
 			#Banate of Croatia
-			bjelovar koprivnica kutina pakrac vaska virovitica
-			vukovar pozega
-			zagreb cakovec karlovac petrinja sisak slunj varazdin
+			bjelovar kutina pakrac
+			pozega
+			zagreb karlovac petrinja sisak slunj varazdin
 			gradiski_brod dubica
-			osijek
 			otocac srb bihac
 		}
 		own_control_integrated = {
 			kozara
 		}
 		our_cores_conquered_by_others = {
+			cakovec koprivnica virovitica vaska osijek vukovar
 			zadar split
 			sibenik kaseg knin novigrad crikvenica senj
 			krk makarska sinj
@@ -19277,6 +19278,7 @@ countries = {
 
 		own_control_integrated = {
 			olsnica jaszbereny
+			cakovec koprivnica virovitica vaska osijek vukovar ilok
 		}
 
 		starting_technology_level = 3
@@ -35562,7 +35564,6 @@ countries = {
 		tolerated_cultures = {
 			armenian_culture
 		}
-		culture = turkoman_culture
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
 	}
@@ -55675,7 +55676,7 @@ countries = {
 
 	SE3 = {
 		own_control_core = {
-			sremska_mitrovica petrovaradin ilok
+			sremska_mitrovica petrovaradin
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
