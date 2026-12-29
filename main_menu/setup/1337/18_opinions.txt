@@ -28,44 +28,44 @@ diplomacy_manager = {
 
 	# Byzantium
 
-	#Balkans
-	opinion = { first = BYZ second = NEG type = left_empire }
-	opinion = { first = BYZ second = NAX type = left_empire }
-	opinion = { first = BYZ second = CRT type = left_empire }
-	opinion = { first = BYZ second = KYP type = left_empire }
-	opinion = { first = BYZ second = GAZ type = left_empire }
-	opinion = { first = BYZ second = S1C type = left_empire }
-	opinion = { first = BYZ second = S2C type = left_empire }
-	opinion = { first = BYZ second = S3C type = left_empire }
-	opinion = { first = BYZ second = N3P type = left_empire }
-	opinion = { first = BYZ second = BUL type = left_empire }
-	opinion = { first = BYZ second = EPI type = left_empire }
-	opinion = { first = BYZ second = DYR type = left_empire }
-	opinion = { first = BYZ second = B1L type = left_empire }
-	opinion = { first = BYZ second = S5C type = left_empire }
-	opinion = { first = BYZ second = B0R type = left_empire }
-	opinion = { first = BYZ second = THS type = left_empire }
-	opinion = { first = BYZ second = ACH type = left_empire }
+	##Balkans
+	#opinion = { first = BYZ second = NEG type = left_empire }
+	#opinion = { first = BYZ second = NAX type = left_empire }
+	#opinion = { first = BYZ second = CRT type = left_empire }
+	#opinion = { first = BYZ second = KYP type = left_empire }
+	#opinion = { first = BYZ second = GAZ type = left_empire }
+	#opinion = { first = BYZ second = S1C type = left_empire }
+	#opinion = { first = BYZ second = S2C type = left_empire }
+	#opinion = { first = BYZ second = S3C type = left_empire }
+	#opinion = { first = BYZ second = N3P type = left_empire }
+	#opinion = { first = BYZ second = BUL type = left_empire }
+	#opinion = { first = BYZ second = EPI type = left_empire }
+	#opinion = { first = BYZ second = DYR type = left_empire }
+	#opinion = { first = BYZ second = B1L type = left_empire }
+	#opinion = { first = BYZ second = S5C type = left_empire }
+	#opinion = { first = BYZ second = B0R type = left_empire }
+	#opinion = { first = BYZ second = THS type = left_empire }
+	#opinion = { first = BYZ second = ACH type = left_empire }
 
-	## Anatolia
-	opinion = { first = BYZ second = AON type = left_empire }
-	opinion = { first = BYZ second = PAF type = left_empire }
-	opinion = { first = BYZ second = ICO type = left_empire }
-	opinion = { first = BYZ second = TRE type = left_empire }
-	opinion = { first = BYZ second = CIL type = left_empire }
-	opinion = { first = BYZ second = AN1 type = left_empire }
-	opinion = { first = BYZ second = AN2 type = left_empire }
-	opinion = { first = BYZ second = AN3 type = left_empire }
-	opinion = { first = BYZ second = AN4 type = left_empire }
-	opinion = { first = BYZ second = AN5 type = left_empire }
-	opinion = { first = BYZ second = AN6 type = left_empire }
-	opinion = { first = BYZ second = AN7 type = left_empire }
-	opinion = { first = BYZ second = AN8 type = left_empire }
-	opinion = { first = BYZ second = AN9 type = left_empire }
-	opinion = { first = BYZ second = AN10 type = left_empire }
-	opinion = { first = BYZ second = AN11 type = left_empire }
-	opinion = { first = BYZ second = AN12 type = left_empire }
-	opinion = { first = BYZ second = P2N type = left_empire }
+	### Anatolia
+	#opinion = { first = BYZ second = AON type = left_empire }
+	#opinion = { first = BYZ second = PAF type = left_empire }
+	#opinion = { first = BYZ second = ICO type = left_empire }
+	#opinion = { first = BYZ second = TRE type = left_empire }
+	#opinion = { first = BYZ second = CIL type = left_empire }
+	#opinion = { first = BYZ second = AN1 type = left_empire }
+	#opinion = { first = BYZ second = AN2 type = left_empire }
+	#opinion = { first = BYZ second = AN3 type = left_empire }
+	#opinion = { first = BYZ second = AN4 type = left_empire }
+	#opinion = { first = BYZ second = AN5 type = left_empire }
+	#opinion = { first = BYZ second = AN6 type = left_empire }
+	#opinion = { first = BYZ second = AN7 type = left_empire }
+	#opinion = { first = BYZ second = AN8 type = left_empire }
+	#opinion = { first = BYZ second = AN9 type = left_empire }
+	#opinion = { first = BYZ second = AN10 type = left_empire }
+	#opinion = { first = BYZ second = AN11 type = left_empire }
+	#opinion = { first = BYZ second = AN12 type = left_empire }
+	#opinion = { first = BYZ second = P2N type = left_empire }
 
 	#Disloyal
 	
@@ -283,8 +283,6 @@ diplomacy_manager = {
 	opinion = { first = RSO second = GLH type = opinion_offered_hostage }
 	opinion = { first = GLH second = RSO type = opinion_offered_hostage }
 
-	opinion = { first = MOS second = BYZ type = opinion_low_legitimacy }
-	opinion = { first = KIE second = BYZ type = opinion_low_legitimacy }
 	opinion = { first = BYZ second = MOS type = opinion_hosting_exiles }
 	opinion = { first = BYZ second = GLH type = opinion_traders_in_x }
 	opinion = { first = BYZ second = GLH type = opinion_protected_christian_minorities }
