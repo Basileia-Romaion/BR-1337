@@ -1,0 +1,53 @@
+﻿br_katapanate_antioch_decision = {
+	content_age = age_1_traditions
+	decision_category = country_specific_decisions
+	only_once = yes
+	only_once_scope = country
+
+	tags = { BYZ ROM }
+
+	potential = {
+		has_or_had_tag = BYZ
+	}
+
+	allow = {
+		owns_or_non_sovereign_subject_owns_entire_province = province_definition:antakya_province
+		owns_or_non_sovereign_subject_owns_entire_province = province_definition:adana_province
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	illustration_scope = {
+		event_illustration_poptype_effect = { foreground = pop_type:peasants background = pop_type:burghers }
+	}
+
+	option = {
+		name = br_katapanate_antioch_decision.a
+		ai_chance = { value = 50 }
+
+		effect = {
+			c:AOI ?= {
+				annex_country = { country = c:AN13 }
+				annex_country = { country = c:AN5 }
+				unlock_government_reform_effect = { type = br_katepanata_reform }
+				add_reform = government_reform:br_katepanata_reform
+				set_country_rank_effect = { rank = country_rank:rank_kingdom }
+				hidden_effect = {
+					ruler ?= {
+						reset_ruler_title = {}
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = br_katapanate_antioch_decision.b
+	}
+}
