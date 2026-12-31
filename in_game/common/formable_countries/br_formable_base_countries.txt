@@ -442,3 +442,64 @@ REPLACE_OR_CREATE:TUR_f = {
 	form_effect = {
 	}
 }
+
+REPLACE_OR_CREATE:IRA_f = {
+	content_age = age_1_traditions
+	level = 5 #was 4
+	required_locations_fraction = 0.5
+	rule = historical
+	potential = {
+		culture = {
+			OR = {
+				has_culture_group = culture_group:iranian_group
+				has_culture_group = culture_group:turkic_group
+				has_culture_group = culture_group:mongolian_group
+			}
+		}
+		trigger_if = {
+			limit = { tag = TIM }
+			NOT = { is_situation_active = situation:rise_of_timur }
+		}
+	}
+	allow = {
+	}
+	name = IRA
+	flag = IRA
+	adjective = IRA_ADJ
+	tag = IRA
+	color = map_IRA
+	regions = {
+		persia_region
+	}
+	form_effect = {
+		if = {
+			limit = { country_rank_level < 4 }
+			set_country_rank_effect = { rank = country_rank:rank_empire }
+		}
+		if = {
+			limit = {
+				culture = {
+					NOT = { has_culture_group = culture_group:iranian_group }
+				}
+			}
+			culture = { save_scope_as = old_culture }
+			change_culture = culture:farsi_culture
+			add_accepted_culture = scope:old_culture
+			grant_culture_bonus_advances = culture:farsi_culture
+		}
+	}
+	ai_will_do = {
+		value = 0
+		#if = {
+			#limit = { culture ?= culture:turkish_culture }
+			#add = -1000
+		#}
+		if = {
+			limit = {
+				tag = TIM
+				NOT = { current_age_or_later = { age = age_4_reformation } }
+			}
+			add = -1000	# We don't want Timmy to immediately swap over to being Persia
+		}
+	}
+}
