@@ -12,8 +12,8 @@ lot_imperial_authority_2_hre_decision = {
 	allow = {
 		tag = LOT
 		international_organization:hre = {
-        international_organization_has_policy = policy:kaisertum_policy
-    }
+			international_organization_has_policy = policy:kaisertum_policy
+		}
 		at_war = no
 		has_ruler = yes
 		has_reform = government_reform:br_succesfull_iberian_crusade
@@ -56,8 +56,8 @@ lot_convoque_the_elector_count_hre_decision = {
 	allow = {
 		tag = LOT
 		international_organization:hre = {
-        international_organization_has_policy = policy:improved_imperial_authority_policy
-    }
+			international_organization_has_policy = policy:improved_imperial_authority_policy
+		}
 		at_war = no
 		has_ruler = yes
 		has_reform = government_reform:br_imperial_authority_restored
@@ -95,8 +95,8 @@ lot_convoque_the_elector_count_hre_decision = {
 	allow = {
 		tag = LOT
 		international_organization:hre = {
-        international_organization_has_policy = policy:improved_imperial_authority_policy
-    }
+			international_organization_has_policy = policy:improved_imperial_authority_policy
+		}
 		at_war = no
 		has_ruler = yes
 		has_reform = government_reform:br_imperial_authority_restored
@@ -166,4 +166,4 @@ lot_taille_tax_decision = {
 			}
 		}
 	}
-	 }
+}
