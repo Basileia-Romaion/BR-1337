@@ -1,4 +1,4 @@
-###HRE###
+﻿###HRE###
 br_carolingian_heritage = {
 	unique = yes
 	icon = holy_imperial_monarchy_reform
@@ -29,7 +29,7 @@ br_carolingian_heritage = {
 	}
 	country_modifier = {
 		potential_trigger = { tag = HRE }
-		subject_loyalty = 50
+		subject_loyalty = 25
 	}
 	years = 2
 }
@@ -48,12 +48,11 @@ br_ancient_french_taxation = {
 	}
 	country_modifier = {
 		monthly_towards_serfdom = societal_value_large_monthly_move
-		global_peasant_enfranchisment = -0.30
+		global_peasant_enfranchisment = -0.25
 		peasants_estate_max_tax = 0.25
 		nobles_estate_max_tax = -0.1
 		global_pop_promotion_speed_modifier = -0.25
 		government_reform_slots = 1
-
 	}
 	years = 2
 }
@@ -73,16 +72,15 @@ br_aftermatch_louis_iv = { # French Feudalism
 	}
 	country_modifier = {
 		government_reform_slots = 1
-		noble_estate_power = 1.5
-		monthly_prestige = -0.3
-		monthly_imperial_authority = -10
-		global_crown_estate_power = -0.25
+		noble_estate_power = 1
+		monthly_prestige = -0.1
+		monthly_imperial_authority = monthly_imperial_authority_strong_penalty
+		global_crown_estate_power = -0.1
 		monthly_towards_decentralization = societal_value_monthly_move
 	}
-		locked = {
+	locked = {
 		custom_tooltip = {
 			text = br_aftermatch_louis_iv_removal_conditions
-			never
 		}
 	}
 	years = 2
@@ -102,15 +100,13 @@ br_aftermatch_louis_iv = { # French Feudalism
 		government_reform_slots = 1
 		noble_estate_power = 0.75
 		monthly_prestige = 0.1
-		monthly_imperial_authority = 0.1
-		global_crown_estate_power = -0.10
+		monthly_imperial_authority = monthly_imperial_authority_strong_bonus
 		nobles_estate_target_satisfaction = small_permanent_target_satisfaction
 		monthly_towards_decentralization = societal_value_tiny_monthly_move
 	}
-		locked = {
+	locked = {
 		custom_tooltip = {
 			text = br_succesfull_iberian_crusade_iv_removal_conditions
-			never
 		}
 	}
 	years = 2
@@ -129,22 +125,17 @@ br_imperial_authority_restored = { #Upgrade of "succesfull_iberian_crusade"
 	country_modifier = {
 		government_reform_slots = 1
 		noble_estate_power = -0.50
-		monthly_prestige = 0.8
-		monthly_imperial_authority = 0.8
-		global_crown_estate_power = 1.2
-		global_control_of_estates = 0.1
+		monthly_prestige = monthly_prestige_severe_bonus
+		monthly_imperial_authority = monthly_imperial_authority_very_strong_bonus
+		global_crown_estate_power = 0.5
 		monthly_towards_centralization = societal_value_monthly_move
 	}
-		locked = {
+	locked = {
 		custom_tooltip = {
 			text = br_succesfull_iberian_crusade_iv_removal_conditions
-			never
 		}
 	}
 	years = 2
-
-
-
 }
 
 br_permanent_taxation = {
@@ -153,16 +144,12 @@ br_permanent_taxation = {
 	potential = {
 		has_or_had_tag = LOT
 	}
-
 	country_modifier = {
 		monthly_towards_centralization = societal_value_monthly_move
 		peasants_estate_max_tax = 0.10
 		nobles_estate_max_tax = 0.15
 		government_reform_slots = 1
 		global_crown_estate_power = 0.15
-
-
-
 	}
 	years = 2
 }
