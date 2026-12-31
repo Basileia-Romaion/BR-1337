@@ -717,7 +717,7 @@ diplomacy_manager = {
 
     dependency = { first = HUN second = SE3 subject_type = fiefdom }
 
-    #dependency = { first = SER second = HUM subject_type = fiefdom }
+    dependency = { first = SER second = HUM subject_type = vassal }
     dependency = { first = SER second = TRO subject_type = vassal }
 
     #-------------Persia------------
