@@ -105,8 +105,8 @@ br_sub_theme_subject = {
 		loyalty_to_overlord = 10
     }
 	country_modifier = {
-		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 75 } }
-		loyalty_to_overlord = -25
+		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
+		loyalty_to_overlord = -10
     }
 	years = 2
 }
@@ -158,8 +158,8 @@ br_sub_pronoia_subject = {
 		loyalty_to_overlord = 10
     }
 	country_modifier = {
-		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 75 } }
-		loyalty_to_overlord = -25
+		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
+		loyalty_to_overlord = -10
     }
 	years = 2
 }
@@ -205,7 +205,7 @@ br_sub_religious_subject = {
     }
 	country_modifier = {
 		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
-		loyalty_to_overlord = -25
+		loyalty_to_overlord = -10
     }
 	years = 2
 }
@@ -233,8 +233,8 @@ br_sub_foideratoi_subject = {
 		loyalty_to_overlord = 10
     }
 	country_modifier = {
-		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 75 } }
-		loyalty_to_overlord = -25
+		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
+		loyalty_to_overlord = -10
     }
 	years = 2
 }
@@ -281,8 +281,8 @@ br_naval_akritai_reform = {
 		loyalty_to_overlord = 10
     }
 	country_modifier = {
-		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 75 } }
-		loyalty_to_overlord = -25
+		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
+		loyalty_to_overlord = -10
     }
     years = 2
 }
@@ -309,8 +309,8 @@ br_katepanata_reform = {
 		loyalty_to_overlord = 10
     }
 	country_modifier = {
-		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 75 } }
-		loyalty_to_overlord = -25
+		potential_trigger = { is_subject_of = c:BYZ opinion = { target = c:BYZ value <= 50 } }
+		loyalty_to_overlord = -10
     }
 	years = 2
 }
