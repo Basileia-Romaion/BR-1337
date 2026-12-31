@@ -8,30 +8,10 @@ TRY_INJECT:gra_skillful_envoys = {
 	allow_tributary_subject = yes
 }
 
-REPLACE_OR_CREATE:north_american_warrior_societies = {
-	age = age_2_renaissance
-	icon = warrior_lodge
+TRY_INJECT:north_american_warrior_societies = {
 	potential = {
-		exists = capital
 		has_tribal_government = yes #br added
-		NOT = { is_subject_type = colonial_nation }
-		OR = {
-			original_capital.region = region:east_coast_region
-			original_capital.region = region:canada_region
-			original_capital.region = region:great_plains_region
-			original_capital.region = region:west_coast_region
-			original_capital.region = region:alaska_region
-			original_capital.region = region:aridoamerica_region
-		}
-		NOR = {
-			original_capital.area = area:xalisco_area
-			original_capital.area = area:zacatecas_area
-		}
 	}
-
-	unlock_building = warrior_lodge
-
-	requires = medieval_military
 }
 
 REPLACE_OR_CREATE:byz_cataphracts_advance = {
@@ -96,11 +76,9 @@ REPLACE_OR_CREATE:byz_bureaucracy_advance = {
 }
 
 ##############################-Norway/Vikings-##############################
-REPLACE_OR_CREATE:nor_seaborn_country = {
-	age = age_1_traditions
+TRY_INJECT:nor_seaborn_country = {
 	potential = {
 		OR = {
-			has_or_had_tag = NOR
 			has_or_had_tag = N0R
 			has_or_had_tag = N1R
 			has_or_had_tag = N2R
@@ -112,16 +90,10 @@ REPLACE_OR_CREATE:nor_seaborn_country = {
 			has_or_had_tag = NRC
 		}
 	}
-	naval_damage_taken = -0.05
-	sea_cost_on_distance_from_capital_when_maritime = -0.5
-
-	requires = feudalism_advance
 }
-REPLACE_OR_CREATE:nor_bounties_of_the_sea = {
-	age = age_1_traditions
+TRY_INJECT:nor_bounties_of_the_sea = {
 	potential = {
 		OR = {
-			has_or_had_tag = NOR
 			has_or_had_tag = N0R
 			has_or_had_tag = N1R
 			has_or_had_tag = N2R
@@ -133,14 +105,10 @@ REPLACE_OR_CREATE:nor_bounties_of_the_sea = {
 			has_or_had_tag = NRC
 		}
 	}
-	global_fish_output_modifier = 0.20
-	requires = nor_seaborn_country
 }
-REPLACE_OR_CREATE:natural_seamanship = {
-	age = age_2_renaissance
+TRY_INJECT:natural_seamanship = {
 	potential = {
 		OR = {
-			has_or_had_tag = NOR
 			has_or_had_tag = N0R
 			has_or_had_tag = N1R
 			has_or_had_tag = N2R
@@ -152,13 +120,10 @@ REPLACE_OR_CREATE:natural_seamanship = {
 			has_or_had_tag = NRC
 		}
 	}
-	naval_morale_modifier = 0.2
 }
-REPLACE_OR_CREATE:call_of_our_forefathers = {
-	age = age_2_renaissance
+TRY_INJECT:call_of_our_forefathers = {
 	potential = {
 		OR = {
-			has_or_had_tag = NOR
 			has_or_had_tag = N0R
 			has_or_had_tag = N1R
 			has_or_had_tag = N2R
@@ -170,15 +135,10 @@ REPLACE_OR_CREATE:call_of_our_forefathers = {
 			has_or_had_tag = NRC
 		}
 	}
-	colonial_range_modifier = 0.2
-	naval_range_modifier = 0.1
-	trade_range_modifier = 0.33
 }
-REPLACE_OR_CREATE:pioneer_spirit = {
-	age = age_3_discovery
+TRY_INJECT:pioneer_spirit = {
 	potential = {
 		OR = {
-			has_or_had_tag = NOR
 			has_or_had_tag = N0R
 			has_or_had_tag = N1R
 			has_or_had_tag = N2R
@@ -190,7 +150,6 @@ REPLACE_OR_CREATE:pioneer_spirit = {
 			has_or_had_tag = NRC
 		}
 	}
-	colonial_migration_size_modifier = 0.25
 }
 REPLACE_OR_CREATE:nor_shipbuilding = {
 	age = age_3_discovery
