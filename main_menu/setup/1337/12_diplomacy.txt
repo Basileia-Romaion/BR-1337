@@ -736,13 +736,13 @@ diplomacy_manager = {
     dependency = { first = TUR second = SOH subject_type = vassal }
     dependency = { first = TUR second = ZZR subject_type = vassal }
 
-    dependency = { first = TUR second = AQQ subject_type = uc_bey }
+    dependency = { first = TUR second = AQQ subject_type = march } #uc_bey
     dependency = { first = AQQ second = SYU subject_type = tributary }
     dependency = { first = AQQ second = ATZ subject_type = tributary }
     dependency = { first = AQQ second = DML subject_type = vassal }
     dependency = { first = AQQ second = VDZ subject_type = tributary }
 
-    dependency = { first = TUR second = QAR subject_type = uc_bey }
+    dependency = { first = TUR second = QAR subject_type = march } #uc_bey
     dependency = { first = QAR second = KCN subject_type = tributary }
     dependency = { first = QAR second = GAN subject_type = tributary }
     dependency = { first = QAR second = SKI subject_type = vassal }
@@ -767,7 +767,7 @@ diplomacy_manager = {
     dependency = { first = ATQ second = HZN subject_type = vassal }
     dependency = { first = ATQ second = DUL subject_type = vassal }
 
-    dependency = { first = ATQ second = DGE subject_type = uc_bey }
+    dependency = { first = ATQ second = DGE subject_type = march } #uc_bey
     dependency = { first = DGE second = EGL subject_type = vassal }
 
     scripted_mutual = { first = MKW second = ZZR type = alliance }
