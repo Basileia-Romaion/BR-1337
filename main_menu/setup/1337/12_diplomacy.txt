@@ -610,9 +610,9 @@ diplomacy_manager = {
     dependency = { first = ARM second = DER subject_type = vassal } #BR ADDED
 
     dependency = { first = DGE second = MES subject_type = tributary } #BR ADDED
-    dependency = { first = MES second = AN17 subject_type = vassal }
-    dependency = { first = MES second = AN20 subject_type = vassal }
-    dependency = { first = MES second = AN21 subject_type = vassal }
+    dependency = { first = DGE second = AN17 subject_type = tributary }
+    dependency = { first = DGE second = AN20 subject_type = tributary }
+    dependency = { first = DGE second = AN21 subject_type = tributary }
     
     dependency = { first = ARM second = VAN subject_type = vassal } #BR ADDED
     scripted_mutual = { first = GEO second = ARM type = alliance }
