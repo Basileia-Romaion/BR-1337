@@ -585,6 +585,7 @@ diplomacy_manager = {
     scripted_oneway = { first = BYZ second = VTC type = sound_toll_exemption }
 
     scripted_mutual = { first = SER second = BYZ type = alliance }
+    scripted_mutual = { first = GEO second = BYZ type = alliance }
     #scripted_mutual = { first = RIC second = BYZ type = food_access }
     #scripted_mutual = { first = RIC second = BYZ type = sound_toll_exemption }
     #scripted_mutual = { first = RIC second = BYZ type = fleet_basing_rights }
