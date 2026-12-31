@@ -29,10 +29,10 @@ br_on_game_start = {
 				}
 			}
 			set_personality = ai_personality:ai_defensive
-			add_opinion = {
-				modifier = opinion_low_legitimacy
-				target = c:BYZ
-			}
+			#add_opinion = {
+				#modifier = opinion_low_legitimacy
+				#target = c:BYZ
+			#}
 			#add_opinion = {
 				#modifier = opinion_declined_to_recognize_monarchy_modifier
 				#target = c:BYZ

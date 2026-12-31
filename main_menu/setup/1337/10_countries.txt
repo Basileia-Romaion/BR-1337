@@ -13412,7 +13412,7 @@ countries = {
 				noble_serfdom_rights
 				manorial_courts
 				noble_patronage_of_the_arts
-				consolidated_corruption_of_the_nobles
+				#consolidated_corruption_of_the_nobles
 				br_dynatoi_magnates
 				monetary_fiefs
 
@@ -13426,7 +13426,7 @@ countries = {
 				#br_roman_ecumenical_patriarch_privilege
 				br_bureaucrat_clergy
 				br_roman_orthodox_catechesis
-				consolidated_corruption_of_the_clergy
+				#consolidated_corruption_of_the_clergy
 
 				#Burghers
 				land_of_commerce
@@ -13435,14 +13435,14 @@ countries = {
 				#control_over_monetary_policy
 				#control_over_the_coinage
 				br_latin_trade_naval_reliance
-				consolidated_corruption_of_the_burghers
+				#consolidated_corruption_of_the_burghers
 
 				#Commoners
 				access_to_royal_and_ecclesiastical_courts
 				br_themata_peasant_privilege
 				peasants_free_peasantry
 				peasants_fewer_levies
-				consolidated_corruption_of_the_peasants
+				#consolidated_corruption_of_the_peasants
 
 				br_ere_foederati_privilege
 				br_ere_varangian_privilege
@@ -13483,10 +13483,10 @@ countries = {
 		}
 		#Setup to accurately portray the starting situation
 		currency_data = {
-			gold = 300
-			stability = -30
-			prestige = 50
-			government_power = -10
+			gold = 750
+			stability = 0
+			prestige = 75
+			government_power = 0
 			inflation = 0.2
 			war_exhaustion = 10
 		}
@@ -13608,8 +13608,6 @@ countries = {
 			land_vs_naval = -100
 			individualism_vs_communalism = 75
 			outward_vs_inward = 100
-
-			
 		}
 		capital = kruje
 		dynasty = thopia_dynasty
@@ -13946,6 +13944,7 @@ countries = {
 		religion = br_slavic_orthodox
 		dynasty = ohmucevic_dynasty
 	}
+	
 	BOS = {
 		own_control_core = {
 			glamoc
@@ -14206,17 +14205,17 @@ countries = {
 	CRO = {
 		own_control_core = {
 			#Banate of Croatia
-			bjelovar koprivnica kutina pakrac vaska virovitica
-			vukovar pozega
-			zagreb cakovec karlovac petrinja sisak slunj varazdin
+			bjelovar kutina pakrac
+			pozega
+			zagreb karlovac petrinja sisak slunj varazdin
 			gradiski_brod dubica
-			osijek
 			otocac srb bihac
 		}
 		own_control_integrated = {
 			kozara
 		}
 		our_cores_conquered_by_others = {
+			cakovec koprivnica virovitica vaska osijek vukovar
 			zadar split
 			sibenik kaseg knin novigrad crikvenica senj
 			krk makarska sinj
@@ -19277,6 +19276,7 @@ countries = {
 
 		own_control_integrated = {
 			olsnica jaszbereny
+			cakovec koprivnica virovitica vaska osijek vukovar ilok
 		}
 
 		starting_technology_level = 3
@@ -35562,7 +35562,6 @@ countries = {
 		tolerated_cultures = {
 			armenian_culture
 		}
-		culture = turkoman_culture
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
 	}
@@ -55675,7 +55674,7 @@ countries = {
 
 	SE3 = {
 		own_control_core = {
-			sremska_mitrovica petrovaradin ilok
+			sremska_mitrovica petrovaradin
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"

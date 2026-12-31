@@ -664,8 +664,8 @@ br_country_startup.2 = { #units added
 				create_sub_unit = unit_type:a_byzantine_cataphracts
 				create_sub_unit = unit_type:a_byzantine_cataphracts
 				create_sub_unit = unit_type:a_byzantine_cataphracts
-				#create_sub_unit = unit_type:a_byzantine_cataphracts
-				#create_sub_unit = unit_type:a_byzantine_cataphracts
+				create_sub_unit = unit_type:a_byzantine_cataphracts
+				create_sub_unit = unit_type:a_byzantine_cataphracts
 				#create_sub_unit = unit_type:a_supply_carts
 				#create_sub_unit = unit_type:a_supply_carts
 				create_sub_unit_of_category = sub_unit_category:army_auxiliary
@@ -2881,17 +2881,19 @@ br_country_startup.9 = {
 
 	option = { #Become subject of BYZ in exchange for protection
 		#historical_option = yes
+		ai_chance = {
+			base = 100
+		}
 		name = br_country_startup.9.a
 		c:ALB = {
 			make_subject_of = {
-				target = c:EPI
+				target = c:BYZ
 				type = subject_type:br_phorophoros_subject
 			}
 			change_tag_cosmetic = { tag = ALB_GREEK }
 			change_country_color = map_albanian
 			change_country_flag = ALB
 			change_religion = religion:orthodox
-
 			add_reform = government_reform:br_sub_foideratoi_subject
 			grant_estate_privilege = estate_privilege:br_ere_foederati_privilege
 		}

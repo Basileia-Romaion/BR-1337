@@ -3679,8 +3679,14 @@ building_manager = {
 	nobles_recruitment_center = { tag = MAM level = 1 location = samanoud }
 	nobles_recruitment_center = { tag = MAM level = 1 location = kafr_saqr }
 	jewelry_guild = { tag = MAM level = 2 location = cairo }
-	jewelry_guild = { tag = MAM level = 1 location = damascus }
+	paper_guild = { tag = MAM level = 6 location = cairo }
+	scriptorium = { tag = MAM level = 6 location = cairo }
+	jewelry_guild = { tag = MAM level = 4 location = damascus }
+	paper_guild = { tag = MAM level = 4 location = damascus }
+	scriptorium = { tag = MAM level = 4 location = damascus }
 	jewelry_guild = { tag = DUL level = 1 location = aleppo }
+	paper_guild = { tag = DUL level = 4 location = aleppo }
+	scriptorium = { tag = DUL level = 4 location = aleppo }
 	
 
 	sand_pit = { tag = DUL level = 2 location = aleppo }
@@ -4603,7 +4609,7 @@ building_manager = {
 	jewelry_guild = { tag = BYZ level = 5 location = constantinople }
 	tools_guild = { tag = BYZ level = 4 location = constantinople }
 	weapon_guild = { tag = BYZ level = 5 location = constantinople }
-	scriptorium = { tag = BYZ level = 8 location = constantinople }
+	scriptorium = { tag = BYZ level = 10 location = constantinople }
 	hospital = { tag = BYZ level = 1 location = constantinople }
 	library = { tag = BYZ level = 1 location = constantinople }
 	medical_school = { tag = BYZ level = 1 location = constantinople }
@@ -5039,6 +5045,7 @@ building_manager = {
 	#Anatolia
 	#thema_headquarters = { tag = BYZ level = 1 location = iznik }
 	br_doukate_building = { tag = BYZ level = 1 location = smyrna }
+	local_governor = { tag = BYZ level = 1 location = smyrna }
 	#thema_headquarters = { tag = BYZ level = 1 location = bursa }
 	#thema_headquarters = { tag = BYZ level = 1 location = izmit }
 	br_doukate_building = { tag = BYZ level = 1 location = edirne }
@@ -5070,6 +5077,7 @@ building_manager = {
 	br_doukate_building = { tag = DYR level = 1 location = durres }
 	br_doukate_building = { tag = EPI level = 1 location = arta }
 	br_doukate_building = { tag = THE level = 1 location = thessaloniki }
+	local_governor = { tag = THE level = 1 location = thessaloniki }
 	thema_headquarters = { tag = THS level = 1 location = larissa }
 	br_doukate_building = { tag = HE1 level = 1 location = thebes }
 	thema_headquarters = { tag = HE1 level = 1 location = corinth }
@@ -5536,11 +5544,11 @@ building_manager = {
 	dyes_guild = { tag = TUR level = 10 location = baghdad }
 	furniture_guild = { tag = TUR level = 4 location = baghdad }
 	glass_guild = { tag = TUR level = 2 location = baghdad }
-	paper_guild = { tag = TUR level = 4 location = baghdad }
+	paper_guild = { tag = TUR level = 10 location = baghdad }
 	#porcelain_guild = { tag = TUR level = 4 location = baghdad }
 	pottery_guild = { tag = TUR level = 2 location = baghdad }
 	tools_guild = { tag = TUR level = 4 location = baghdad }
-	scriptorium = { tag = TUR level = 6 location = baghdad }
+	scriptorium = { tag = TUR level = 10 location = baghdad }
 	hospital = { tag = TUR level = 1 location = baghdad }
 	library = { tag = TUR level = 1 location = baghdad }
 	medical_school = { tag = TUR level = 1 location = baghdad }
@@ -5575,11 +5583,11 @@ building_manager = {
 	dyes_guild = { tag = GRA level = 2 location = cordoba }
 	furniture_guild = { tag = GRA level = 4 location = cordoba }
 	glass_guild = { tag = GRA level = 2 location = cordoba }
-	paper_guild = { tag = GRA level = 2 location = cordoba }
+	paper_guild = { tag = GRA level = 5 location = cordoba }
 	#porcelain_guild = { tag = GRA level = 4 location = cordoba }
 	pottery_guild = { tag = GRA level = 2 location = cordoba }
 	tools_guild = { tag = GRA level = 4 location = cordoba }
-	scriptorium = { tag = GRA level = 6 location = cordoba }
+	scriptorium = { tag = GRA level = 8 location = cordoba }
 	hospital = { tag = GRA level = 1 location = cordoba }
 	library = { tag = GRA level = 1 location = cordoba }
 	medical_school = { tag = GRA level = 1 location = cordoba }

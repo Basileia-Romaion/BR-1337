@@ -1,4 +1,6 @@
 ﻿REPLACE_OR_CREATE:nomos_empsychos_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -44,7 +46,12 @@
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		
 		global_crown_estate_power = 0.1 #was 0.15
 		monthly_roman_authority = 0.02 #br added
@@ -53,8 +60,15 @@
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		global_estate_satisfaction_decay = 0.025
 		monthly_roman_authority = -0.02 #br added
@@ -62,6 +76,8 @@
 }
 
 REPLACE_OR_CREATE:honorary_titles_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -107,7 +123,12 @@ REPLACE_OR_CREATE:honorary_titles_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_estate_target_satisfaction = small_permanent_target_satisfaction
 		monthly_roman_authority = 0.02 #br added
 	}
@@ -115,8 +136,15 @@ REPLACE_OR_CREATE:honorary_titles_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		global_crown_estate_power = -0.3
 		monthly_roman_authority = -0.02 #br added
@@ -125,6 +153,8 @@ REPLACE_OR_CREATE:honorary_titles_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:court_eunuchs_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -170,7 +200,12 @@ REPLACE_OR_CREATE:court_eunuchs_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		country_child_education = 0.1
 		global_monthly_literacy = 0.01
 		monthly_roman_authority = 0.02 #br added
@@ -179,8 +214,15 @@ REPLACE_OR_CREATE:court_eunuchs_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		stability_decay = 0.0025
 		monthly_roman_authority = -0.02 #br added
@@ -188,6 +230,8 @@ REPLACE_OR_CREATE:court_eunuchs_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:ritualistic_court_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -233,7 +277,12 @@ REPLACE_OR_CREATE:ritualistic_court_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		diplomatic_reputation = 1
 		annexation_speed_modifier = 0.10
 		cultural_influence_modifier = 0.1 #was 0.15
@@ -243,8 +292,15 @@ REPLACE_OR_CREATE:ritualistic_court_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		global_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty
 		monthly_roman_authority = -0.02 #br added
@@ -252,6 +308,8 @@ REPLACE_OR_CREATE:ritualistic_court_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:sixty_books_of_the_basilika_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -315,7 +373,10 @@ REPLACE_OR_CREATE:sixty_books_of_the_basilika_bureaucracy = {
 	#positive
 	positive_modifier = {
 		scale = { 
-			value = scope:maintenance 
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
 			if = {
 				limit = { 
 					has_or_had_tag = BYZ
@@ -334,8 +395,15 @@ REPLACE_OR_CREATE:sixty_books_of_the_basilika_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		pop_join_rebel_threshold = 0.05
 		monthly_roman_authority = -0.02 #br added
@@ -343,6 +411,7 @@ REPLACE_OR_CREATE:sixty_books_of_the_basilika_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:romanitas_bureaucracy = { #rework
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -383,7 +452,12 @@ REPLACE_OR_CREATE:romanitas_bureaucracy = { #rework
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_integration_speed_modifier = 0.25
 		monthly_political_influence = 0.1 #was legitimacy
 		monthly_roman_authority = 0.02 #br added
@@ -392,8 +466,15 @@ REPLACE_OR_CREATE:romanitas_bureaucracy = { #rework
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		diplomatic_reputation = -1
 		monthly_roman_authority = -0.02 #br added
@@ -401,6 +482,8 @@ REPLACE_OR_CREATE:romanitas_bureaucracy = { #rework
 }
 
 REPLACE_OR_CREATE:imperial_senate_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -445,7 +528,12 @@ REPLACE_OR_CREATE:imperial_senate_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		parliament_base_support = 0.05 #was 0.075
 		monthly_roman_authority = 0.02 #br added
 	}
@@ -453,8 +541,15 @@ REPLACE_OR_CREATE:imperial_senate_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		monthly_legitimacy = -0.25 #increase from 0.2
 		monthly_republican_tradition = -0.25
@@ -463,6 +558,8 @@ REPLACE_OR_CREATE:imperial_senate_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:kephalai_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -482,6 +579,7 @@ REPLACE_OR_CREATE:kephalai_bureaucracy = {
 				text = won_fate_of_the_phoenix_disaster_tt
 				has_variable = won_fate_of_the_phoenix_disaster_variable
 			}
+
 			AND = {
 				has_or_had_tag = TRE
 				owns = location:constantinople
@@ -510,7 +608,12 @@ REPLACE_OR_CREATE:kephalai_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		num_local_governors = 1
 		monthly_roman_authority = 0.02 #br added
 	}
@@ -518,8 +621,15 @@ REPLACE_OR_CREATE:kephalai_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		estate_enrichment = 0.3
 		global_non_rural_monthly_prosperity = -0.002 #was -0.003
@@ -528,6 +638,8 @@ REPLACE_OR_CREATE:kephalai_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:magister_militum_bureaucracy = {
+	unique = yes
+	content_age = age_2_renaissance
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -566,6 +678,8 @@ REPLACE_OR_CREATE:magister_militum_bureaucracy = {
 		nobles_estate
 	}
 
+	auto_raise_maintenance = yes
+
 	#neutral
 	neutral_modifier = {
 		monthly_army_tradition = 0.1 #was 0.2
@@ -575,7 +689,12 @@ REPLACE_OR_CREATE:magister_militum_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 
 		train_general_ability = 10 #was 25
 		train_admiral_ability = 10 #was 25
@@ -586,8 +705,15 @@ REPLACE_OR_CREATE:magister_militum_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		monthly_legitimacy = -0.25 #increase from 0.2
 		global_nobles_estate_power = 0.5
@@ -596,6 +722,8 @@ REPLACE_OR_CREATE:magister_militum_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:themata_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -631,6 +759,8 @@ REPLACE_OR_CREATE:themata_bureaucracy = {
 		burghers_estate
 	}
 
+	auto_raise_maintenance = yes
+
 	#neutral
 	neutral_modifier = {
 		global_manpower_modifier = 0.05 #was 0.075
@@ -641,7 +771,12 @@ REPLACE_OR_CREATE:themata_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_defensive = 0.2
 		monthly_roman_authority = 0.02 #br added
 	}
@@ -649,8 +784,15 @@ REPLACE_OR_CREATE:themata_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		levy_recovery_modifier = -0.2
 		global_nobles_estate_power = 0.5
@@ -659,6 +801,8 @@ REPLACE_OR_CREATE:themata_bureaucracy = {
 }
 
 REPLACE_OR_CREATE:allelengyon_bureaucracy = {
+	unique = yes
+	content_age = age_1_traditions
 	implementation_price = price:implement_bureaucracy_price
 	maintenance_price = price:maintain_bureaucracy_price
 	removal_price = price:remove_bureaucracy_price
@@ -678,6 +822,7 @@ REPLACE_OR_CREATE:allelengyon_bureaucracy = {
 				text = won_fate_of_the_phoenix_disaster_tt
 				has_variable = won_fate_of_the_phoenix_disaster_variable
 			}
+
 			AND = {
 				has_or_had_tag = TRE
 				owns = location:constantinople
@@ -710,7 +855,12 @@ REPLACE_OR_CREATE:allelengyon_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_monthly_prosperity = 0.001
 		monthly_roman_authority = 0.02 #br added
 	}
@@ -718,8 +868,15 @@ REPLACE_OR_CREATE:allelengyon_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
 		}
 		global_monthly_development = -0.002 #was -0.0025
 		monthly_roman_authority = -0.02 #br added
