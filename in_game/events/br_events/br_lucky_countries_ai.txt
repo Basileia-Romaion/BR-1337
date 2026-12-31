@@ -94,6 +94,10 @@ br_lucky_countries_ai.2 = {
 			}
 		}
 		every_subject = {
+			add_opinion = {
+				target = c:LIT
+				modifier = opinion_rtr_loyal_subject
+			}
 			grant_estate_privilege = estate_privilege:br_russian_subject_privilege
 		}
 	}	
@@ -142,6 +146,12 @@ br_lucky_countries_ai.3 = {
 			make_subject_of = {
 				target = c:POL
 				type = subject_type:vassal
+			}
+		}
+		every_subject = {
+			add_opinion = {
+				target = c:POL
+				modifier = opinion_rtr_loyal_subject
 			}
 		}
 	}
@@ -522,6 +532,12 @@ br_lucky_countries_ai.12 = {
 		annex_country = { country = c:DRE }
 		annex_country = { country = c:PRC }
 		annex_country = { country = c:ALE }
+		every_subject = {
+			add_opinion = {
+				target = c:FRA
+				modifier = opinion_rtr_loyal_subject
+			}
+		}
 	}
 }
 
