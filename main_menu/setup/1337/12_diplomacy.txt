@@ -508,68 +508,59 @@ diplomacy_manager = {
 
     dependency = { first = BYZ second = FEO subject_type = br_thema_subject } # Pronoïakon Ktéma
     dependency = { first = BYZ second = HE1 subject_type = br_thema_subject } # Pronoïakon Ktéma
-    dependency = { first = BYZ second = S1Y subject_type = br_thema_subject } # Pronoïakon Ktéma
 
-    dependency = { first = BYZ second = A1G subject_type = br_naval_thema_subject } # Pronoïakon Ktéma
+    #dependency = { first = BYZ second = A1G subject_type = br_naval_thema_subject } # Pronoïakon Ktéma
     dependency = { first = BYZ second = K1B subject_type = br_naval_thema_subject } # Pronoïakon Ktéma
     dependency = { first = BYZ second = AON subject_type = br_thema_subject } # Thema
     dependency = { first = BYZ second = PAF subject_type = br_thema_subject } # Thema
     dependency = { first = BYZ second = AOI subject_type = br_thema_subject } # Thema
     dependency = { first = BYZ second = TRE subject_type = br_thema_subject } # Thema
-    dependency = { first = BYZ second = AN10 subject_type = br_thema_subject } # Kleisoura
-    dependency = { first = BYZ second = AN8 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN0 subject_type = br_thema_subject } # Kleisoura
+    dependency = { first = BYZ second = KAP subject_type = br_thema_subject } # Thema
     dependency = { first = BYZ second = EPI subject_type = br_thema_subject } # Autonomia
 
-    dependency = { first = BYZ second = AN29 subject_type = br_thema_subject }
     dependency = { first = BYZ second = AN31 subject_type = br_thema_subject }
     dependency = { first = BYZ second = AN32 subject_type = br_thema_subject }
 
     # state_bank
 
     #Sub dependencies
-    dependency = { first = DYR second = MZK subject_type = vassal }
-    dependency = { first = DYR second = MTR subject_type = vassal }
-    dependency = { first = EPI second = WA4 subject_type = vassal }
-    dependency = { first = EPI second = WA5 subject_type = vassal }
-    dependency = { first = EPI second = DYR subject_type = vassal }
-    #dependency = { first = EPI second = ALB subject_type = br_phorophoros_subject }
-    dependency = { first = PAF second = AN30 subject_type = br_thema_subject }
-    dependency = { first = PAF second = P2N subject_type = br_thema_subject }
+    dependency = { first = BYZ second = MZK subject_type = vassal }
+    dependency = { first = BYZ second = MTR subject_type = vassal }
+    dependency = { first = BYZ second = WA4 subject_type = vassal }
+    dependency = { first = BYZ second = WA5 subject_type = vassal }
+    dependency = { first = BYZ second = DYR subject_type = br_thema_subject }
+    dependency = { first = BYZ second = P2N subject_type = br_thema_subject }
 
-    dependency = { first = HE1 second = MOE subject_type = vassal } # Pronoïakon Ktéma
-    dependency = { first = HE1 second = ACH subject_type = vassal } # Pronoïakon Ktéma
-    dependency = { first = BYZ second = B0R subject_type = vassal } # Pronoïakon Ktéma
-    dependency = { first = HE1 second = THS subject_type = vassal } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = MOE subject_type = br_thema_subject } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = B0R subject_type = br_thema_subject } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = THS subject_type = br_thema_subject } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = AN6 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = P2N subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = P3N subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN11 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN12 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN4 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN28 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = CIL subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN1 subject_type = br_thema_subject } # Kleisoura
+    dependency = { first = BYZ second = AN7 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN27 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN0 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN3 subject_type = br_thema_subject } # Thema
+    dependency = { first = BYZ second = AN9 subject_type = br_thema_subject } # Pronoïakon Ktéma
+    dependency = { first = BYZ second = AN14 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN15 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN19 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN16 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN18 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = AN13 subject_type = br_thema_subject }
+    dependency = { first = BYZ second = KYP subject_type = br_thema_subject }
+    dependency = { first = BYZ second = OHS subject_type = march }
+    dependency = { first = BYZ second = AN5 subject_type = br_thema_subject } # Pronoïakon Ktéma
 
-    dependency = { first = TRE second = AN6 subject_type = vassal } # Thema
-    dependency = { first = TRE second = P2N subject_type = vassal } # Thema
-    dependency = { first = TRE second = P3N subject_type = vassal } # Thema
-    dependency = { first = AON second = AN11 subject_type = vassal } # Thema
-    dependency = { first = AON second = AN12 subject_type = vassal } # Thema
-    dependency = { first = AON second = AN4 subject_type = vassal } # Thema
-    dependency = { first = AON second = AN28 subject_type = vassal }
-    dependency = { first = AN13 second = CIL subject_type = vassal }
-    dependency = { first = AN8 second = AN1 subject_type = br_thema_subject } # Kleisoura
-    dependency = { first = AN8 second = AN7 subject_type = vassal } # Thema
-    dependency = { first = AN8 second = AN27 subject_type = vassal }
-    dependency = { first = AN10 second = AN2 subject_type = vassal } # Thema
-    dependency = { first = AN10 second = AN3 subject_type = vassal } # Thema
-    dependency = { first = ICO second = AN9 subject_type = vassal } # Pronoïakon Ktéma
-
-    dependency = { first = AN2 second = AN14 subject_type = vassal }
-    dependency = { first = AN2 second = AN15 subject_type = vassal }
-    dependency = { first = AN2 second = AN19 subject_type = vassal }
-    
-    dependency = { first = AN8 second = AN16 subject_type = vassal }
-    dependency = { first = AN8 second = AN18 subject_type = vassal }
-
-    dependency = { first = AOI second = AN13 subject_type = vassal }
-    dependency = { first = AOI second = KYP subject_type = vassal }
-    dependency = { first = AOI second = OHS subject_type = br_thema_subject }
-    dependency = { first = AOI second = AN5 subject_type = vassal } # Pronoïakon Ktéma
-
-    #scripted_mutual = { first = AN8 second = AN13 type = alliance }
-    scripted_mutual = { first = A1G second = K1B type = alliance }
+    #scripted_mutual = { first = KAP second = AN13 type = alliance }
+    #scripted_mutual = { first = A1G second = K1B type = alliance }
     
 
     #Patiachate dependencies
@@ -621,7 +612,7 @@ diplomacy_manager = {
 
 	scripted_oneway = { first = AON second = OHS type = military_sponsorship }
     scripted_oneway = { first = ICO second = OHS type = military_sponsorship }
-	scripted_oneway = { first = AN10 second = OHS type = military_sponsorship }
+	scripted_oneway = { first = AN0 second = OHS type = military_sponsorship }
 	scripted_oneway = { first = AN13 second = OHS type = military_sponsorship }
 	scripted_oneway = { first = KYP second = OHS type = military_sponsorship }
     scripted_oneway = { first = TRE second = SGO type = military_sponsorship }

@@ -4,6 +4,7 @@ namespace = br_ere_events
 
 
 br_ere_events.1 = {
+	hide_portraits = yes
 	type = country_event
 	title = br_ere_events.1.title
 	desc = br_ere_events.1.desc
@@ -26,18 +27,35 @@ br_ere_events.1 = {
 	}
 
 	immediate = {
+		create_character = {
+			estate = estate_type:tribes_estate
+			culture = culture:varangian
+			birth_date = 1300.4.3
+			adm = { 50 60 }
+			dip = { 60 80 }
+			mil = { 70 100 }
+			save_scope_as = br_varangian_character
+		}
+
 		create_mercenary = {
 			name = br_varangian_merc
-			home = location:vize
+			home = location:moscow
+			borrower = root
+			#categories = {
+			#	army_heavy_infantry = 20
+			#	army_heavy_cavalry = 4
+			#}
 			definitions = {
 				br_renaissance_varangians = 1 #a_varangians
-				a_steppe_horse_archers = 1
+				#a_steppe_horse_archers = 1
 			}
-			cost_multiplier = 0
-			save_scope_as = br_varangian_merc
+			cost_multiplier = 0.1
 			leader = scope:br_varangian_character
-			experience = 500
+			save_scope_as = target_mercenary
 		}
+
+		hire_mercenary = scope:target_mercenary
+
 
 		#add_country_modifier = {
 			#modifier = br_crisis_of_legitimacy
@@ -56,256 +74,143 @@ br_ere_events.1 = {
 				has_dlc = "d008_fate_of_the_phoenix"
 			}
 			##Europe Pronoia family members and their pronoia
-			if = {
-				limit = { country_exists = c:THE }
-				c:THE = {
-					make_subject_of = {
-						target = c:BYZ
-						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_low_legitimacy
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:B0R }
-				c:B0R = {
-					make_subject_of = {
-						target = c:BYZ
-						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_low_legitimacy
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:THS }
-				c:THS = {
-					make_subject_of = {
-						target = c:HE1
-						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_low_legitimacy
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:HE1 }
-				c:HE1 = {
-					make_subject_of = {
-						target = c:BYZ
-						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_low_legitimacy
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:ACH }
-				c:ACH = {
-					make_subject_of = {
-						target = c:HE1
-						type = subject_type:pronoia
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:MOE }
-				c:MOE = {
-					make_subject_of = {
-						target = c:HE1
-						type = subject_type:pronoia
-					}
-					remove_opinion = {
-						target = c:BYZ
-						modifier = opinion_low_legitimacy
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:DYR }
-				c:DYR = {
-					make_subject_of = {
-						target = c:EPI
-						type = subject_type:pronoia
-					}
+			c:B0R ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
 			#Anatolian
-			if = {
-				limit = { country_exists = c:AN4 }
-				c:AN4 = {
-					make_subject_of = {
-						target = c:AON
-						type = subject_type:pronoia
-					}
+			c:AN11 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN11 }
-				c:AN11 = {
-					make_subject_of = {
-						target = c:AON
-						type = subject_type:pronoia
-					}
+			c:AN12 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN12 }
-				c:AN12 = {
-					make_subject_of = {
-						target = c:AON
-						type = subject_type:pronoia
-					}
+			c:AN28 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN28 }
-				c:AN28 = {
-					make_subject_of = {
-						target = c:AON
-						type = subject_type:pronoia
-					}
+			c:AN9 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN9 }
-				c:AN9 = {
-					make_subject_of = {
-						target = c:AN31
-						type = subject_type:pronoia
-					}
+			c:AN32 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN32 }
-				c:AN32 = {
-					make_subject_of = {
-						target = c:AN31
-						type = subject_type:pronoia
-					}
-				}
-			}
-			if = {
-				limit = { country_exists = c:AN7 }
-				c:AN7 = {
-					make_subject_of = {
-						target = c:AN8
-						type = subject_type:pronoia
-					}
+			c:AN7 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
 			c:ICO ?= {
 				make_subject_of = {
-					target = c:AN8
+					target = c:BYZ
 					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN13 }
-				c:AN13 = {
-					make_subject_of = {
-						target = c:AOI
-						type = subject_type:pronoia
-					}
+			c:AN5 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN5 }
-				c:AN5 = {
-					make_subject_of = {
-						target = c:AOI
-						type = subject_type:pronoia
-					}
+			c:AN6 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN6 }
-				c:AN6 = {
-					make_subject_of = {
-						target = c:TRE
-						type = subject_type:pronoia
-					}
+			c:P2N ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:P2N }
-				c:P2N = {
-					make_subject_of = {
-						target = c:PAF
-						type = subject_type:pronoia
-					}
+			c:AN3 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN30 }
-				c:AN30 = {
-					make_subject_of = {
-						target = c:PAF
-						type = subject_type:pronoia
-					}
+			c:AN14 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN2 }
-				c:AN2 = {
-					make_subject_of = {
-						target = c:AN10
-						type = subject_type:pronoia
-					}
+			c:AN15 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN3 }
-				c:AN3 = {
-					make_subject_of = {
-						target = c:AN10
-						type = subject_type:pronoia
-					}
+			c:AN16 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN14 }
-				c:AN14 = {
-					make_subject_of = {
-						target = c:AN2
-						type = subject_type:pronoia
-					}
+			c:AN27 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN15 }
-				c:AN15 = {
-					make_subject_of = {
-						target = c:AN2
-						type = subject_type:pronoia
-					}
+			c:MZK ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN16 }
-				c:AN16 = {
-					make_subject_of = {
-						target = c:AN8
-						type = subject_type:pronoia
-					}
+			c:MTR ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
-			if = {
-				limit = { country_exists = c:AN27 }
-				c:AN27 = {
-					make_subject_of = {
-						target = c:AN8
-						type = subject_type:pronoia
-					}
+			c:WA4 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
+				}
+			}
+			c:WA5 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
+				}
+			}
+			c:CIL ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
+				}
+			}
+			c:AN18 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
+				}
+			}
+			c:AN19 ?= {
+				make_subject_of = {
+					target = c:BYZ
+					type = subject_type:pronoia
 				}
 			}
 			
@@ -405,13 +310,13 @@ br_ere_events.3 = {
 					type = subject_type:br_thema_subject
 				}
 			}
-			c:AN8 ?= {
+			c:KAP ?= {
 				make_subject_of = {
 					target = c:BYZ
 					type = subject_type:br_thema_subject
 				}
 			}
-			c:AN10 ?= {
+			c:AN0 ?= {
 				make_subject_of = {
 					target = c:BYZ
 					type = subject_type:br_thema_subject

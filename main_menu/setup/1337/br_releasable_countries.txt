@@ -39,35 +39,7 @@ countries = {
 			liturgical_language = koine_dialect
 			capital = ankara
 		}
-		KAP = {
-			our_cores_conquered_by_others = {
-				kayseri bogazliyan develi tomarza yahyali
-				kirsehir hacibektas nevsehir sariyahsi urgup
-				nigde bekarlar bor_tur
-				larende eregli_kar eskil hatunsaray karapinar obruk pirloganda
-				aksaray kochisar kulu_turkey insuyu
-			}
-			starting_technology_level = 3
-			include = "expl_eastern_europe"
-			include = "br_thema_template"
-			include = "expl_mediterranean"
-			include = "expl_silk_road_west"
-			include = "expl_silk_road_center"
-			include = "expl_silk_road_east"
-			include = "expl_indian_trade_route"
-			government = {
-				ruler = random
-			}
-			country_rank = rank_kingdom
-			accepted_cultures = {
-				greek_culture
-			}
-			tolerated_cultures = {
-				armenian_culture
-			}
-			liturgical_language = koine_dialect
-			capital = kayseri
-		}
+		
 		P0N = {
 			our_cores_conquered_by_others = {
 				#bolu akcasehir akyazi eregli konrapa mudurnu
@@ -127,35 +99,7 @@ countries = {
 			liturgical_language = koine_dialect
 			capital = theodoro
 		}
-		AN0 = {
-			our_cores_conquered_by_others = {
-				amasya gadegara ladik_pontus merzifon sonisa
-				tokat akdagmadeni aydincik koyulhisar niksar sulusaray zile
-				sivas darende dasmenda deliktash gemerek gurun hafik sarkisla zara
-				divrigi arapgir arguvan egin
-				erzurum bayburt erzincan ilic kelkit kemah sebinkarahisar siran tercan
-			}
-			starting_technology_level = 3
-			include = "expl_eastern_europe"
-			include = "br_thema_template"
-			include = "expl_mediterranean"
-			include = "expl_silk_road_west"
-			include = "expl_silk_road_center"
-			include = "expl_silk_road_east"
-			include = "expl_indian_trade_route"
-			government = {
-				ruler = random
-			}
-			country_rank = rank_duchy
-			accepted_cultures = {
-				greek_culture
-			}
-			tolerated_cultures = {
-				armenian_culture
-			}
-			liturgical_language = koine_dialect
-			capital = sivas
-		}
+		
 		SE4 = { #Releasable
 			our_cores_conquered_by_others = {
 				podgorica bar_cg gradina kotor onogost
