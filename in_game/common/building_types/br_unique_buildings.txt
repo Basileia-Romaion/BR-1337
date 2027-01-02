@@ -10,7 +10,6 @@
 
 		category = cultural_category
 		employment_size = huge_noble_employment
-		siege_protected = yes
 
 		rural_settlement = no
 		town = no
@@ -56,8 +55,8 @@
 		pop_type = clergy
 
 		category = religious_category
+
 		employment_size = huge_religious_building_employment
-		siege_protected = yes
 
 		rural_settlement = no
 		town = no
@@ -117,8 +116,8 @@
 		max_levels = 1
 
 		category = government_category
+
 		employment_size = insane_noble_employment
-		siege_protected = yes
 
 		rural_settlement = no
 		town = no
@@ -180,7 +179,6 @@
 
 		category = cultural_category
 		employment_size = huge_religious_building_employment
-		siege_protected = yes
 		
 		rural_settlement = no
 		town = no
@@ -234,9 +232,9 @@
 		max_levels = 1
 		icon = enderun_academy
 
-		category = military_and_defense_category
+		category = military_category
+
 		employment_size = manpower_100_employment
-		siege_protected = yes
 
 		rural_settlement = yes
 
@@ -283,7 +281,6 @@
 
 		#obsolete = shipyard
 		employment_size = shipyard_employment
-		siege_protected = yes
 
 		location_potential = {
 			is_port = yes
@@ -333,8 +330,7 @@
 
 		max_levels = 1
 		employment_size = shipyard_employment
-		siege_protected = yes
-		category = military_and_defense_category
+		category = military_category
 
 		rural_settlement = no
 		town = no
@@ -381,7 +377,6 @@
 
 		category = cultural_category
 		employment_size = huge_foreign_trade_employment #large_burgher_employment
-		siege_protected = yes
 
 		rural_settlement = no
 		town = no
@@ -448,7 +443,6 @@
 		category = infrastructure_category
 		
 		employment_size = 1
-		siege_protected = yes
 		
 		rural_settlement = no
 		town = no
@@ -495,7 +489,6 @@
 		icon = fortress_church
 		
 		employment_size = huge_religious_building_employment
-		siege_protected = yes
 		
 		category = estate_category
 		
@@ -550,8 +543,8 @@
 		icon = br_agioi_apostoloi_building #herrenchiemsee_abbey #adm_vatican_library papal_archives
 
 		category = religious_category
+
 		employment_size = huge_religious_building_employment
-		siege_protected = yes
 
 		rural_settlement = no
 		town = no
@@ -609,7 +602,6 @@
 		pop_type = laborers
 		category = cultural_category
 		employment_size = construction_employment
-		siege_protected = yes
 		town = no
 		city = yes
 		megalopolis = yes
@@ -641,7 +633,6 @@
 		pop_type = laborers
 		forbidden_for_estates = yes
 		employment_size = aqueduct_system_employment
-		siege_protected = yes
 		price = expand_aqueduct_system
 		category = infrastructure_category
 		town = yes
@@ -678,7 +669,6 @@
 		max_levels = 1
 		category = cultural_category
 		employment_size = cultural_employment
-		siege_protected = yes
 		rural_settlement = no
 		town = yes
 		city = yes
@@ -727,7 +717,6 @@
 		max_levels = 1
 		category = cultural_category
 		employment_size = cultural_employment
-		siege_protected = yes
 		rural_settlement = no
 		town = yes
 		city = yes
@@ -778,7 +767,6 @@
 		max_levels = 1
 		category = trade_category
 		employment_size = generic_burgher_employment
-		siege_protected = yes
 		rural_settlement = no
 		town = yes
 		city = yes
@@ -822,7 +810,6 @@
 		max_levels = 1
 		category = trade_category
 		employment_size = generic_burgher_employment
-		siege_protected = yes
 		rural_settlement = no
 		town = yes
 		city = yes

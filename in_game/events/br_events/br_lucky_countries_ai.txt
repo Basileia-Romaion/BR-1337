@@ -71,35 +71,34 @@ br_lucky_countries_ai.2 = {
 	immediate = {
 		add_country_modifier = {
 			modifier = br_lucky_country_buff
-			years = 75
+			years = 100
 			mode = add_and_extend
-			size = 0.5
+			size = 0.33
 		}
 		add_country_modifier = {
 			modifier = br_levy_size_modifier
-			years = 75
+			years = 100
 			mode = add_and_extend
-			size = 1
+			size = 0.5
 		}
 		c:KIE ?= {
 			make_subject_of = {
 				target = c:LIT
 				type = subject_type:vassal
 			}
-			grant_estate_privilege = estate_privilege:br_russian_subject_privilege
 		}
 		c:CHR ?= {
 			make_subject_of = {
 				target = c:LIT
 				type = subject_type:vassal
 			}
-			grant_estate_privilege = estate_privilege:br_russian_subject_privilege
 		}
 		every_subject = {
 			add_opinion = {
 				target = c:LIT
 				modifier = opinion_rtr_loyal_subject
 			}
+			grant_estate_privilege = estate_privilege:br_russian_subject_privilege
 		}
 	}	
 
@@ -133,13 +132,7 @@ br_lucky_countries_ai.3 = {
 	immediate = {
 		add_country_modifier = {
 			modifier = br_lucky_country_buff
-			years = 125
-			mode = add_and_extend
-			size = 1
-		}
-		add_country_modifier = {
-			modifier = br_levy_size_modifier
-			years = 100
+			years = 150
 			mode = add_and_extend
 			size = 0.5
 		}

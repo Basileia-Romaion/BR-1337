@@ -14,11 +14,9 @@
 # can_marry = <trigger> can this subject type offered diplomatically in general. root = subject type, overlord = overlord, subject = subject, actor = country wanting to do the marrying, recipient = country they want to marry into
 # minimum_opinion_for_offer = <int> how good the subject's opinion of the overlord must be beforethis subject type can be offered to a potential subject
 # type = <location/pop/building/army> type of country that is valid for this subject type
-# overlord_modifier = <modifier> modifiers given to the overlord country, once per subject of this type
-# overlord_scaled_modifier = <modifier> modifiers given to the overlord country, scaled by the summed economical base of its subjects of this type divided by its own economical base, capped at 1
+# overlord_modifier = <modifier> modifiers given to the overlord country
 # subject_modifier = <modifier> modifiers given to the subject country
 # great_power_score_transfer = <float> multiplier for how much of the subject's great power score gets added to the overlord
-# economical_base_impact = <float> multiplier on how much of the subject's tax base counts toward the overlord's economical base, which scales maintenance costs. Negative values count as 0. default: 1
 # government = <government key> government type for the subject on creation
 # on_enable = <effect> what happens when the subject type is created. root = subject, future_overlord = overlord
 # on_disable = <effect> what happens when the subject type is broken. root = subject, former_overlord = overlord
@@ -52,7 +50,6 @@
 # overlord_exempt_from_subject_import_tariffs = <yes/no> whether or not the overlord is exempt from the subject's import and export tariffs when trading in the subject's markets, default: no
 # use_overlord_laws = <yes/no> whether or not the subject gives uses the same set of laws and policies as the overlord
 # on_overlord_becomes_a_subject = <cancel_subjects/transfer_subjects/nothing> what happens to this subject when its overlord itself becomes a subject of another country. cancel_subjects = release subject as independent; transfer_subjects = move subject to the new top overlord (downgrading to vassal if the subject type conditions fail); nothing = default, subject stays under the old overlord as a sub-subject. default: nothing
-# released_when_overlord_conquered = <yes/no> when the subject is transferred to a new overlord for which this subject type is not visible or enabled, it is released as independent instead of becoming a vassal. default: no
 # annulled_by_peace_treaty = <yes/no> whether this subject type gets broken / becomes unavailable when treaties get annulled, default: yes
 # annullment_favours_required = <integer> number of favours needed to annul this membership diplomatically
 # allow_declaring_wars = <trigger> whether or not the subject can declare their own wars. (root = subject type, scope:attacker = subject trying to declare war, scope:defender = country they are trying to declare war on)

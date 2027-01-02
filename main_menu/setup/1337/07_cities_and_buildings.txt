@@ -4640,7 +4640,7 @@ building_manager = {
 	
 	br_stationes_building = { tag = BYZ level = 1 location = vize }
 	br_stationes_building = { tag = BYZ level = 1 location = traianopolis }
-	br_stationes_building = { tag = BYZ level = 1 location = serres }
+	br_stationes_building = { tag = S1Y level = 1 location = serres }
 	br_stationes_building = { tag = B0R level = 1 location = ostrovo }
 	br_stationes_building = { tag = EPI level = 1 location = ioannina }
 
@@ -4660,9 +4660,9 @@ building_manager = {
 
 	#Anatolia
 	dock = { tag = BYZ level = 1 location = smyrna }
-	br_naval_theme_hq = { tag = BYZ level = 1 location = canakkale }
-	stockade = { tag = BYZ level = 1 location = canakkale }
-	tar_kiln = { tag = BYZ level = 2 location = canakkale }
+	br_naval_theme_hq = { tag = A1G level = 1 location = canakkale }
+	stockade = { tag = A1G level = 1 location = canakkale }
+	tar_kiln = { tag = A1G level = 2 location = canakkale }
 	br_naval_theme_hq = { tag = K1B level = 1 location = antalya }
 	stockade = { tag = K1B level = 1 location = antalya }
 
@@ -4746,7 +4746,7 @@ building_manager = {
 	sand_pit = { tag = BYZ level = 1 location = uskudar }
 	sand_pit = { tag = BYZ level = 4 location = constantinople }
 	sand_pit = { tag = BYZ level = 1 location = bursa }
-	sand_pit = { tag = BYZ level = 1 location = molyvos }
+	sand_pit = { tag = A1G level = 1 location = molyvos }
 	sand_pit = { tag = AON level = 1 location = ankara }
 	sand_pit = { tag = THS level = 1 location = larissa }
 	sand_pit = { tag = CIL level = 1 location = adana }
@@ -6497,7 +6497,7 @@ building_manager = {
 	tar_kiln = { tag = PAF level = 1 location = sinop }
 	sand_pit = { tag = PAF level = 1 location = amasra }
 	lumber_mill = { tag = PAF level = 1 location = amasra }
-	tar_kiln = { tag = AN0 level = 1 location = amasya }
+	tar_kiln = { tag = AN10 level = 1 location = amasya }
 	market_village = { tag = BYZ level = 2 location = luleburgaz }
 	forest_village = { tag = BYZ level = 2 location = luleburgaz }
 	market_village = { tag = BYZ level = 1 location = balikesir }
@@ -6995,13 +6995,13 @@ building_manager = {
 	salt_collector= { tag = GTC level = 2 location = chios }
 	rural_clothmaker = { tag = GTC level = 1 location = chios }
 	rural_glassmaker = { tag = GTC level = 1 location = chios }
-	fishing_village = { tag = BYZ level = 2 location = lemnos }
-	fishing_village = { tag = BYZ level = 2 location = sporades }
-	fishing_village = { tag = BYZ level = 2 location = thasos }
-	fishing_village = { tag = BYZ level = 2 location = imbros }
-	fishing_village = { tag = BYZ level = 2 location = molyvos }
-	market_village = { tag = BYZ level = 1 location = molyvos }
-	fishing_village = { tag = BYZ level = 2 location = mitilene }
+	fishing_village = { tag = A1G level = 2 location = lemnos }
+	fishing_village = { tag = A1G level = 2 location = sporades }
+	fishing_village = { tag = A1G level = 2 location = thasos }
+	fishing_village = { tag = A1G level = 2 location = imbros }
+	fishing_village = { tag = A1G level = 2 location = molyvos }
+	market_village = { tag = A1G level = 1 location = molyvos }
+	fishing_village = { tag = A1G level = 2 location = mitilene }
 	market_village = { tag = GTC level = 3 location = foca }
 	fishing_village = { tag = GTC level = 3 location = foca }
 	tar_kiln= { tag = GTC level = 2 location = foca }
@@ -7511,7 +7511,7 @@ building_manager = {
 
 	br_kleisourai = { tag = OHS level = 1 location = ulnia }
 	br_kleisourai = { tag = OHS level = 1 location = enguzud }
-	br_kleisourai = { tag = AN0 level = 1 location = ilic }
+	br_kleisourai = { tag = AN2 level = 1 location = ilic }
 	br_kleisourai = { tag = AN1 level = 1 location = siran }
 	br_kleisourai = { tag = OHS level = 1 location = hargan }
 	br_kleisourai = { tag = AN1 level = 1 location = darende }
@@ -7526,16 +7526,16 @@ building_manager = {
 	br_kleisourai = { tag = AOI level = 1 location = arsuz }
 	
 	br_pyrgoi = { tag = AN1 level = 1 location = goksun }
-	br_pyrgoi = { tag = AN0 level = 1 location = egin }
+	br_pyrgoi = { tag = AN2 level = 1 location = egin }
 	br_pyrgoi = { tag = FEO level = 1 location = lusta }
 	br_pyrgoi = { tag = FEO level = 1 location = soldaia }
 	br_pyrgoi = { tag = THE level = 1 location = kilkis }
 	br_pyrgoi = { tag = THE level = 1 location = edessa }
 	br_pyrgoi = { tag = THE level = 1 location = giannitsa }
 	br_pyrgoi = { tag = B0R level = 1 location = kastoria }
-	br_pyrgoi = { tag = BYZ level = 1 location = drama }
-	br_pyrgoi = { tag = BYZ level = 1 location = xanthia }
-	br_pyrgoi = { tag = BYZ level = 1 location = komotini }
+	br_pyrgoi = { tag = S1Y level = 1 location = drama }
+	br_pyrgoi = { tag = S1Y level = 1 location = xanthia }
+	br_pyrgoi = { tag = S1Y level = 1 location = komotini }
 	br_pyrgoi = { tag = BYZ level = 1 location = kirklareli }
 	br_pyrgoi = { tag = BYZ level = 1 location = ahtopol }
 	br_pyrgoi = { tag = AN1 level = 1 location = elbistan }
@@ -7558,9 +7558,9 @@ building_manager = {
 
 	nobility_fortifications = { tag = AN16 level = 1 location = cankiri }
 	nobility_fortifications = { tag = AN16 level = 1 location = bogazliyan }
-	nobility_fortifications = { tag = AN0 level = 1 location = darende }
-	nobility_fortifications = { tag = AN0 level = 1 location = divrigi }
-	nobility_fortifications = { tag = AN0 level = 1 location = ilic }
+	nobility_fortifications = { tag = AN2 level = 1 location = darende }
+	nobility_fortifications = { tag = AN2 level = 1 location = divrigi }
+	nobility_fortifications = { tag = AN2 level = 1 location = ilic }
 	nobility_fortifications = { tag = AN1 level = 1 location = afsin }
 	nobility_fortifications = { tag = B0R level = 1 location = ostrovo }
 	nobility_fortifications = { tag = BYZ level = 1 location = demotica }

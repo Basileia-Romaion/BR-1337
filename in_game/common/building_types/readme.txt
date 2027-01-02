@@ -15,9 +15,6 @@
 # - possible_production_methods = { <procuction_methods>}: production methods for each slot. (add as many lists as you desire)
 # - unique_production_methods = { x = { } } , defining unique production methods scripted directly into the building
 # - obsolete: <building type> what building type this one makes obsolete
-# - startup_ramp_target: <scripted float> establishment a building needs to reach full throughput; 0 = no establishment
-# - startup_establishment_fraction: <scripted float 0..1> share of startup_ramp_target that a newly built building starts with. Default 0
-# - town_conversion: <building type> when the location changes rank and this building can no longer exist there, it becomes this building type instead, keeping its levels (up to the max) and its establishment fraction
 # - price: <price> cost of creating the building
 # - destroy_price: <price> price to destroy the building
 # - estate: <estate type> what estate can build the building
@@ -38,15 +35,12 @@
 # - raw_modifier: <modifier> modifier applied to the location (not scaled)
 # - market_center_modifier: <modifier> modifier applied to the location if built in a market center (multiplied by building level and goods access)
 # - pop_size_created: <float> creates a pop of this size for the new building, taking it from the largest available population center in your capital's area (for foreign buildings only)
-# - can_create_foreign_pop: <yes/no> foreign buildings only. Creates the pop (see pop_size_created) unless the location already has a pop of the builder's culture, religion and the building's pop_type that the builder neither owns nor employs through a building, in which case no pop is created and construction is still allowed. Overrides want_foreign_pop_created, which blocks construction in that case instead
 # - increase_per_level_cost: <per cent> each new level added increases the cost by this percentage. So 0.5 = 50% more expensive per extra level
 # - <location rank>: <yes/no> location ranks that the building can be built in
 # - on_built = { <effects> }
 # - on_destroyed = { <effects> }
 # - always_add_demands = <yes/no> when set to yes building will need full demand even if doesn't employ all workers
 # - custom_tags = { <strings> } #A list of custom strings to use to identify that building type
-# - custom_name: <customizable localization key> name shown for the owner country (root = owner); falls back to the building type name
-# - custom_description: <customizable localization key> description shown for the owner country (root = owner); falls back to the building type description
 # - AI_ignore_available_worker_flag = <yes/no> AI will build this building even if it is lacking the required pop type
 # - important_for_AI = <yes/no> When set it makes the AI use more performance trying to find a suitable place to build this
 # - important_for_UI = <yes/no> When set the building type can appear in important UI elements (e.g. high-priority alerts)

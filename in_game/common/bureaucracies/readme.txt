@@ -20,7 +20,3 @@
 # - maintenance_price = a scripted standard price, listed in \common\prices\ and referenced by name (like price:<price_id>) or as a result of a script (like scope:target.price)
 # - maintenance_price_modifier = calculated value, multiplies the price; root is the country
 # - on_maintenance_changed: <effect> called on the next day after a maintenance setting is changed: root = country; scope:old_maintenance = previous value; scope:new_maintenance = new value
-# - ai_weight: <script value> determines how likely it is for the AI to pick this bureaucracy
-# - auto_raise_maintenance: <bool> if yes, a player country's maintenance slider is set to maximum when it goes from peace to war (skipped while maintenance is locked); the AI instead keeps it at maximum while at war or preparing for war
-# - unique: <bool> if yes, the bureaucracy is tied to specific countries, a culture or a religion; it is drawn with a purple border in the bureaucracy list and needs a <key>_unique_desc loc entry
-# - content_age = <age key>   # informative only; the age this content belongs to when it has no unlock-derived age, e.g. content_age = age_2_renaissance

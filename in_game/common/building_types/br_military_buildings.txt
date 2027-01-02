@@ -10,7 +10,6 @@ orthodox_order_commandery = {
 	
 	max_levels = 1
 	employment_size = order_religious_building_employment
-	siege_protected = yes
 	pop_size_created = order_religious_building_employment
 	
 	rural_settlement = setup_only
@@ -88,11 +87,10 @@ br_varangian_recruitment_building = {
 	pop_type = soldiers
 	icon = ostrog
 	
-	category = military_and_defense_category
+	category = military_category
 	
 	max_levels = 1
 	employment_size = order_religious_building_employment
-	siege_protected = yes
 	pop_size_created = order_religious_building_employment
 	
 	rural_settlement = no
@@ -138,7 +136,7 @@ br_naval_theme_hq = {
 	max_levels = 1
 	employment_size = shipyard_employment
 	
-	category = military_and_defense_category
+	category = military_category
 	
 	rural_settlement = no
 	town = yes
@@ -204,7 +202,7 @@ br_varangian_camp = {
 	icon = seljuk_mint #tur_kodjabashi_office
 	
 	employment_size = manpower_employment
-	category = military_and_defense_category
+	category = military_category
 
 	town = yes
 	city = yes
@@ -250,7 +248,7 @@ br_tagmata_camp = {
 	icon = armory
 
 	employment_size = manpower_employment
-	category = military_and_defense_category
+	category = military_category
 
 	town = yes
 	city = yes
@@ -516,8 +514,7 @@ br_pyrgoi = {#frontier watchtowers
 	pop_type = soldiers
 	icon = peel_towers
 	
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = defense_category
 	
 	employment_size = 0.025
 	rural_settlement = yes
@@ -577,8 +574,7 @@ br_kleisourai = {#fortified mountain passes
 	pop_type = soldiers
 	icon = walls_of_benin
 	
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = defense_category
 	
 	employment_size = 0.05
 	rural_settlement = yes
@@ -646,8 +642,7 @@ br_syria_outpost = {
 	max_levels = 1
 	pop_type = soldiers
 	
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = defense_category
 	#obsolete = br_pyrgoi
 	
 	employment_size = 0.1
@@ -706,8 +701,7 @@ br_syria_fort = {
 	max_levels = 1
 	pop_type = soldiers
 	
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = defense_category
 	#obsolete = br_pyrgoi
 	
 	employment_size = 0.5
@@ -770,7 +764,7 @@ br_varangian_barracks = {
 	icon = the_bock_fortifications
 	
 	employment_size = manpower_employment
-	category = military_and_defense_category
+	category = military_category
 
 	town = yes
 	city = yes
@@ -818,7 +812,7 @@ br_tagmata_barracks = {
 	icon = barracks
 	
 	employment_size = manpower_100_employment
-	category = military_and_defense_category
+	category = military_category
 
 	town = yes
 	city = yes
@@ -1147,9 +1141,7 @@ br_doukate_building = {
 	pop_type = soldiers
 	icon = grand_apartment
 
-	category = military_and_defense_category
-	custom_tags = { fort }
-
+	category = government_category
 	employment_size = bastion_employment
 	rural_settlement = setup_only
 	town = setup_only
@@ -1227,8 +1219,7 @@ br_katapanate_building = {
 	pop_type = soldiers
 	icon = bodrum_castle
 
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = government_category
 	obsolete = br_doukate_building
 	employment_size = star_fort_employment
 	rural_settlement = yes
@@ -1307,8 +1298,7 @@ br_despotate_building = {
 	pop_type = soldiers
 	icon = general_archive_of_simancas
 
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = government_category
 	obsolete = br_katapanate_building
 	employment_size = star_fort_employment
 	rural_settlement = no
@@ -1388,8 +1378,7 @@ br_dioikesis_building = {
 	pop_type = soldiers
 	icon = fortress #alhambra
 
-	category = military_and_defense_category
-	custom_tags = { fort }
+	category = government_category
 	obsolete = br_despotate_building
 	employment_size = fortress_employment
 	rural_settlement = no

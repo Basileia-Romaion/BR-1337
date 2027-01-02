@@ -1,5 +1,4 @@
 ﻿REPLACE_OR_CREATE:pronoia = {
-	content_age = age_1_traditions
 	content_priority = 300
 	subject_pays = subject_pays_pronoia
 	color = subject_pronoia
@@ -111,10 +110,10 @@
 		always = yes
 	}
 	
-	diplomatic_capacity_cost_scale = 0.5
+	diplomatic_capacity_cost_scale = 0.75
 	only_overlord_court_language = yes #br added
 	
-	strength_vs_overlord = -0.25
+	strength_vs_overlord = -0.5
 	
 	has_overlords_ruler = no
 	annexation_speed = 0.5
@@ -135,7 +134,7 @@
 	food_access = yes
 	
 	can_change_rank = no
-	can_change_heir_selection = no #br edit, emperor can change it via diplo action
+	can_change_heir_selection = yes
 
 	minimum_opinion_for_offer = 150
 
@@ -191,16 +190,6 @@
 	}
 
 	diplo_chance_accept_subject = {
-		disposition = 0
-		disposition_override = {
-			friendly = 5
-			threatened = 10
-			ally = 5
-			hostile = -100
-			domineering = -100
-			outraged = -1000
-			rivals = -1000
-		}
 		base = -90
 		current_strength = 0.2
 		border_distance = -0.3
@@ -212,9 +201,7 @@
 		royal_ties = 1
 
 		num_of_limited_subjects = -5
-		recipient_num_of_subjects = -10
 		culture_war = 3
-		trust_in_actor = 2
 		diplomatic_reputation = 1
 		different_religion = -100
 		same_common_language = 10
@@ -259,9 +246,8 @@
 }
 
 REPLACE_OR_CREATE:br_thema_subject = {
-	content_age = age_1_traditions
 	content_priority = 300
-	subject_pays = subject_pays_thema
+	subject_pays = subject_pays_pronoia
 	color = subject_pronoia #subject_appanage
 	level = 3
 	#icon = march
@@ -377,12 +363,12 @@ REPLACE_OR_CREATE:br_thema_subject = {
 		#}
 	#}
 	
-	diplomatic_capacity_cost_scale = 0.25
+	diplomatic_capacity_cost_scale = 0.75
 	
 	#use_overlord_laws = yes
 	only_overlord_or_kindred_culture = yes
 	only_overlord_court_language = yes
-	strength_vs_overlord = -0.1
+	strength_vs_overlord = -0.5
 	
 	has_overlords_ruler = no
 	annexation_speed = 0.5
@@ -406,7 +392,7 @@ REPLACE_OR_CREATE:br_thema_subject = {
 	food_access = yes
 	
 	can_change_rank = no
-	can_change_heir_selection = no
+	can_change_heir_selection = yes
 
 	minimum_opinion_for_offer = 150
 
@@ -469,16 +455,6 @@ REPLACE_OR_CREATE:br_thema_subject = {
 	}
 
 	diplo_chance_accept_subject = {
-		disposition = 0
-		disposition_override = {
-			friendly = 5
-			threatened = 10
-			ally = 5
-			hostile = -100
-			domineering = -100
-			outraged = -1000
-			rivals = -1000
-		}
 		base = -90
 		current_strength = 0.2
 		border_distance = -0.3
@@ -490,9 +466,7 @@ REPLACE_OR_CREATE:br_thema_subject = {
 		royal_ties = 1
 
 		num_of_limited_subjects = -5
-		recipient_num_of_subjects = -10
 		culture_war = 3
-		trust_in_actor = 2
 		diplomatic_reputation = 1
 		different_religion = -100
 		same_common_language = 10
@@ -537,9 +511,8 @@ REPLACE_OR_CREATE:br_thema_subject = {
 }
 
 REPLACE_OR_CREATE:br_naval_thema_subject = {
-	content_age = age_1_traditions
 	content_priority = 300
-	subject_pays = subject_pays_thema
+	subject_pays = subject_pays_pronoia
 	color = subject_pronoia #subject_appanage
 	level = 3
 	#icon = march
@@ -582,12 +555,12 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 		always = yes
 	}
 	
-	diplomatic_capacity_cost_scale = 0.25
+	diplomatic_capacity_cost_scale = 0.75
 	
 	#use_overlord_laws = yes
 	only_overlord_or_kindred_culture = yes
 	only_overlord_court_language = yes
-	strength_vs_overlord = -0.1
+	strength_vs_overlord = -0.5
 	
 	has_overlords_ruler = no
 	annexation_speed = 0.5
@@ -611,7 +584,7 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 	food_access = yes
 	
 	can_change_rank = no
-	can_change_heir_selection = no
+	can_change_heir_selection = yes
 
 	minimum_opinion_for_offer = 150
 
@@ -670,16 +643,6 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 	}
 
 	diplo_chance_accept_subject = {
-		disposition = 0
-		disposition_override = {
-			friendly = 5
-			threatened = 10
-			ally = 5
-			hostile = -100
-			domineering = -100
-			outraged = -1000
-			rivals = -1000
-		}
 		base = -90
 		current_strength = 0.2
 		border_distance = -0.3
@@ -691,9 +654,7 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 		royal_ties = 1
 
 		num_of_limited_subjects = -5
-		recipient_num_of_subjects = -10
 		culture_war = 3
-		trust_in_actor = 2
 		diplomatic_reputation = 1
 		different_religion = -100
 		same_common_language = 10
@@ -738,7 +699,6 @@ REPLACE_OR_CREATE:br_naval_thema_subject = {
 }
 
 REPLACE_OR_CREATE:br_stavropegion_subject = {
-	content_age = age_1_traditions
 	content_priority = 300
 	color = subject_appanage
 	level = 1
@@ -762,7 +722,7 @@ REPLACE_OR_CREATE:br_stavropegion_subject = {
 	join_defensive_wars_always = {
 		always = no
 	}
-	diplomatic_capacity_cost_scale = 0.1
+	diplomatic_capacity_cost_scale = 0.25
 	strength_vs_overlord = -1
 
 	has_overlords_ruler = no
@@ -799,16 +759,6 @@ REPLACE_OR_CREATE:br_stavropegion_subject = {
 	}
 
 	diplo_chance_accept_subject = {
-		disposition = 0
-		disposition_override = {
-			friendly = 5
-			threatened = 10
-			ally = 5
-			hostile = -100
-			domineering = -100
-			outraged = -1000
-			rivals = -1000
-		}
 		base = -90
 		current_strength = 0.2
 		border_distance = -0.3
@@ -820,9 +770,7 @@ REPLACE_OR_CREATE:br_stavropegion_subject = {
 		royal_ties = 1
 
 		num_of_limited_subjects = -5
-		recipient_num_of_subjects = -10
 		culture_war = 3
-		trust_in_actor = 2
 		diplomatic_reputation = 1
 		different_religion = -100
 		same_common_language = 10
@@ -867,11 +815,10 @@ REPLACE_OR_CREATE:br_stavropegion_subject = {
 }
 
 REPLACE_OR_CREATE:br_phorophoros_subject = {  #Phorophóros like tributary but overlord will defend.
-	content_age = age_1_traditions
 	subject_pays = subject_pays_tributary
 	color = subject_tributary
 	level = 0
-	annullment_favours_required = 6
+	annullment_favours_required = 5
 	counts_as_external = yes
 	
 
@@ -997,16 +944,6 @@ REPLACE_OR_CREATE:br_phorophoros_subject = {  #Phorophóros like tributary but o
 	}
 
 	diplo_chance_accept_subject = {
-		disposition = 0
-		disposition_override = {
-			friendly = 5
-			threatened = 10
-			ally = 5
-			hostile = -100
-			domineering = -100
-			outraged = -1000
-			rivals = -1000
-		}
 		base = -72
 		
 		
@@ -1030,7 +967,7 @@ REPLACE_OR_CREATE:br_phorophoros_subject = {  #Phorophóros like tributary but o
 		actor_at_war = -20
 		competing_power = -200
 		tax_base = -0.25
-		trust_in_actor = 2
+		trust_in_actor = 0.2
 		
 		reject_subjugation_reasons = -1
 		accept_subjugation_reasons = 1
@@ -1047,6 +984,7 @@ REPLACE_OR_CREATE:br_phorophoros_subject = {  #Phorophóros like tributary but o
 		different_government_type = -25
 		actor_at_war = -20
 		competing_power = -200
+		trust_in_actor = 0.2
 	}
 
 	ai_wants_to_be_overlord = {
@@ -1066,7 +1004,7 @@ REPLACE_OR_CREATE:br_phorophoros_subject = {  #Phorophóros like tributary but o
 }
 
 
-TRY_INJECT:tributary = { 
+INJECT:tributary = { 
 	subject_modifier = {
 		blocked_from_conversion = yes
 	}
@@ -1074,7 +1012,6 @@ TRY_INJECT:tributary = {
 
 #tusi
 REPLACE_OR_CREATE:tuath_subject = {
-	content_age = age_1_traditions
 	subject_pays = subject_pays_vassal
 	color = subject_vassal
 	level = 2
@@ -1232,96 +1169,3 @@ REPLACE_OR_CREATE:tuath_subject = {
         }
 	}
 }
-
-#REPLACE_OR_CREATE:br_disloyal_thema = {
-	#content_age = age_1_traditions
-	#content_priority = 300
-	#subject_pays = subject_pays_tributary
-	#color = subject_pronoia #subject_appanage
-	#level = 0
-	##icon = march
-	#visible_through_diplomacy = {
-	#}
-
-	#visible_through_treaty = {
-	#}
-	#creation_visible = {
-	#}
-	#release_country_enabled = {
-	#}
-	#join_offensive_wars_always = {
-	#}
-	#join_offensive_wars_can_call = {
-	#}
-	#join_defensive_wars_always = {
-		#always = yes
-	#}
-	#can_attack = {
-		#always = yes
-	#}
-
-	#diplomatic_capacity_cost_scale = 0.1
-
-	##use_overlord_laws = yes
-	#only_overlord_or_kindred_culture = yes
-	#only_overlord_court_language = yes
-	#strength_vs_overlord = -0.5
-
-	#has_overlords_ruler = no
-	#annexation_speed = 0.5
-	#annexation_min_years_before = 20
-	#annexation_min_opinion = 190
-	#annexation_stall_opinion = 175
-	#subject_can_cancel = no
-	#overlord_can_cancel = no
-	#overlord_inherit_if_no_heir = yes
-
-	#can_overlord_build_roads = yes
-	#can_overlord_build_buildings = yes
-	#can_overlord_build_rgos = yes
-
-	#can_overlord_recruit_regiments = yes
-    #can_overlord_build_ships = yes
-
-	#has_limited_diplomacy = yes
-
-	#fleet_basing_rights = yes
-	#food_access = yes
-
-	#can_change_rank = no
-	#can_change_heir_selection = no
-
-	#minimum_opinion_for_offer = 150
-
-	#great_power_score_transfer = 0.25 # the amount of Great Power Score that is transferred from the Subject to the Overlord
-
-	#institution_spread_to_overlord = monthly_institution_spread_mild
-	#institution_spread_to_subject = monthly_institution_spread_mild
-
-	#overlord_modifier = {
-		##stability_cost_efficiency = -0.01
-		#court_spending_efficiency = -0.01 #salaries of the titles
-		#monthly_towards_stratiotai = societal_value_tiny_monthly_move
-	#}
-
-	#subject_modifier = {
-		#global_manpower_modifier = 0.1
-		#global_army_levy_size_modifier = 0.1 #br added
-		#global_defensive = 0.1
-		#fort_maintenance_efficiency = 0.2
-		#fort_limit = 1
-		#monthly_towards_land = societal_value_large_monthly_move
-		#army_maintenance_efficiency = 0.1
-	#}
-
-	#on_enable = {
-	#}
-	#on_disable = {
-	#}
-	#diplo_chance_accept_subject = {
-	#}
-	#diplo_chance_accept_overlord = {
-	#}
-	#ai_wants_to_be_overlord = {
-	#}
-#}
