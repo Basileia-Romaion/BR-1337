@@ -6,6 +6,7 @@ REPLACE_OR_CREATE:venetian_quarter = {
 	
 	need_good_relation = yes
 	employment_size = huge_foreign_trade_employment
+	siege_protected = yes
 	pop_size_created = huge_foreign_trade_employment
 	max_levels = italian_merchant_quarters_max_level
 	category = trade_category
@@ -49,6 +50,7 @@ REPLACE_OR_CREATE:galata = {
 	need_good_relation = yes
 	pop_type = burghers
 	employment_size = huge_foreign_trade_employment
+	siege_protected = yes
 	pop_size_created = huge_foreign_trade_employment
 	max_levels = italian_merchant_quarters_max_level
 	category = trade_category
@@ -176,7 +178,7 @@ REPLACE_OR_CREATE:thema_headquarters = {
 	pop_type = soldiers
 	max_levels = 1
 	
-	category = military_category
+	category = military_and_defense_category
 	
 	employment_size = manpower_employment
 	
@@ -245,6 +247,7 @@ REPLACE_OR_CREATE:theodosian_walls = {
 	max_levels = theodosian_walls_max_level
 	
 	employment_size = theodosian_walls
+	siege_protected = yes
 	category = defense_category
 	
 	
@@ -322,6 +325,7 @@ REPLACE_OR_CREATE:aqueduct_system = {
 	forbidden_for_estates = yes
 
 	employment_size = aqueduct_system_employment
+	siege_protected = yes
 	price = expand_aqueduct_system
 
 	category = infrastructure_category
@@ -381,6 +385,7 @@ br_yorvik_capital = {
 	max_levels = 1
 
 	employment_size = large_noble_employment
+	siege_protected = yes
 	category = government_category
 
 	rural_settlement = no

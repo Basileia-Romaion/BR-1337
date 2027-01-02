@@ -15,3 +15,4 @@
 # - owned_location_color: <optional> color of owned locations on the diplomatic map (will be stripes)
 # - removed_by_peace_treaty: <yes/no> makes that land can only be removed via peace treaties from the IO, defaults to no
 # - remove_war_score_modifier: <double> modify the war score cost for removing provinces from the IO, has no effect if removed_by_peace_treaty is not used
+# - ai_reduced_control_sale_concern: <yes/no> when asked to sell a location of this organization, an AI member gives less weight to the location's low maximum control, defaults to no

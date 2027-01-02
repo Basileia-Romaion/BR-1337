@@ -45,7 +45,6 @@ diplomacy_manager = {
 	#opinion = { first = BYZ second = S5C type = left_empire }
 	#opinion = { first = BYZ second = B0R type = left_empire }
 	#opinion = { first = BYZ second = THS type = left_empire }
-	#opinion = { first = BYZ second = ACH type = left_empire }
 
 	### Anatolia
 	#opinion = { first = BYZ second = AON type = left_empire }
@@ -54,25 +53,20 @@ diplomacy_manager = {
 	#opinion = { first = BYZ second = TRE type = left_empire }
 	#opinion = { first = BYZ second = CIL type = left_empire }
 	#opinion = { first = BYZ second = AN1 type = left_empire }
-	#opinion = { first = BYZ second = AN2 type = left_empire }
 	#opinion = { first = BYZ second = AN3 type = left_empire }
 	#opinion = { first = BYZ second = AN4 type = left_empire }
 	#opinion = { first = BYZ second = AN5 type = left_empire }
 	#opinion = { first = BYZ second = AN6 type = left_empire }
 	#opinion = { first = BYZ second = AN7 type = left_empire }
-	#opinion = { first = BYZ second = AN8 type = left_empire }
+	#opinion = { first = BYZ second = KAP type = left_empire }
 	#opinion = { first = BYZ second = AN9 type = left_empire }
-	#opinion = { first = BYZ second = AN10 type = left_empire }
+	#opinion = { first = BYZ second = AN0 type = left_empire }
 	#opinion = { first = BYZ second = AN11 type = left_empire }
 	#opinion = { first = BYZ second = AN12 type = left_empire }
 	#opinion = { first = BYZ second = P2N type = left_empire }
 
 	#Disloyal
 	
-	#Loyal
-	#opinion = { first = FEO second = BYZ type = opinion_emperors_genorisity }
-	#opinion = { first = S1Y second = BYZ type = opinion_emperors_genorisity }
-	#opinion = { first = A1G second = BYZ type = opinion_emperors_genorisity }
 	opinion = { first = BYZ second = RH0 type = opinion_military_aid }
 	opinion = { first = BYZ second = OHS type = opinion_military_aid }
 	opinion = { first = BYZ second = SGO type = opinion_military_aid }
@@ -96,8 +90,6 @@ diplomacy_manager = {
 	opinion = { first = DYR second = MZK type = left_empire }
 	opinion = { first = S1C second = S4C type = left_empire }
 	opinion = { first = HE1 second = NEG type = left_empire }
-	opinion = { first = A1G second = NEG type = left_empire }
-	opinion = { first = A1G second = NAX type = left_empire }
 	opinion = { first = K1B second = NAX type = left_empire }
 	opinion = { first = HE1 second = VEN type = ven_opinion_morean_confrontation }
 	opinion = { first = VEN second = HE1 type = ven_opinion_morean_confrontation }

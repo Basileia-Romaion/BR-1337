@@ -1570,19 +1570,6 @@ br_country_startup.7 = {
 				change_prosperity = prosperity_very_weak_penalty
 			}
 		}
-		c:S1Y ?= {
-			#add_discriminated_culture = culture:sclavene
-			#add_discriminated_culture = culture:bulgarian
-			every_owned_location = {
-				limit = {
-					raw_material = goods:iron
-				}
-				change_max_raw_material_workers = 2
-			}
-			every_owned_location = {
-				change_prosperity = prosperity_mild_penalty
-			}
-		}
 		c:B0R ?= {
 			#add_discriminated_culture = culture:sclavene
 			#add_discriminated_culture = culture:bulgarian
@@ -1710,14 +1697,6 @@ br_country_startup.7 = {
 				change_prosperity = prosperity_mild_penalty
 			}
 		}
-		c:AN2 ?= {
-			every_owned_location = {
-				limit = {
-					location_rank = location_rank:rural_settlement
-				}
-				change_prosperity = prosperity_mild_penalty
-			}
-		}
 		c:AN14 ?= {
 			every_owned_location = {
 				limit = {
@@ -1810,7 +1789,7 @@ br_country_startup.7 = {
 				change_prosperity = prosperity_mild_penalty
 			}
 		}
-		c:AN8 ?= {
+		c:KAP ?= {
 			every_owned_location = {
 				limit = {
 					OR = {
@@ -1844,7 +1823,7 @@ br_country_startup.7 = {
 				change_prosperity = prosperity_mild_penalty
 			}
 		}
-		c:AN10 ?= {
+		c:AN0 ?= {
 			every_owned_location = {
 				limit = {
                 	OR = {
@@ -1916,31 +1895,6 @@ br_country_startup.7 = {
 			}
 		}
 		c:AN28 ?= {
-			every_owned_location = {
-				limit = {
-					location_rank = location_rank:rural_settlement
-				}
-				change_prosperity = prosperity_mild_penalty
-			}
-		}
-		c:AN29 ?= {
-			every_owned_location = {
-				limit = {
-					raw_material = goods:clay
-				}
-				change_max_raw_material_workers = 2
-			}
-			every_owned_location = {
-				limit = {
-					location_rank = location_rank:rural_settlement
-				}
-				change_prosperity = prosperity_mild_penalty
-			}
-		}
-		c:AN30 ?= {
-			every_owned_location = {
-				change_max_raw_material_workers = 1
-			}
 			every_owned_location = {
 				limit = {
 					location_rank = location_rank:rural_settlement
@@ -2383,22 +2337,6 @@ br_country_startup.7 = {
 					}
 				}
 				change_max_raw_material_workers = 2
-			}
-		}
-		c:ACH ?= {
-			#add_discriminated_culture = culture:sclavene
-			every_owned_location = {
-				limit = {
-					OR = {
-                		raw_material = goods:fruit
-						raw_material = goods:millet
-						raw_material = goods:lumber
-					}
-				}
-				change_max_raw_material_workers = 1
-			}
-			every_owned_location = {
-				change_prosperity = prosperity_mild_penalty
 			}
 		}
 		c:MOE ?= {

@@ -12671,15 +12671,11 @@ countries = {
 
 
 	ACH = { #https://en.wikipedia.org/wiki/Principality_of_Achaea
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kalamata kyparissia
 			chalandritsa patras vostitsa
 			andravida pontikokastro
 			andritsaina kalavryta
-		}
-		our_cores_conquered_by_others = {
-			tripolitsa veligosti karytaina
-			corinth damala ermioni xylokastro
 		}
 		starting_technology_level = 3
 		include = "expl_mediterranean"
@@ -13135,7 +13131,27 @@ countries = {
 			milas
 			mugla cine
 
+			#THE
 			kassandreia polygyros thessaloniki hatera
+
+			#A1G
+			canakkale
+			thasos sporades lemnos imbros molyvos mitilene
+			lapseki bayramic ayvacik
+
+			#S1Y
+			kavala drama serres
+			xanthia
+			komotini
+			kilkis gynaikokastro rentina
+
+			#AN29
+			bozan kibrus mihaliccik
+			mudurnu nalli
+
+			#AN30 
+			bolu gerede mengen
+			konrapa
 		}
 
 		our_cores_conquered_by_others = {
@@ -13479,6 +13495,7 @@ countries = {
 				medieval_levy_law = br_thema_levies
 				cultural_traditions_law = br_roman_tradition
 				br_military_frontier = br_frontier_not_maintained
+				patron_saint_law = patron_saint_constantine_and_helena
 			}
 		}
 		#Setup to accurately portray the starting situation
@@ -14574,11 +14591,17 @@ countries = {
 			tripolitsa 
 			oitylo
 			karytaina veligosti leuktron
+
+			#ACH
+			kalamata kyparissia
+			chalandritsa patras vostitsa
+			andravida pontikokastro
+			andritsaina kalavryta
 		}
 		our_cores_conquered_by_others = {
-			damala ermioni kalamata kyparissia
-			andritsaina pontikokastro andravida corinth
-			chalandritsa patras vostitsa kalavryta xylokastro
+			damala ermioni
+			corinth
+			xylokastro
 			kythira modon
 		}
 
@@ -55968,13 +55991,11 @@ countries = {
 	}
 
 	S1Y = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			kavala drama serres
 			xanthia
 			komotini
 			kilkis gynaikokastro rentina
-		}
-		our_cores_conquered_by_others = {
 			smolyan ustra
 			dospat bansko krupnik melnik nevrokop
 		}
@@ -56033,12 +56054,10 @@ countries = {
 	}
 
 	A1G = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			canakkale
 			thasos sporades lemnos imbros molyvos mitilene
 			lapseki bayramic ayvacik
-		}
-		our_cores_conquered_by_others = {
 			chios cesme
 			samos ikaria
 			andros mykonos amorgos
@@ -56103,11 +56122,53 @@ countries = {
 		capital = afsin
 	}
 	
-	AN2 = {
+	AN0 = {
 		own_control_core = {
 			sivas deliktash hafik sarkisla dasmenda
+			sulusaray tokat zile
+			niksar
+			amasya merzifon sonisa
+			akdagmadeni aydincik
 		}
 		our_cores_conquered_by_others = {
+			gadegara ladik_pontus
+			koyulhisar
+			darende gemerek gurun zara
+			divrigi arapgir arguvan egin
+			erzurum bayburt erzincan ilic kelkit kemah sebinkarahisar siran tercan
+		}
+		starting_technology_level = 3
+		include = "expl_eastern_europe"
+		include = "br_thema_template"
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		government = {
+			ruler = br_ere_rdm_character_32
+			ruler_term = { character = br_ere_rdm_character_32 start_date = 1299.11.1 }
+		}
+		country_rank = rank_duchy
+		accepted_cultures = {
+			greek_culture
+		}
+		tolerated_cultures = {
+			armenian_culture
+		}
+		currency_data = { #From ongoing civil war and turkic raiding
+			stability = -25
+			government_power = -10
+			#inflation = 0.1
+			war_exhaustion = 5
+		}
+		liturgical_language = koine_dialect
+		capital = sivas
+	}
+
+	AN2 = {
+		our_cores_conquered_by_others = {
+			sivas deliktash hafik sarkisla dasmenda
 			gemerek ilic zara divrigi
 		}
 		starting_technology_level = 3
@@ -56118,7 +56179,7 @@ countries = {
 			ruler = br_ere_rdm_character_66
 			ruler_term = { character = br_ere_rdm_character_66 start_date = 1335.1.1 }
 		}
-		country_rank = rank_duchy
+		country_rank = rank_county
 		accepted_cultures = {
 			greek_culture
 			armenian_culture
@@ -56205,7 +56266,7 @@ countries = {
 			selinti
 		}
 		starting_technology_level = 3
-		include = "br_thema_template"
+		include = "br_pronoia_template"
 		include = "expl_mediterranean"
 		include = "expl_silk_road_west"
 		government = {
@@ -56239,14 +56300,14 @@ countries = {
 			gerze
 		}
 		starting_technology_level = 3
-		include = "br_thema_template"
+		include = "br_pronoia_template"
 		include = "expl_mediterranean"
 		include = "expl_silk_road_west"
 		government = {
 			ruler = br_ere_rdm_character_14
 			ruler_term = { character = br_ere_rdm_character_14 start_date = 1332.1.1 }
 		}
-		country_rank = rank_duchy
+		country_rank = rank_county
 		accepted_cultures = {
 			greek_culture
 		}
@@ -56267,10 +56328,10 @@ countries = {
 	AN7 = {
 		own_control_core = {
 			aksaray eregli_kar
-			bekarlar bor_tur nigde
 			eskil
 		}
 		our_cores_conquered_by_others = {
+			bekarlar bor_tur nigde
 			nevsehir kochisar sariyahsi
 		}
 		starting_technology_level = 3
@@ -56297,8 +56358,53 @@ countries = {
 		capital = aksaray
 	}
 
-	AN8 = {
+	KAP = {
 		own_control_core = {
+			kayseri develi tomarza yahyali
+			bekarlar bor_tur nigde
+			urgup 
+			gemerek
+		}
+		our_cores_conquered_by_others = {
+			bogazliyan
+			kirsehir hacibektas nevsehir sariyahsi
+			larende eregli_kar eskil karapinar pirloganda
+			aksaray kochisar
+		}
+		starting_technology_level = 3
+		include = "expl_eastern_europe"
+		include = "br_thema_template"
+		include = "expl_mediterranean"
+		include = "expl_silk_road_west"
+		include = "expl_silk_road_center"
+		include = "expl_silk_road_east"
+		include = "expl_indian_trade_route"
+		government = {
+			ruler = br_ere_rdm_character_24
+			ruler_term = { character = br_ere_rdm_character_24 start_date = 1297.11.1 }
+
+			privilege = {
+				allow_trade_center_sponsorship
+			}
+		}
+		country_rank = rank_duchy #kingdom
+		accepted_cultures = {
+			greek_culture
+		}
+		tolerated_cultures = {
+			armenian_culture
+		}
+		currency_data = { #From ongoing civil war and turkic raiding
+			stability = -25
+			war_exhaustion = 5
+		}
+		dynasty = phokas_dynasty
+		liturgical_language = koine_dialect
+		capital = kayseri
+
+	}
+	AN8 = {
+		our_cores_conquered_by_others = {
 			kayseri develi tomarza yahyali 
 			urgup 
 			gemerek
@@ -56308,24 +56414,14 @@ countries = {
 		include = "expl_mediterranean"
 		include = "expl_silk_road_west"
 		government = {
-			ruler = br_ere_rdm_character_24
-			ruler_term = { character = br_ere_rdm_character_24 start_date = 1297.11.1 }
-
-			privilege = {
-				allow_trade_center_sponsorship
-			}
 		}
 		country_rank = rank_duchy
 		accepted_cultures = {
 			greek_culture
+		}
+		tolerated_cultures = {
 			armenian_culture
-			anatolian_greek_culture
 		}
-		currency_data = { #From ongoing civil war and turkic raiding
-			stability = -25
-			war_exhaustion = 5
-		}
-		dynasty = phokas_dynasty
 		liturgical_language = koine_dialect
 		capital = kayseri
 	}
@@ -56362,13 +56458,11 @@ countries = {
 	}
 	
 	AN10 = {
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			sulusaray tokat zile
 			niksar
 			amasya merzifon sonisa
 			akdagmadeni aydincik
-		}
-		our_cores_conquered_by_others = {
 			corum
 		}
 		starting_technology_level = 3
@@ -56376,10 +56470,8 @@ countries = {
 		include = "expl_mediterranean"
 		include = "expl_silk_road_west"
 		government = {
-			ruler = br_ere_rdm_character_32
-			ruler_term = { character = br_ere_rdm_character_32 start_date = 1299.11.1 }
 		}
-		country_rank = rank_duchy
+		country_rank = rank_county
 		accepted_cultures = {
 			greek_culture
 			armenian_culture
@@ -56802,7 +56894,7 @@ countries = {
 	}
 
 	AN29 = { #anatolian pronoia
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			sivrihisar bozan kaymaz kibrus mihaliccik
 			mudurnu nalli
 		}
@@ -56829,7 +56921,7 @@ countries = {
 	}
 
 	AN30 = { #pontic pronoia
-		own_control_core = {
+		our_cores_conquered_by_others = {
 			bolu gerede mengen
 			konrapa
 		}
@@ -56887,6 +56979,7 @@ countries = {
 	AN32 = { #Anatolian pronoia
 		own_control_core = {
 			emirdag seyitgazi altintas karahisar_i_sahib suhut
+			sivrihisar kaymaz
 		}
 		starting_technology_level = 3
 		include = "br_pronoia_template"
@@ -56907,7 +57000,7 @@ countries = {
 			war_exhaustion = 5
 		}
 		liturgical_language = koine_dialect
-		capital = karahisar_i_sahib
+		capital = emirdag
 	}
 
 	P2N = {
